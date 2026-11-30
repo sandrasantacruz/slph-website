@@ -69,7 +69,7 @@ const formatos = [
 ];
 // Agrupados en tres bloques (30 nov 2026): cada formato con una línea que lo explica.
 const grupos = [
-  { titulo: 'el arte en escena', items: ['Espectáculos', 'Experiencias artísticas', 'Eventos de concienciación', 'Eventos a medida'] },
+  { titulo: 'el arte en vivo', items: ['Espectáculos', 'Experiencias artísticas', 'Eventos de concienciación', 'Eventos a medida'] },
   { titulo: 'aprender participando', items: ['Talleres SLPH', 'Centros escolares', 'Conferencias'] },
   { titulo: 'para leer y compartir', items: ['Cuento', 'Cuadernillo'] },
 ].map((g) => ({ ...g, items: g.items.map((t) => formatos.find((f) => f.titulo === t)!) }));
