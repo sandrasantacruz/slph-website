@@ -4,8 +4,8 @@ const puntos = [
   'Un equipo de profesionales del arte, la ciencia y la educación.',
   'Creamos experiencias artísticas para concienciar, no solo para entretener.',
   'Un cuento que se vive: escenas de su propio musical cobran vida con realidad aumentada.',
-  'Conecta con pequeños y mayores: emociona a quien lo vive y deja huella en quien lo cuenta.',
-  'Con el rigor de la ciencia marina.',
+  'Convierte a los más pequeños en mensajeros del mar: lo que descubren, lo llevan a casa.',
+  'Con el rigor de la ciencia marina:',
 ];
 ---
 
@@ -61,6 +61,11 @@ const puntos = [
               class={i === puntos.length - 1 ? 'font-display text-xl text-arena sm:text-2xl' : 'text-base text-caparol/90 transition-colors group-hover:text-caparol sm:text-lg'}
             >
               {p}
+              {i === puntos.length - 1 && (
+                <span class="mt-1 block font-sans text-base text-caparol/90 sm:text-lg">
+                  investigadoras del Instituto ECOAQUA de la ULPGC supervisan nuestros contenidos científicos.
+                </span>
+              )}
             </p>
           </li>
         ))
