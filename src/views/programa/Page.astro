@@ -13,6 +13,8 @@ import Ods from "./Ods.astro";
 import Formatos from "./Formatos.astro";
 import FormatosGrid from "./FormatosGrid.astro";
 import Explora from "./Explora.astro";
+import Cifras from "../repercusion/Cifras.astro";
+import Trayectoria from "./Trayectoria.astro";
 import { breadcrumbSchema } from "../../lib/seo";
 
 const breadcrumb = breadcrumbSchema([
@@ -23,26 +25,34 @@ const breadcrumb = breadcrumbSchema([
 
 <MainLayout
   title="Programa de concienciación marina para colegios e instituciones"
-  description="Danza, arte y ciencia se dan la aleta: talleres, exposiciones y materiales para cuidar el mar, supervisados por investigadoras de ECOAQUA (ULPGC)."
+  description="Programa multidisciplinar que une las artes plásticas y escénicas, las ciencias del mar y la educación para sensibilizar a la sociedad y proteger los ecosistemas marinos."
   image="/assets/og-programa.jpg"
   imageAlt="Una niña, concentrada, en un Taller SLPH del Programa Si los peces hablaran…"
   imageWidth={1200}
   imageHeight={630}
   jsonLd={[breadcrumb]}
 >
+  <!-- Orden (30 nov 2026), una pregunta por bloque:
+       1 ¿qué es? · 2 ¿qué hace y de qué maneras? · 3 ¿resultados y trayectoria? ·
+       4 ¿por qué nosotros? · 5 ¿cómo lo llevo a mi centro? -->
   <Hero />
   <Video />
   <Principios />
-  <Explora />
   <WaterLine separador clave="-acciones" />
   <Talleres />
   <Destacan />
-  <Ods />
   <WaterLine separador clave="-formatos" />
   <Formatos />
   <FormatosGrid />
-  <Diferencia />
+  <WaterLine separador clave="-resultados" />
+  <Trayectoria />
+  <!-- las cifras de Inicio y Repercusión, con aire antes del profesorado -->
+  <div class="pt-10 pb-14 sm:pt-12 sm:pb-20"><Cifras /></div>
   <Profesorado />
+  <Explora />
+  <WaterLine separador clave="-diferencia" />
+  <Diferencia />
+  <Ods />
   <WaterLine separador clave="-centro" />
   <ParaTuCentro />
 </MainLayout>
