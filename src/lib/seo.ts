@@ -104,8 +104,8 @@ export function websiteSchema(): JsonLd {
 export function siteNavigationSchema(): JsonLd {
   const items = [
     { name: 'Inicio', url: '/' },
+    { name: 'El programa', url: '/programa' },
     { name: 'El cuento', url: '/sobre-el-cuento' },
-    { name: 'Programa', url: '/programa' },
     { name: 'Noticias', url: '/noticias' },
     { name: 'Comprar libro', url: '/comprar' },
     { name: 'Colabora', url: '/colabora' },

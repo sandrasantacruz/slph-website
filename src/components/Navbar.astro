@@ -14,6 +14,19 @@ type NavLink = {
 
 const links: NavLink[] = [
   { href: '/', label: 'Inicio' },
+  // El programa antes que El cuento (30 nov 2026): el cuento es una pieza del programa
+  {
+    href: '/programa',
+    label: 'El programa',
+    match: programaPaths,
+    // Galería und Repercusión hängen hier statt als eigene Menüpunkte: auf dem
+    // Tablet passt die Leiste sonst nicht mehr in eine Zeile.
+    children: [
+      { href: '/programa', label: 'El programa' },
+      { href: '/galeria', label: 'Galería' },
+      { href: '/repercusion', label: 'Repercusión' },
+    ],
+  },
   {
     href: '/sobre-el-cuento',
     label: 'El cuento',
@@ -27,18 +40,6 @@ const links: NavLink[] = [
       { href: '/autor', label: 'La autora' },
       { href: '/ilustrador', label: 'El ilustrador' },
       { href: '/cuadernillo', label: 'Cuadernillo' },
-    ],
-  },
-  {
-    href: '/programa',
-    label: 'Programa',
-    match: programaPaths,
-    // Galería und Repercusión hängen hier statt als eigene Menüpunkte: auf dem
-    // Tablet passt die Leiste sonst nicht mehr in eine Zeile.
-    children: [
-      { href: '/programa', label: 'El programa' },
-      { href: '/galeria', label: 'Galería' },
-      { href: '/repercusion', label: 'Repercusión' },
     ],
   },
   { href: '/noticias', label: 'Noticias' },
