@@ -4,36 +4,42 @@
 const formatos = [
   {
     titulo: 'Espectáculos',
+    desc: 'El musical en sus diferentes formatos, incluso sinfónico, y las performances llevan el mensaje al escenario.',
     nota: 'con diferentes formatos',
     img: '/assets/programa/formatos/espectaculos.webp',
     alt: 'Escena del musical con la tortuga y dos bailarinas ante un arrecife de coral iluminado',
   },
   {
     titulo: 'Eventos de concienciación',
+    desc: 'Como “Un cuento para proteger el mar”, con motivo del Día Mundial de las Bibliotecas en Maspalomas.',
     nota: 'en diversidad de espacios',
-    img: '/assets/programa/formatos/eventos-concienciacion.webp',
+    img: '/assets/programa/formatos/experiencias.webp',
     alt: 'El elenco del programa posando con figuras marinas en un evento al aire libre',
   },
   {
     titulo: 'Experiencias artísticas',
+    desc: 'Emotivas e inmersivas: el arte como vehículo de concienciación.',
     nota: 'emotivas e inmersivas',
-    img: '/assets/programa/formatos/experiencias.webp',
+    img: '/assets/programa/formatos/eventos-concienciacion.webp',
     alt: 'Bailarina sentada en una butaca frente al mar durante una performance',
   },
   {
     titulo: 'Talleres SLPH',
+    desc: 'Reciclamos y reutilizamos materiales para entender la contaminación marina.',
     nota: 'reciclamos materiales',
     img: '/assets/programa/formatos/talleres.webp',
     alt: 'Vista cenital de un taller de reutilización: una madre y sus dos hijas transforman botellas de plástico junto a la pancarta “No a la basura, el mar no se contamina”',
   },
   {
     titulo: 'Cuento',
+    desc: 'Una historia que acerca el mar a lectores de todas las edades, en tapa dura y blanda.',
     nota: 'en tapa dura y blanda',
     img: '/assets/programa/formatos/cuento.webp',
     alt: 'Cuatro niñas leyendo juntas el cuento sentadas en las rocas frente al mar',
   },
   {
     titulo: 'Cuadernillo',
+    desc: 'Actividades para descubrir, imaginar y aprender.',
     nota: 'de actividades',
     img: '/assets/programa/formatos/cuadernillo.webp',
     alt: 'El cuadernillo de actividades para colorear junto al cuento y el logo del programa',
@@ -41,60 +47,76 @@ const formatos = [
   },
   {
     titulo: 'Conferencias',
+    desc: 'Divulgación con investigadoras marinas.',
     nota: 'con investigadoras marinas',
     img: '/assets/programa/formatos/conferencias.webp',
     alt: 'Sala de conferencias llena de público durante una ponencia del programa',
   },
   {
     titulo: 'Eventos a medida',
+    desc: 'Interdisciplinares, para instituciones y organizaciones.',
     nota: 'interdisciplinares',
     img: '/assets/programa/formatos/eventos-medida.webp',
     alt: 'El título Si los peces hablaran… escrito sobre la arena de la playa',
   },
   {
     titulo: 'Centros escolares',
+    desc: 'Educación ambiental para Infantil y Primaria.',
     nota: 'Infantil y Primaria',
     img: '/assets/programa/formatos/centros-escolares.webp',
     alt: 'Alumnado de un centro escolar siguiendo una proyección del programa en el aula',
   },
 ];
+// Agrupados en tres bloques (30 nov 2026): cada formato con una línea que lo explica.
+const grupos = [
+  { titulo: 'el arte en escena', items: ['Espectáculos', 'Experiencias artísticas', 'Eventos de concienciación', 'Eventos a medida'] },
+  { titulo: 'aprender participando', items: ['Talleres SLPH', 'Centros escolares', 'Conferencias'] },
+  { titulo: 'para leer y compartir', items: ['Cuento', 'Cuadernillo'] },
+].map((g) => ({ ...g, items: g.items.map((t) => formatos.find((f) => f.titulo === t)!) }));
+const ancho = { 4: 'lg:w-[calc((100%-7.5rem)/4)]', 3: 'lg:w-[calc((100%-5rem)/3)]', 2: 'lg:w-[calc((100%-5rem)/3)]' } as Record<number, string>;
 ---
 
 <section class="relative isolate overflow-hidden pb-24 sm:pb-32">
-  <div class="mx-auto max-w-6xl px-6">
-    <ul class="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-10">
-      {
-        formatos.map((f, i) => (
-          <li
-            class="reveal group"
-            style={`transition-delay:${Math.min(i * 60, 480)}ms`}
-          >
-            <div class="relative">
-              <div class="overflow-hidden rounded-sm shadow-[0_20px_40px_-16px_rgba(6,15,44,0.65)] ring-1 ring-caparol/10">
-                <img
-                  src={f.img}
-                  alt={f.alt}
-                  class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              {'sello' in f && (
-                <span class="pointer-events-none absolute bottom-[1.65rem] left-[0.9rem] z-[2] -rotate-[13deg] rounded-full bg-arena px-[0.78rem] pt-[0.43rem] pb-[0.48rem] font-hand text-[1.3rem] leading-none whitespace-nowrap text-azul shadow-[0_6px_16px_rgba(0,0,0,0.35)]">
-                  {f.sello}
-                </span>
-              )}
-            </div>
-
-            <h3 class="mt-5 font-display text-lg tracking-[0.18em] text-caparol uppercase sm:text-xl">
-              {f.titulo}
-            </h3>
-            <p class="mt-1 font-hand text-xl leading-tight text-celeste sm:text-2xl">
-              {f.nota}
-            </p>
-          </li>
-        ))
-      }
-    </ul>
+  <div class="mx-auto max-w-6xl space-y-16 px-6 sm:space-y-20">
+    {
+      grupos.map((g) => (
+        <div>
+          <h3 class="reveal mb-8 flex items-center gap-4 font-hand text-3xl leading-none text-celeste sm:text-4xl">
+            <span class="h-px flex-1 bg-caparol/15" aria-hidden="true"></span>
+            {g.titulo}
+            <span class="h-px flex-1 bg-caparol/15" aria-hidden="true"></span>
+          </h3>
+          <ul class="flex flex-wrap justify-center gap-x-8 gap-y-12 lg:gap-x-10">
+            {g.items.map((f, i) => (
+              <li
+                class={`reveal group w-full sm:w-[calc((100%-2rem)/2)] ${ancho[g.items.length]}`}
+                style={`transition-delay:${Math.min(i * 60, 480)}ms`}
+              >
+                <div class="relative">
+                  <div class="overflow-hidden rounded-sm shadow-[0_20px_40px_-16px_rgba(6,15,44,0.65)] ring-1 ring-caparol/10">
+                    <img
+                      src={f.img}
+                      alt={f.alt}
+                      class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  {'sello' in f && (
+                    <span class="pointer-events-none absolute bottom-[1.65rem] left-[0.9rem] z-[2] -rotate-[13deg] rounded-full bg-arena px-[0.78rem] pt-[0.43rem] pb-[0.48rem] font-hand text-[1.3rem] leading-none whitespace-nowrap text-azul shadow-[0_6px_16px_rgba(0,0,0,0.35)]">
+                      {f.sello}
+                    </span>
+                  )}
+                </div>
+                <h4 class="mt-5 font-display text-lg tracking-[0.18em] text-caparol uppercase sm:text-xl">
+                  {f.titulo}
+                </h4>
+                <p class="mt-2 text-base leading-snug text-caparol/80">{f.desc}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
   </div>
 </section>
