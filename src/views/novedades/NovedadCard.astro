@@ -1,4 +1,5 @@
 ---
+import { fechaDia, fechaMesCorto, fechaLarga, rangoFechas } from '../../lib/fechas';
 import { Image } from 'astro:assets';
 
 import { coverBox, postPath, type Post } from '../../lib/posts';
@@ -14,13 +15,9 @@ const { item, hidden = false, search } = Astro.props;
 const { title, teaser, kind, cover, location, startsAt, endsAt, publishedAt } =
   item.data;
 
-const dayFmt = new Intl.DateTimeFormat('es-ES', { day: 'numeric' });
-const monthFmt = new Intl.DateTimeFormat('es-ES', { month: 'short' });
-const fullFmt = new Intl.DateTimeFormat('es-ES', {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-});
+const dayFmt = fechaDia;
+const monthFmt = fechaMesCorto;
+const fullFmt = fechaLarga;
 
 const isEvent = kind === 'event';
 
@@ -30,7 +27,7 @@ const past = isEvent && (endsAt ?? startsAt ? (endsAt ?? startsAt)! < today : fa
 
 const dateLabel = isEvent
   ? endsAt && startsAt
-    ? `${fullFmt.format(startsAt)} a ${fullFmt.format(endsAt)}`
+    ? rangoFechas(startsAt, endsAt)
     : startsAt
       ? fullFmt.format(startsAt)
       : ''

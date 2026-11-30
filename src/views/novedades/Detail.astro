@@ -1,4 +1,5 @@
 ---
+import { fechaLarga, rangoFechas } from '../../lib/fechas';
 import { getImage, Image } from 'astro:assets';
 import { render } from 'astro:content';
 
@@ -58,14 +59,10 @@ const full = cover
 // käme dort schlechter weg als ein querer Ausschnitt.
 const box = cover ? coverBox(cover, 1500, [768]) : null;
 
-const fullFmt = new Intl.DateTimeFormat('es-ES', {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-});
+const fullFmt = fechaLarga;
 
 const eventDateLabel = endsAt && startsAt
-  ? `${fullFmt.format(startsAt)} a ${fullFmt.format(endsAt)}`
+  ? rangoFechas(startsAt, endsAt)
   : startsAt
     ? fullFmt.format(startsAt)
     : '';
