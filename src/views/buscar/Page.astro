@@ -220,8 +220,9 @@ const pageDescription =
 
     <div class="mt-12 rounded-2xl border border-caparol/15 bg-azul/40 p-6" data-search-empty hidden>
       <p class="text-base text-caparol/85">
-        No hemos encontrado nada con ese término. Prueba con palabras más
-        generales o vuelve al <a href="/" class="text-arena hover:underline">inicio</a>.
+        No hemos encontrado nada… y eso que lo hemos consultado con
+        <span class="font-hand text-xl text-celeste sm:text-2xl">la unanimidad del banco de peces del arrecife de colores</span>.
+        Prueba con otra palabra o vuelve al <a href="/" class="text-arena hover:underline">inicio</a>.
       </p>
     </div>
   </section>
@@ -260,8 +261,8 @@ const pageDescription =
       count.hidden = term === '';
       count.textContent =
         total === 0
-          ? `Sin resultados para "${term}".`
-          : `${total} ${total === 1 ? 'resultado' : 'resultados'} para "${term}"`;
+          ? `Sin resultados para “${term}”.`
+          : `${total} ${total === 1 ? 'resultado' : 'resultados'} para “${term}”`;
       empty.hidden = term === '' || total > 0;
 
       // Die URL mitführen, damit ein Treffer teilbar bleibt.
