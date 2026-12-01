@@ -269,7 +269,24 @@ function youtubeFigure(url: string): string | null {
   );
 }
 
+/**
+ * Enlaces a la propia web (1 dic 2026): pulpo borra los relativos («/noticias/…»), así que
+ * en el CMS se escriben con la dirección completa. Aquí vuelven a ser internos: sin
+ * dominio, en la misma pestaña y sin nofollow.
+ */
+const OWN_LINK_RE = /<a\b([^>]*?)\bhref="https?:\/\/(?:www\.)?silospeceshablaran\.com(\/[^"]*)?"([^>]*)>/gi;
+function internalLinks(html: string): string {
+  return html.replace(OWN_LINK_RE, (_m, pre: string, path: string | undefined, post: string) => {
+    const rest = `${pre} ${post}`
+      .replace(/\s(target|rel)="[^"]*"/gi, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    return `<a href="${path || '/'}"${rest ? ' ' + rest : ''}>`;
+  });
+}
+
 function resolveEmbeds(html: string): string {
+  html = internalLinks(html);
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;

@@ -380,6 +380,13 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+/* Negrita en arena (Sandra, 1 dic 2026): en blanco apenas se distinguía.
+   Los enlaces siguen distinguiéndose por el subrayado. */
+.prose-slph strong,
+.prose-slph b {
+  color: var(--color-arena);
+  font-weight: 700;
+}
 .prose-slph ul,
 .prose-slph ol {
   margin: 0 0 1.25em 1.25em;
