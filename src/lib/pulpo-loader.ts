@@ -107,6 +107,8 @@ const RENOMBRES: Record<string, string> = {
   'dia-mundial-del-libro-2023-2': 'galdos-dia-del-libro-colegios-2023',
   'dia-mundial-del-libro-2023': 'dia-mundial-de-los-oceanos-2023-galdos',
   posible: 'cueva-pintada-entre-las-olas-2021',
+  'entrevista-en-radio-dunas-3': 'radio-dunas-primera-entrevista-2019',
+  'entrevista-en-radio-dunas-2': 'radio-dunas-feria-del-libro-2020',
 };
 const renombrar = (id: string): string => RENOMBRES[id] ?? id;
 
