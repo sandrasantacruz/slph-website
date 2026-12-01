@@ -22,6 +22,11 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: 'Escucha: “¿Y en Madrid?”', href: '/audio/radio-dunas-mercy-garcia-2021-fragmento.mp3', nota: 'Un fragmento de 1 min 36 s (minuto 20:15)' },
     { texto: 'Escucha la entrevista completa', href: '/audio/radio-dunas-mercy-garcia-2021.mp3', nota: 'Radio Dunas · con Mercy García, 2 de junio de 2021 · 30 min' },
   ],
+  // Audio del WhatsApp de Sandra (1 dic 2026); sin los 26 s iniciales de una canción comercial
+  'la-otra-manana-radio-las-palmas-2020': [
+    { texto: 'Escucha: “les duele la tripita”', href: '/audio/la-otra-manana-2020-fragmento.mp3', nota: 'Un fragmento de 1 min 13 s (minuto 14:13)' },
+    { texto: 'Escucha la entrevista completa', href: '/audio/la-otra-manana-2020.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 25 min' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'Lee el artículo completo', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
