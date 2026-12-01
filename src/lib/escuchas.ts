@@ -14,4 +14,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: 'Escucha la entrevista completa', href: 'https://youtu.be/JVAmPS6gm6U', nota: 'En YouTube · con Sandra y Noa' },
     { texto: 'Escucha a Noa', href: '/repercusion#noa', nota: 'Su parte de la entrevista' },
   ],
+  'entrevista-en-canarias-es-cultura': [
+    { texto: 'Mira la entrevista completa', href: 'https://www.youtube.com/watch?v=_RUOlmfTVug', nota: 'En YouTube · Canarias es Cultura, 31/03/24' },
+  ],
 };
