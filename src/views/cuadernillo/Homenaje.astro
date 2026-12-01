@@ -34,10 +34,16 @@ const puntos = [
 
       <div class="mt-6 max-w-3xl space-y-5 text-lg leading-relaxed text-caparol/90 sm:text-xl">
         <p>
-          Hay una edición del cuadernillo pensada para Oncología Infantil. Lorena, Bubli,
-          el Sr. Tentáculus, Dormilona, el delfín Alegría y sus amigos llegan a las plantas
-          del hospital para regalar un rato de juego y de calma a los niños ingresados, y también a
-          sus familias, que los llenan de amor en todo momento.
+          Este cuadernillo nació pensando en los niños de Oncología Infantil, y por eso hay páginas
+          que guardan un guiño para ellos. El 19 de febrero de 2026, Lorena, Bubli, el
+          Sr. Tentáculus, Dormilona, el delfín Alegría y sus amigos llegaron al Hospital Materno
+          Infantil de Gran Canaria para regalar un rato de juego y de calma a los
+          niños ingresados, y también a sus familias, que los llenan de amor en todo momento.
+        </p>
+        <p>
+          Fue posible gracias al patrocinio de la Candidatura de Las Palmas de Gran Canaria a Capital
+          Europea de la Cultura 2031 y a la ayuda de Sagulpa, a través de la asociación ALTRES. Nuestro
+          deseo: que llegue a todas las áreas de los hospitales infantiles, no solo a Oncología.
         </p>
         <p class="font-display text-2xl text-arena sm:text-3xl">
           Cada página es una forma de decirles que no están solos.
@@ -70,8 +76,13 @@ const puntos = [
           {
             [
               {
+                kicker: 'Noticia',
+                title: 'Así fue nuestra visita al Hospital Materno Infantil',
+                href: '/noticias/oxigenar-hospitales-infantiles',
+              },
+              {
                 kicker: 'Artículo',
-                title: 'Por qué queremos llegar a Oncología Infantil',
+                title: 'Cómo nació esta iniciativa',
                 href: 'https://www.muchomasquedanza.com/hospitales-de-oncologia-infantil/',
               },
               {
@@ -83,8 +94,7 @@ const puntos = [
               <li>
                 <a
                   href={link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  {...(link.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                   class="group flex items-center justify-between gap-6 py-4 transition hover:text-arena"
                 >
                   <span>
