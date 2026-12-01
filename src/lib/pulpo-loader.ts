@@ -109,6 +109,7 @@ const RENOMBRES: Record<string, string> = {
   posible: 'cueva-pintada-entre-las-olas-2021',
   'entrevista-en-radio-dunas-3': 'radio-dunas-primera-entrevista-2019',
   'entrevista-en-radio-dunas-2': 'radio-dunas-feria-del-libro-2020',
+  'radio-las-palmas': 'radio-las-palmas-la-pequena-betta-2023',
 };
 const renombrar = (id: string): string => RENOMBRES[id] ?? id;
 
