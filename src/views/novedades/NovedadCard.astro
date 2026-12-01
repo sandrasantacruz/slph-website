@@ -3,6 +3,7 @@ import { fechaDia, fechaMesCorto, fechaLarga, rangoFechas } from '../../lib/fech
 import { Image } from 'astro:assets';
 
 import { coverBox, postPath, type Post } from '../../lib/posts';
+import { portadaDe } from '../../lib/portadas';
 
 interface Props {
   item: Post;
@@ -12,8 +13,9 @@ interface Props {
 }
 
 const { item, hidden = false, search } = Astro.props;
-const { title, teaser, kind, cover, location, startsAt, endsAt, publishedAt } =
+const { title, teaser, kind, location, startsAt, endsAt, publishedAt } =
   item.data;
+const cover = portadaDe(item);
 
 const dayFmt = fechaDia;
 const monthFmt = fechaMesCorto;

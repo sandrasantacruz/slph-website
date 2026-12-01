@@ -1,0 +1,31 @@
+---
+import type { Escucha } from '../lib/escuchas';
+interface Props { escuchas: Escucha[] }
+const { escuchas } = Astro.props;
+const externo = (h: string) => /^https?:/.test(h);
+---
+
+<aside class="escucha mx-auto mt-12 max-w-3xl px-4" aria-label="Escucha la entrevista">
+  <div class="rounded-3xl border border-arena/30 bg-azul-deep/60 p-7 text-center ring-1 ring-caparol/10 sm:p-10">
+    <img src="/assets/programa/caracola-separador.webp" alt="" width="247" height="160" class="mx-auto h-20 w-auto sm:h-24" loading="lazy" decoding="async" />
+    <p class="mt-3 font-display text-3xl leading-tight text-caparol sm:text-4xl">¿Quieres escucharnos?</p>
+    <ul class="mt-6 flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:justify-center">
+      {escuchas.map((e, i) => (
+        <li class="flex flex-col items-center gap-1.5">
+          <a
+            href={e.href}
+            {...(externo(e.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+            class:list={[
+              'inline-flex items-center gap-2 rounded-full px-6 py-3 font-display text-lg transition',
+              i === 0 ? 'bg-arena text-azul hover:bg-caparol' : 'border border-arena/60 text-arena hover:bg-arena hover:text-azul',
+            ]}
+          >
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+            {e.texto}
+          </a>
+          {e.nota && <span class="text-sm text-caparol/70">{e.nota}</span>}
+        </li>
+      ))}
+    </ul>
+  </div>
+</aside>

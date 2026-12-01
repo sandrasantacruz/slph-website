@@ -7,6 +7,9 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
 import MediaEmbeds from '../../components/MediaEmbeds.astro';
 import { coverBox, isPastEvent, postPath, type Post } from '../../lib/posts';
+import { portadaDe } from '../../lib/portadas';
+import { ESCUCHAS } from '../../lib/escuchas';
+import EscuchaEntrevista from '../../components/EscuchaEntrevista.astro';
 import {
   absoluteUrl,
   articleSchema,
@@ -23,7 +26,6 @@ const {
   title,
   teaser,
   kind,
-  cover,
   location,
   mapEmbed,
   startsAt,
@@ -31,6 +33,7 @@ const {
   publishedAt,
   updated,
 } = post.data;
+const cover = portadaDe(post);
 
 const isEvent = kind === 'event';
 // Zur Build-Zeit ausgewertet, wie in `NovedadCard`. Bei einer vergangenen
@@ -211,6 +214,7 @@ const itemSchema = isEvent
     <div class="prose-slph mx-auto mt-10 max-w-3xl px-4">
       <Content />
     </div>
+    {ESCUCHAS[post.id] && <EscuchaEntrevista escuchas={ESCUCHAS[post.id]} />}
     <MediaEmbeds />
 
     {isEvent && location && !isPast && (
