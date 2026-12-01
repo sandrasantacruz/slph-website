@@ -380,6 +380,25 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+/* Vídeos en las noticias (Sandra, 1 dic 2026): más aire, marco fino en arena con brillo
+   suave y, si el vídeo tiene título, un pie manuscrito en celeste como en Galería. */
+.prose-slph .video-embed,
+.prose-slph .ig-embed {
+  margin-block: 2.75rem;
+  box-shadow:
+    0 0 0 1px rgb(from var(--color-arena) r g b / 0.45),
+    0 22px 48px -26px rgb(from var(--color-arena) r g b / 0.55);
+}
+.prose-slph .embed-marco { margin-block: 2.75rem 2.5rem; }
+.prose-slph .embed-marco > figure { margin-block: 0; }
+.prose-slph .embed-pie {
+  margin: 1rem 0 0;
+  text-align: center;
+  font-family: var(--font-hand);
+  font-size: 1.6rem;
+  line-height: 1.1;
+  color: var(--color-celeste);
+}
 /* Negrita en arena (Sandra, 1 dic 2026): en blanco apenas se distinguía.
    Los enlaces siguen distinguiéndose por el subrayado. */
 .prose-slph strong,

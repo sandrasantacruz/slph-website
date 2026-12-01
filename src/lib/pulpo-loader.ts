@@ -285,12 +285,27 @@ function internalLinks(html: string): string {
   });
 }
 
+/**
+ * Pie del vídeo (Sandra, 1 dic 2026): el texto del enlace, solo si dice algo. Una dirección
+ * web, «Instagram» o un «Ver…» genérico no son pie.
+ */
+function embedCaption(text: string): string | null {
+  const t = text.replace(/<[^>]+>/g, '').trim();
+  if (!t || /^https?:\/\//i.test(t) || /^ver\b/i.test(t) || /^instagram$/i.test(t)) return null;
+  return t;
+}
+
 function resolveEmbeds(html: string): string {
   html = internalLinks(html);
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;
-    return instagramFigure(href) ?? youtubeFigure(href) ?? whole;
+    const figure = instagramFigure(href) ?? youtubeFigure(href);
+    if (!figure) return whole;
+    const caption = embedCaption(/<a\b[^>]*>([\s\S]*?)<\/a>/i.exec(whole)?.[1] ?? '');
+    return caption
+      ? `<div class="embed-marco">${figure}<p class="embed-pie">${caption}</p></div>`
+      : figure;
   });
 }
 
