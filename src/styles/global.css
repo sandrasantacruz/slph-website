@@ -399,6 +399,13 @@
   line-height: 1.1;
   color: var(--color-celeste);
 }
+/* Frases destacadas (Sandra, 1 dic 2026): en arena pero sin negrita; la negrita queda
+   para los nombres propios. En pulpo se marcan con <mark>. */
+.prose-slph mark {
+  background: none;
+  color: var(--color-arena);
+  font-weight: inherit;
+}
 /* Negrita en arena (Sandra, 1 dic 2026): en blanco apenas se distinguía.
    Los enlaces siguen distinguiéndose por el subrayado. */
 .prose-slph strong,
