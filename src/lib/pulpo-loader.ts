@@ -93,6 +93,23 @@ const comillas = (t: string): string => {
     .join('');
 };
 
+/**
+ * Direcciones nuevas de algunas noticias (Sandra, 1 dic 2026): la clave de pulpo
+ * no se puede editar en el back office, así que se renombra aquí. Cada cambio
+ * lleva su redirección 301 en public/_redirects para no romper enlaces antiguos.
+ */
+const RENOMBRES: Record<string, string> = {
+  'radio-las-palmas-4': 'la-otra-manana-radio-las-palmas-2020',
+  'radio-las-palmas-3': 'la-otra-manana-vuelta-al-magazine-2020',
+  'radio-las-palmas-2': 'la-otra-manana-octubre-2020',
+  'entrevista-en-radio-las-palmas-2': 'la-otra-manana-tercera-edicion-2026',
+  'biblioteca-insular-2': 'taller-biblioteca-insular-abril-2021',
+  'dia-mundial-del-libro-2023-2': 'galdos-dia-del-libro-colegios-2023',
+  'dia-mundial-del-libro-2023': 'dia-mundial-de-los-oceanos-2023-galdos',
+  posible: 'cueva-pintada-entre-las-olas-2021',
+};
+const renombrar = (id: string): string => RENOMBRES[id] ?? id;
+
 function localized(value: unknown, lang: string): string {
   return comillas(localizedRaw(value, lang));
 }
@@ -315,7 +332,7 @@ export function pulpoPosts(options: PulpoPostsOptions = {}): Loader {
       const missingMedia = new Set<string>();
 
       for (const rec of records) {
-        const id = String(rec.postKey || rec.id);
+        const id = renombrar(String(rec.postKey || rec.id));
         const candidates = routesByPost.get(rec.id);
         if (!candidates?.length) {
           skipped += 1;
