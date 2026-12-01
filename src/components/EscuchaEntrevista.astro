@@ -14,7 +14,13 @@ const esLectura = (t: string) => t.startsWith('Lee');
     <img src="/assets/programa/caracola-separador.webp" alt="" width="247" height="160" class="mx-auto h-20 w-auto sm:h-24" loading="lazy" decoding="async" />
     <p class="mt-3 font-display text-3xl leading-tight text-caparol sm:text-4xl">{titulo}</p>
     <ul class="mt-6 flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:justify-center">
-      {escuchas.map((e, i) => (
+      {escuchas.map((e, i) => /\.mp3$/.test(e.href) ? (
+        <li class="flex w-full flex-col items-center gap-2 sm:basis-full">
+          <p class="font-display text-lg text-arena">{e.texto}</p>
+          <audio controls preload="metadata" src={e.href} class="w-full max-w-md" aria-label={e.texto}></audio>
+          {e.nota && <span class="text-sm text-caparol/70">{e.nota}</span>}
+        </li>
+      ) : (
         <li class="flex flex-col items-center gap-1.5">
           <a
             href={e.href}

@@ -17,6 +17,11 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   'entrevista-en-canarias-es-cultura': [
     { texto: 'Mira la entrevista completa', href: 'https://www.youtube.com/watch?v=_RUOlmfTVug', nota: 'En YouTube · Canarias es Cultura, 31/03/24' },
   ],
+  // Audio que Sandra tenía en su WhatsApp (1 dic 2026), guardado en la propia web
+  'entrevista-en-radio-dunas': [
+    { texto: 'Escucha: “¿Y en Madrid?”', href: '/audio/radio-dunas-mercy-garcia-2021-fragmento.mp3', nota: 'Un fragmento de 1 min 36 s (minuto 20:15)' },
+    { texto: 'Escucha la entrevista completa', href: '/audio/radio-dunas-mercy-garcia-2021.mp3', nota: 'Radio Dunas · con Mercy García, 2 de junio de 2021 · 30 min' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'Lee el artículo completo', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
