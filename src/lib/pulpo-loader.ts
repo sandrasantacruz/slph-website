@@ -72,7 +72,26 @@ async function fetchAll(
  */
 // Comillas inglesas en toda la web (Sandra, 28 nov 2026): los textos de pulpo pueden
 // traer «»; se cambian al construir la página, sin tocar el CMS.
-const comillas = (t: string): string => t.replace(/«/g, '“').replace(/»/g, '”');
+// También las rectas ("…" o &quot;…&quot;), solo en el texto y nunca dentro de las etiquetas
+// HTML (atributos): abre tras inicio, espacio, ( [ — o salto; si no, cierra.
+const comillas = (t: string): string => {
+  let prev = ' ';
+  return t
+    .split(/(<[^>]*>)/)
+    .map((trozo, i) => {
+      if (i % 2) return trozo; // etiqueta: intacta
+      const out = trozo
+        .replace(/«/g, '“')
+        .replace(/»/g, '”')
+        .replace(/&quot;|"/g, (_m, pos: number, str: string) => {
+          const antes = pos > 0 ? str[pos - 1] : prev;
+          return /[\s(\[\u2014\u2013\/¡¿]/.test(antes) ? '“' : '”';
+        });
+      if (trozo.length) prev = trozo[trozo.length - 1];
+      return out;
+    })
+    .join('');
+};
 
 function localized(value: unknown, lang: string): string {
   return comillas(localizedRaw(value, lang));
