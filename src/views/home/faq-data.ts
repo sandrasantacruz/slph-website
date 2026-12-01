@@ -14,9 +14,9 @@ export const HOME_FAQ: FaqEntry[] = [
   {
     question: "¿Dónde se puede comprar el cuento?",
     answer:
-      "Puedes comprarlo dedicado por su autora en el Centro de Danza Sandra Santa Cruz. También en librerías de Gran Canaria como Librería Canaima, La Librería del Cabildo o El Libro Técnico, y en Poema del Mar.\nY puedes adquirirlo online con envío a domicilio a través de El Libro Técnico.\nEn la página Comprar de nuestra web encontrarás el listado actualizado de todos los puntos de venta, junto con su ubicación y la información necesaria para realizar tu compra.",
+      "Puedes comprarlo dedicado por su autora en el Centro de Danza Sandra Santa Cruz. También en librerías de Gran Canaria como Librería Canaima, La Librería del Cabildo o El Libro Técnico.\nY puedes adquirirlo online con envío a domicilio a través de El Libro Técnico.\nEn la página Comprar de nuestra web encontrarás el listado actualizado de todos los puntos de venta, junto con su ubicación y la información necesaria para realizar tu compra.",
     answerHtml:
-      `Puedes comprarlo dedicado por su autora en el Centro de Danza Sandra Santa Cruz. También en librerías de Gran Canaria como Librería Canaima, La Librería del Cabildo o El Libro Técnico, y en Poema del Mar.\nY puedes adquirirlo online con envío a domicilio a través de El Libro Técnico.\nEn la página ${link("/comprar", "Comprar")} de nuestra web encontrarás el listado actualizado de todos los puntos de venta, junto con su ubicación y la información necesaria para realizar tu compra.`,
+      `Puedes comprarlo dedicado por su autora en el Centro de Danza Sandra Santa Cruz. También en librerías de Gran Canaria como Librería Canaima, La Librería del Cabildo o El Libro Técnico.\nY puedes adquirirlo online con envío a domicilio a través de El Libro Técnico.\nEn la página ${link("/comprar", "Comprar")} de nuestra web encontrarás el listado actualizado de todos los puntos de venta, junto con su ubicación y la información necesaria para realizar tu compra.`,
   },
   {
     question: "¿A qué edad va dirigido el cuento?",

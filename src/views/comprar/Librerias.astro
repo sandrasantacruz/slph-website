@@ -13,6 +13,10 @@ type Shop = {
   label?: string;
   /** true = also sells the activity booklet (cuadernillo): shows a handwritten tag. */
   cuadernillo?: boolean;
+  /** Qué tapa del cuento tiene este punto de venta (Sandra, 1 dic 2026). */
+  tapa?: 'dura' | 'blanda' | 'ambas';
+  /** true = sin ejemplares por ahora: no se muestra hasta que Sandra lleve material. */
+  agotado?: boolean;
   /** true = la escuela: el botón lleva al bloque “¡El nuestro!” (#escuela) y la etiqueta dice que va dedicado. */
   escuela?: boolean;
 };
@@ -30,6 +34,7 @@ const regions: Region[] = [
     shops: [
       {
         name: 'Centro de Danza Sandra Santa Cruz',
+        tapa: 'ambas',
         city: 'Las Palmas de Gran Canaria',
         address: 'Av. de Escaleritas, 56, 35011',
         href: '#escuela',
@@ -39,6 +44,7 @@ const regions: Region[] = [
       },
       {
         name: 'Librería Canaima',
+        tapa: 'ambas',
         city: 'Las Palmas de Gran Canaria',
         address: 'C. Senador Castillo Olivares, 7, 35003',
         href: 'https://www.libreriacanaima.com/libro/si-los-peces-hablaran_592328',
@@ -47,6 +53,7 @@ const regions: Region[] = [
       },
       {
         name: 'El Libro Técnico — Casa del Lector',
+        tapa: 'dura',
         city: 'Las Palmas de Gran Canaria',
         address: 'P.º de Tomás Morales, 44, 35003',
         href: 'https://www.ellibrotecnico.com/libro/si-los-peces-hablaran-2-edicion_588987',
@@ -54,6 +61,7 @@ const regions: Region[] = [
       },
       {
         name: 'Librería Trébol',
+        tapa: 'ambas',
         city: 'Teror',
         address: 'C. Real de la Pl., 7, 35330',
         href: 'https://trebol.shop/',
@@ -61,6 +69,7 @@ const regions: Region[] = [
       },
       {
         name: 'La Librería del Cabildo',
+        tapa: 'dura',
         city: 'Las Palmas de Gran Canaria',
         address: 'C. Cano, 24, 35002',
         href: 'https://libroscanarios.org/titulo/si-los-peces-hablaran/',
@@ -68,6 +77,7 @@ const regions: Region[] = [
       },
       {
         name: 'Librería Greda Canarias',
+        tapa: 'ambas',
         city: 'Teror',
         address: 'Plaza del Pino, 1, 35330',
         href: 'https://www.facebook.com/libreriagredacanarias/',
@@ -76,24 +86,30 @@ const regions: Region[] = [
       },
       {
         name: 'Casa-Museo de Colón',
+        tapa: 'dura',
         city: 'Las Palmas de Gran Canaria',
         address: 'C. Colón, 1, 35001',
         href: 'https://casadecolon.grancanaria.com/',
       },
       {
         name: 'Librería El Rincón de Arminda',
+        tapa: 'dura',
+        agotado: true, // sin ejemplares (1 dic 2026): volver a mostrar cuando Sandra lleve material
         city: 'Gáldar',
         address: 'C. Audiencia, 2, 35460',
         href: 'https://cuevapintada.grancanaria.com/tienda',
       },
       {
         name: 'Poema del Mar',
+        tapa: 'dura',
+        agotado: true, // sin ejemplares (1 dic 2026): volver a mostrar cuando Sandra lleve material
         city: 'Las Palmas de Gran Canaria',
         address: 'Av. de los Consignatarios, s/n, 35008',
         href: 'https://www.poema-del-mar.com/',
       },
       {
         name: 'Librería Primicia',
+        tapa: 'dura',
         city: 'Maspalomas',
         address: 'C. Plácido Domingo, 12, local 3, 35100',
         href: 'https://www.libreriaprimicia.com/es/',
@@ -124,6 +140,12 @@ const onlineShops = [
     href: 'https://libroscanarios.org/titulo/si-los-peces-hablaran/',
   },
 ];
+
+// Los puntos sin ejemplares no se muestran (ni cuentan) hasta que vuelva a haber material.
+for (const r of regions) r.shops = r.shops.filter((s) => !s.agotado);
+
+const vende = (s: Shop) =>
+  `${s.tapa === 'ambas' ? 'Cuento (tapa dura y blanda)' : s.tapa ? `Cuento (tapa ${s.tapa})` : 'Cuento'}${s.cuadernillo ? ' y cuadernillo' : ''}`;
 
 const mapsHref = (s: Shop) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
@@ -255,7 +277,7 @@ const mapsHref = (s: Shop) =>
                   {/* Qué se vende aquí (en vez de la etiqueta “también el cuadernillo”) */}
                   <p class="flex items-center gap-2 font-display text-xs tracking-[0.16em] text-arena uppercase sm:text-sm">
                     <svg viewBox="0 0 24 24" class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
-                    {shop.cuadernillo ? 'Cuento y cuadernillo' : 'Cuento'}
+                    {vende(shop)}
                   </p>
 
                   <div class="mt-auto flex flex-wrap items-center gap-2">
