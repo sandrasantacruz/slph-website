@@ -295,8 +295,20 @@ function embedCaption(text: string): string | null {
   return t;
 }
 
+/**
+ * Frases destacadas (Sandra, 1 dic 2026): pulpo borra <mark>, así que en el CMS se escriben
+ * entre dobles iguales, ==así==, y aquí se convierten en <mark> (arena, sin negrita).
+ * Solo en el texto, nunca dentro de etiquetas.
+ */
+function highlights(html: string): string {
+  return html
+    .split(/(<[^>]*>)/)
+    .map((trozo, i) => (i % 2 ? trozo : trozo.replace(/==([^=<>]+?)==/g, '<mark>$1</mark>')))
+    .join('');
+}
+
 function resolveEmbeds(html: string): string {
-  html = internalLinks(html);
+  html = highlights(internalLinks(html));
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;
