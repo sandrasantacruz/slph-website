@@ -11,6 +11,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: 'Escucha a Noa con 5 años', href: '/noticias/radio-las-palmas-la-pequena-betta-2023', nota: 'La entrevista que recordó Asunción' },
   ],
   'radio-las-palmas-la-pequena-betta-2023': [
-    { texto: 'Escucha a Noa', href: 'https://youtu.be/JVAmPS6gm6U', nota: 'La entrevista completa, en YouTube' },
+    { texto: 'Escucha la entrevista completa', href: 'https://youtu.be/JVAmPS6gm6U', nota: 'En YouTube · con Sandra y Noa' },
+    { texto: 'Escucha a Noa', href: '/repercusion#noa', nota: 'Su parte de la entrevista' },
   ],
 };
