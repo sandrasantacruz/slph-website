@@ -19,7 +19,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   // Audio del WhatsApp de Sandra (1 dic 2026). El vídeo «Hola, Sandra» va insertado en el texto.
   'radio-las-palmas-la-pequena-betta-2023': [
-    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2023-noa.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Noa y Marta · 35 min' },
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2023-noa.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Noa y Sandra · 35 min' },
   ],
   // Audio que Sandra tenía en su WhatsApp (1 dic 2026), guardado en la propia web
   'entrevista-en-radio-dunas': [
