@@ -4,9 +4,9 @@ interface Props { escuchas: Escucha[] }
 const { escuchas } = Astro.props;
 const externo = (h: string) => /^https?:/.test(h);
 // El título sigue al primer botón (1 dic 2026): radio → escuchar, tele → ver, prensa escrita → leer.
-const verbo = escuchas[0]?.texto.split(' ')[0];
-const titulo = verbo === 'Lee' ? '¿Quieres leerlo entero?' : verbo === 'Mira' ? '¿Quieres vernos?' : '¿Quieres escucharnos?';
-const esLectura = (t: string) => t.startsWith('Lee');
+const medio = escuchas[0]?.medio ?? 'escuchar';
+const titulo = medio === 'leer' ? '¿Quieres leerlo entero?' : medio === 'ver' ? '¿Quieres vernos?' : '¿Quieres escucharnos?';
+const esLectura = (e: Escucha) => e.medio === 'leer';
 ---
 
 <aside class="escucha mx-auto mt-12 max-w-3xl px-4" aria-label={titulo}>
@@ -30,7 +30,7 @@ const esLectura = (t: string) => t.startsWith('Lee');
               i === 0 ? 'bg-arena text-azul hover:bg-caparol' : 'border border-arena/60 text-arena hover:bg-arena hover:text-azul',
             ]}
           >
-            {esLectura(e.texto)
+            {esLectura(e)
               ? <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
               : <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>}
             {e.texto}
