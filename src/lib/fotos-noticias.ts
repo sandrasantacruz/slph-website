@@ -11,10 +11,10 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   'radio-las-palmas-la-pequena-betta-2023': {
     titulo: 'detrás de los micrófonos',
     fotos: [
-      { src: '/assets/noticias/noa-2023/1-sandra-noa-asuncion.webp', ancho: 900, alto: 1200, pie: 'Sandra, Noa y Asunción', alt: 'Sandra Santa Cruz, Noa con el cuento en las manos y Asunción Benítez ante el panel de Radio Las Palmas' },
       { src: '/assets/noticias/noa-2023/2-noa-asuncion.webp', ancho: 1200, alto: 900, pie: 'Noa, con Asunción', alt: 'Noa, con los cascos puestos, abrazada por Asunción Benítez en la mesa del estudio de Radio Las Palmas' },
       { src: '/assets/noticias/noa-2023/3-las-tres-libro.webp', ancho: 900, alto: 1200, pie: 'y por fin llegó Sandra', alt: 'Asunción Benítez, Noa y Sandra Santa Cruz juntas en el estudio, con el cuento abierto' },
       { src: '/assets/noticias/noa-2023/4-abrazo.webp', ancho: 900, alto: 1200, pie: 'un abrazo a tres', alt: 'Asunción Benítez, Noa y Sandra Santa Cruz abrazadas en la mesa del estudio de Radio Las Palmas' },
+      { src: '/assets/noticias/noa-2023/1-sandra-noa-asuncion.webp', ancho: 900, alto: 1200, pie: 'Sandra, Noa y Asunción', alt: 'Sandra Santa Cruz, Noa con el cuento en las manos y Asunción Benítez ante el panel de Radio Las Palmas' },
     ],
   },
 };
