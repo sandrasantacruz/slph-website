@@ -390,6 +390,12 @@
     0 22px 48px -26px rgb(from var(--color-arena) r g b / 0.55);
 }
 .prose-slph .embed-marco { margin-block: 2.75rem 2.5rem; }
+/* El mismo filo dorado para la portada de cada noticia (Sandra, 1 dic 2026). */
+.marco-dorado {
+  box-shadow:
+    0 0 0 1px rgb(from var(--color-arena) r g b / 0.45),
+    0 22px 48px -26px rgb(from var(--color-arena) r g b / 0.55);
+}
 .prose-slph .embed-marco > figure { margin-block: 0; }
 .prose-slph .embed-pie {
   margin: 1rem 0 0;
