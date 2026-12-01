@@ -17,4 +17,14 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   'entrevista-en-canarias-es-cultura': [
     { texto: 'Mira la entrevista completa', href: 'https://www.youtube.com/watch?v=_RUOlmfTVug', nota: 'En YouTube · Canarias es Cultura, 31/03/24' },
   ],
+  // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
+  'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
+    { texto: 'Lee el artículo completo', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
+  ],
+  'si-los-peces-hablaran-un-espectaculo-multidisciplinar-en-defensa-del-mar-el-diario': [
+    { texto: 'Lee el artículo completo', href: 'https://www.eldiario.es/canariasahora/cultura/hablaran-espectaculo-multidisciplinar-defensa-mar_1_3921160.html', nota: 'En elDiario.es · julio de 2016' },
+  ],
+  'si-los-peces-hablaran-en-el-espejo-canario': [
+    { texto: 'Escucha la entrevista completa', href: 'https://www.ivoox.com/noticia-sabrosa-si-peces-hablaran-audios-mp3_rf_12196242_1.html', nota: 'En iVoox · El Espejo Canario, 14 de julio de 2016' },
+  ],
 };
