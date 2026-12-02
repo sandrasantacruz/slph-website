@@ -686,3 +686,12 @@ media-player media-provider video {
   width: calc(100% + 22px);
   margin-left: -4px;
 }
+
+/* Vídeo vertical dentro de la caja 4:5 de Instagram: se amplía el iframe hasta que el
+   vídeo ocupa todo el ancho y las franjas negras quedan fuera del marco (Pedagopria). */
+.prose-slph figure.ig-embed.ig-recorte iframe {
+  --zoom: calc(var(--ig-video) / var(--ig-ratio, 1.25));
+  width: calc(100% * var(--zoom));
+  margin-left: calc(50% * (1 - var(--zoom)));
+  height: calc(var(--ig-ratio, 1.25) * var(--zoom) * 100cqw + var(--ig-head) + var(--ig-foot));
+}

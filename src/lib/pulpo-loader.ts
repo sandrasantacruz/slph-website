@@ -228,6 +228,15 @@ const YT_SHORTS_RE = /youtube\.com\/shorts\//i;
 /** `?t=90` oder `?t=90s` aus der Teilen-Funktion, in Sekunden. */
 const YT_START_RE = /[?&](?:t|start)=(\d+)s?(?:&|$)/i;
 
+/**
+ * Vídeos verticales que Instagram mete en su caja 4:5 con franjas negras a los lados
+ * (Sandra, 2 dic 2026: «recorta la parte negra de los lados»). Valor = alto/ancho
+ * del vídeo real (ffprobe). El CSS amplía el iframe hasta que el vídeo llena el ancho.
+ */
+const IG_VIDEO_RATIO: Record<string, number> = {
+  Cqdh8nco5yO: 768 / 432, // Pedagopria, directo 9:16
+};
+
 function instagramFigure(url: string): string | null {
   const m = IG_RE.exec(url);
   if (!m) return null;
@@ -238,7 +247,9 @@ function instagramFigure(url: string): string | null {
   // Teilen-Funktion, im Embed haben sie nichts zu suchen.
   const clean = `https://www.instagram.com/${type}/${m[2]}/`;
   return (
-    `<figure class="ig-embed" data-embed data-embed-provider="instagram"` +
+    `<figure class="ig-embed${IG_VIDEO_RATIO[m[2]] ? ' ig-recorte' : ''}"` +
+    (IG_VIDEO_RATIO[m[2]] ? ` style="--ig-video: ${IG_VIDEO_RATIO[m[2]].toFixed(4)}"` : '') +
+    ` data-embed data-embed-provider="instagram"` +
     ` data-embed-src="${clean}embed/" data-embed-url="${clean}">` +
     `<a class="embed-fallback" href="${clean}" target="_blank" rel="noopener noreferrer">` +
     `Ver esta publicación en Instagram</a>` +
