@@ -48,6 +48,15 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   'radio-las-palmas-fiestas-fundacionales-2026': [
     { texto: 'La entrevista', href: '/audio/radio-las-palmas-dulce-maria-2026-06-12.mp3', nota: 'Buenos Días a las 8 · con Dulce María Facundo · 7 min, sin la retransmisión de la llegada del Papa' },
   ],
+  // La Otra Mañana 2020 (archivo de Drive «Entrevistas SLPH (archivo)»)
+  'la-otra-manana-vuelta-al-magazine-2020': [
+    { texto: '“Hola, soy Bella Azul”', href: '/audio/la-otra-manana-2020-06-05-fragmento.mp3', nota: 'Un fragmento de 1 min (minuto 11:56)' },
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-06-05.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 16 min' },
+  ],
+  'la-otra-manana-octubre-2020': [
+    { texto: '“La cara y la cruz del plástico”', href: '/audio/la-otra-manana-2020-10-21-fragmento.mp3', nota: 'Un fragmento de 1 min 31 s (minuto 2:14)' },
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-10-21.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 15 min' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'El artículo completo', medio: 'leer', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
