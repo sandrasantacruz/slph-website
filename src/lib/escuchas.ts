@@ -44,6 +44,10 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: '“El angelote”', href: '/audio/radio-faro-2022-12-20-fragmento.mp3', nota: 'Un fragmento de 1 min 37 s (minuto 7:16)' },
     { texto: 'La entrevista completa', href: '/audio/radio-faro-2022-12-20.mp3', nota: 'El Batiburrillo · con Nery, Radio Faro · 19 min' },
   ],
+  // Buenos Días a las 8, 12 jun 2026 (archivo de Drive), sin la retransmisión de la llegada del Papa
+  'radio-las-palmas-fiestas-fundacionales-2026': [
+    { texto: 'La entrevista', href: '/audio/radio-las-palmas-dulce-maria-2026-06-12.mp3', nota: 'Buenos Días a las 8 · con Dulce María Facundo · 7 min, sin la retransmisión de la llegada del Papa' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'El artículo completo', medio: 'leer', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
