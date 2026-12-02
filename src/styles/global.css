@@ -669,3 +669,18 @@ media-player media-provider {
 media-player media-provider video {
   object-fit: cover;
 }
+
+/* Instagram con el mismo marco que los demás vídeos (Sandra, 2 dic 2026). Va al final para
+   ganar al estilo antiguo de arriba. El iframe se ensancha 6 px y el marco lo recorta: así
+   desaparece la franja blanca que Instagram deja a la derecha al reproducir. */
+.prose-slph figure.ig-embed {
+  margin: 2.75rem auto;
+  box-shadow:
+    0 0 0 1px rgb(from var(--color-arena) r g b / 0.45),
+    0 22px 48px -26px rgb(from var(--color-arena) r g b / 0.55);
+}
+.prose-slph .embed-marco > figure.ig-embed { margin-block: 0; }
+.prose-slph figure.ig-embed iframe {
+  width: calc(100% + 6px);
+  margin-left: -3px;
+}
