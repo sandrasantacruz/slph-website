@@ -1,0 +1,170 @@
+{
+ "rtv-canarias": {
+  "tipo": "tv",
+  "medio": "Televisión Canaria",
+  "programa": "Cerca de ti",
+  "con": "Raquel Falcón"
+ },
+ "entrevista-en-canarias-es-cultura": {
+  "tipo": "tv",
+  "medio": "Televisión Canaria",
+  "programa": "Canarias es Cultura",
+  "con": ""
+ },
+ "entrevista-en-charlas-de-bolsillo": {
+  "tipo": "tv",
+  "medio": "TeveoCanarias",
+  "programa": "Charlas de Bolsillo",
+  "con": ""
+ },
+ "entrevista-en-cerca-de-ti": {
+  "tipo": "tv",
+  "medio": "Televisión Canaria",
+  "programa": "Cerca de ti",
+  "con": "Roberto Herrera"
+ },
+ "entrevista-en-somos-8": {
+  "tipo": "tv",
+  "medio": "Televisión Canaria",
+  "programa": "Somos 8",
+  "con": "Raquel Falcón"
+ },
+ "radio-dunas-primera-entrevista-2019": {
+  "tipo": "radio",
+  "medio": "Radio Dunas",
+  "programa": "",
+  "con": "Mercy García"
+ },
+ "rocas-y-cotufas": {
+  "tipo": "radio",
+  "medio": "Canarias Radio",
+  "programa": "Rocas y Cotufas",
+  "con": "Kiko Barroso"
+ },
+ "la-otra-manana-radio-las-palmas-2020": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "La Otra Mañana",
+  "con": "Asunción Benítez"
+ },
+ "la-otra-manana-vuelta-al-magazine-2020": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "La Otra Mañana",
+  "con": "Asunción Benítez"
+ },
+ "radio-dunas-feria-del-libro-2020": {
+  "tipo": "radio",
+  "medio": "Radio Dunas",
+  "programa": "",
+  "con": "Mercy García"
+ },
+ "la-otra-manana-octubre-2020": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "La Otra Mañana",
+  "con": "Asunción Benítez"
+ },
+ "entrevista-en-radio-dunas": {
+  "tipo": "radio",
+  "medio": "Radio Dunas",
+  "programa": "",
+  "con": "Mercy García"
+ },
+ "radio-faro": {
+  "tipo": "radio",
+  "medio": "Radio Faro",
+  "programa": "El Batiburrillo",
+  "con": "Nery"
+ },
+ "radio-aguimes": {
+  "tipo": "radio",
+  "medio": "Radio Agüimes",
+  "programa": "",
+  "con": ""
+ },
+ "radio-las-palmas-la-pequena-betta-2023": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "",
+  "con": "Asunción Benítez"
+ },
+ "entrevista-en-radio-las-palmas": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "Es la mañana",
+  "con": "Dulce María Facundo"
+ },
+ "la-otra-manana-tercera-edicion-2026": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "La Otra Mañana",
+  "con": "Asunción Benítez"
+ },
+ "si-los-peces-hablaran-en-el-espejo-canario": {
+  "tipo": "radio",
+  "medio": "El Espejo Canario",
+  "programa": "",
+  "con": ""
+ },
+ "pedagopria": {
+  "tipo": "directo",
+  "medio": "Instagram",
+  "programa": "Pedagopria",
+  "con": "Priya B. Daryanani"
+ },
+ "si-los-peces-hablaran-un-espectaculo-multidisciplinar-en-defensa-del-mar-el-diario": {
+  "tipo": "prensa",
+  "medio": "El Diario",
+  "programa": "",
+  "con": ""
+ },
+ "si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia": {
+  "tipo": "prensa",
+  "medio": "La Provincia",
+  "programa": "",
+  "con": ""
+ },
+ "entrevista-en-cronicas-g-c": {
+  "tipo": "prensa",
+  "medio": "Crónicas de Gran Canaria",
+  "programa": "",
+  "con": ""
+ },
+ "entrevista-en-enjoy": {
+  "tipo": "prensa",
+  "medio": "Revista Enjoy",
+  "programa": "Entrevista bilingüe",
+  "con": ""
+ },
+ "radio-aguimes-la-mirilla-2021": {
+  "tipo": "radio",
+  "medio": "Radio Agüimes",
+  "programa": "La Mirilla",
+  "con": "Jerónimo Romero"
+ },
+ "radio-aguimes-la-mirilla-2022": {
+  "tipo": "radio",
+  "medio": "Radio Agüimes",
+  "programa": "La Mirilla",
+  "con": "Jerónimo Romero"
+ },
+ "radio-ecca-2021": {
+  "tipo": "radio",
+  "medio": "Radio ECCA",
+  "programa": "X La Cara",
+  "con": "Cristina García"
+ },
+ "radio-tagoror-2020": {
+  "tipo": "radio",
+  "medio": "Radio Tagoror",
+  "programa": "",
+  "con": "Carmen Donate"
+ },
+ "radio-las-palmas-fiestas-fundacionales-2026": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "Buenos Días a las 8",
+  "con": "Dulce María Facundo"
+ }
+}

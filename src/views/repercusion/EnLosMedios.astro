@@ -1,0 +1,149 @@
+---
+/**
+ * «En los medios» (Sandra, 2 dic 2026): archivo de todas las entrevistas con portada,
+ * dentro de Repercusión. Cada tarjeta lleva a su noticia. Los datos de tipo y medio
+ * salen de src/assets/portadas-entrevistas/medios.json; el audio, de escuchas.ts;
+ * el vídeo, del propio texto de la noticia (vídeo insertado).
+ */
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import MainLayout from '../../layouts/MainLayout.astro';
+import SubNavPrograma from '../../components/SubNavPrograma.astro';
+import SiguientePaso from '../../components/SiguientePaso.astro';
+import Ola from '../../components/Ola.astro';
+import { byDateDesc, coverBox, postDate, postPath } from '../../lib/posts';
+import { portadaDe } from '../../lib/portadas';
+import { ESCUCHAS } from '../../lib/escuchas';
+import { fechaLarga } from '../../lib/fechas';
+import { breadcrumbSchema } from '../../lib/seo';
+import medios from '../../assets/portadas-entrevistas/medios.json';
+import titulares from '../../assets/portadas-entrevistas/titulares.json';
+
+type Dato = { tipo: 'radio' | 'tv' | 'prensa' | 'directo'; medio: string; programa: string; con: string };
+const datos = medios as Record<string, Dato>;
+const etiqueta = { radio: 'Radio', tv: 'Televisión', prensa: 'Prensa escrita', directo: 'Directo' } as const;
+
+const posts = (await getCollection('posts')).filter((p) => p.id in datos).sort(byDateDesc);
+const items = posts.map((p) => {
+  const d = datos[p.id];
+  const esc = ESCUCHAS[p.id] ?? [];
+  const html = (p.rendered?.html as string | undefined) ?? '';
+  // Si el título de la noticia solo repite el medio o es un «Entrevista en…», se usa el
+  // titular de la portada, que dice algo (Sandra, 2 dic 2026: «Radio Agüimes» salía dos veces).
+  const norm = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f“”«»"]/g, '').trim();
+  const t0 = p.data.title.replace(new RegExp('\\.\\s*' + d.medio.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*$'), '');
+  const generico = [d.medio, d.programa].filter(Boolean).some((x) => norm(t0) === norm(x) || norm(t0).startsWith(norm(x) + ',') || norm(t0).startsWith(norm(x) + ' ·'))
+    || /^entrevista en\b/i.test(t0);
+  const titulo = generico ? ((titulares as Record<string, string>)[p.id] ?? t0) : t0;
+  return {
+    p,
+    titulo,
+    d,
+    cover: portadaDe(p),
+    fecha: postDate(p),
+    audio: esc.some((e) => e.medio !== 'leer' && /\.mp3$|ivoox\.com/.test(e.href)),
+    video: /class="(video-embed|ig-embed)/.test(html),
+    articulo: esc.some((e) => e.medio === 'leer'),
+  };
+});
+const total = items.length;
+const nMedios = new Set(items.map((i) => i.d.medio)).size;
+const desde = Math.min(...items.map((i) => i.fecha?.getFullYear() ?? 9999));
+const conAudio = items.filter((i) => i.audio || i.video).length;
+
+const breadcrumb = breadcrumbSchema([
+  { name: 'Inicio', url: '/' },
+  { name: 'Repercusión', url: '/repercusion' },
+  { name: 'En los medios', url: '/repercusion/en-los-medios' },
+]);
+---
+
+<MainLayout
+  title="En los medios · Si los peces hablaran…"
+  description={`${total} entrevistas en radio, televisión y prensa desde ${desde}: así han contado los medios Si los peces hablaran…`}
+  jsonLd={[breadcrumb]}
+>
+  <SubNavPrograma current="repercusion" />
+
+  <section class="relative isolate overflow-hidden pt-16 pb-10 sm:pt-20">
+    <div class="mx-auto max-w-6xl px-6 text-center">
+      <p class="font-hand text-2xl leading-none text-celeste sm:text-3xl">repercusión</p>
+      <h1 class="mt-4 font-display text-[clamp(2.4rem,6vw,4.2rem)] leading-[0.95] text-caparol">
+        En los <Ola class="text-arena">medios</Ola>
+      </h1>
+      <p class="mx-auto mt-6 max-w-2xl text-base text-caparol/80 sm:text-lg">
+        Radios, televisiones y periódicos que nos han abierto sus micrófonos para que el mensaje del mar
+        llegue más lejos. Cada entrevista es una ola más.
+      </p>
+      <ul class="mx-auto mt-10 grid max-w-3xl grid-cols-3 gap-6">
+        <li><p class="font-display text-5xl leading-none text-arena sm:text-6xl">{total}</p><p class="mt-2 font-display text-sm tracking-[0.25em] text-caparol/85 uppercase">entrevistas</p></li>
+        <li><p class="font-display text-5xl leading-none text-arena sm:text-6xl">{nMedios}</p><p class="mt-2 font-display text-sm tracking-[0.25em] text-caparol/85 uppercase">medios</p></li>
+        <li><p class="font-display text-5xl leading-none text-arena sm:text-6xl">{conAudio}</p><p class="mt-2 font-display text-sm tracking-[0.25em] text-caparol/85 uppercase">para escuchar o ver</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 pb-24">
+    <div class="mb-8 flex flex-wrap justify-center gap-2" role="group" aria-label="Filtrar por tipo de medio" data-filtros-medios>
+      {[['all', 'Todo'], ['radio', 'Radio'], ['tv', 'Televisión'], ['prensa', 'Prensa escrita'], ['directo', 'Directos']].map(([v, l], i) => (
+        <button type="button" data-tipo={v} aria-pressed={i === 0 ? 'true' : 'false'} class="filtro-medio rounded-full border border-caparol/25 px-4 py-2 font-display text-sm text-caparol/85 transition hover:border-arena hover:text-arena sm:text-base">{l}</button>
+      ))}
+    </div>
+
+    <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-lista-medios>
+      {items.map(({ p, d, titulo, cover, fecha, audio, video, articulo }) => {
+        const box = cover ? coverBox(cover, 900, [400, 800]) : null;
+        return (
+          <li data-tipo={d.tipo} class="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white/5 ring-1 ring-white/15 transition hover:ring-arena/50">
+            <a href={postPath(p)} class="flex h-full flex-col">
+              <div class="relative aspect-[3/2] overflow-hidden bg-azul/40">
+                {cover && (
+                  <Image src={cover.src} alt={cover.alt ?? ''} width={box!.width} height={box!.height} widths={box!.widths} fit="cover" position={box!.position}
+                    sizes="(min-width: 1024px) 380px, (min-width: 640px) 45vw, 90vw" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                )}
+              </div>
+              <div class="flex flex-1 flex-col gap-2 p-5">
+                <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-wider">
+                  <span class="rounded-full bg-celeste/25 px-2 py-0.5 font-medium text-celeste">{etiqueta[d.tipo]}</span>
+                  {fecha && <span class="text-caparol/70">{fechaLarga.format(fecha)}</span>}
+                </div>
+                <p class="font-display text-lg leading-tight text-arena">{d.medio}{d.programa && ` · ${d.programa}`}</p>
+                <h2 class="font-display text-xl leading-tight text-caparol group-hover:text-arena">{titulo}</h2>
+                {(audio || video || articulo) && (
+                  <p class="mt-auto flex flex-wrap gap-2 pt-3 text-xs font-medium text-caparol/80">
+                    {audio && <span class="rounded-full border border-caparol/25 px-2.5 py-1">🎧 Audio</span>}
+                    {video && <span class="rounded-full border border-caparol/25 px-2.5 py-1">▶ Vídeo</span>}
+                    {articulo && <span class="rounded-full border border-caparol/25 px-2.5 py-1">📰 Artículo</span>}
+                  </p>
+                )}
+              </div>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <SiguientePaso
+    antetitulo="¿eres periodista?"
+    titulo="Cuéntalo"
+    destacado="tú también"
+    texto="Si quieres entrevistarnos o necesitas material sobre Si los peces hablaran…, escríbenos."
+    principal={{ href: '/contacto', texto: 'Escríbenos' }}
+    secundario={{ href: '/repercusion', texto: 'Volver a Repercusión' }}
+  />
+</MainLayout>
+
+<style>
+  .filtro-medio[aria-pressed='true'] { background: var(--color-arena); border-color: var(--color-arena); color: var(--color-azul); }
+</style>
+
+<script>
+  const botones = document.querySelectorAll<HTMLButtonElement>('[data-filtros-medios] button');
+  const tarjetas = document.querySelectorAll<HTMLElement>('[data-lista-medios] > li');
+  botones.forEach((b) => b.addEventListener('click', () => {
+    botones.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    const t = b.dataset.tipo;
+    tarjetas.forEach((li) => { li.hidden = t !== 'all' && li.dataset.tipo !== t; });
+  }));
+</script>
