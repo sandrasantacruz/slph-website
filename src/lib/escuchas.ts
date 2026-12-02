@@ -57,6 +57,11 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: '“La cara y la cruz del plástico”', href: '/audio/la-otra-manana-2020-10-21-fragmento.mp3', nota: 'Un fragmento de 1 min 31 s (minuto 2:14)' },
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-10-21.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 15 min' },
   ],
+  // X La Cara (Radio ECCA), 13 feb 2021, iVoox; la encontró Cristina García
+  'radio-ecca-2021': [
+    { texto: '“¿La cultura es segura?”', href: '/audio/radio-ecca-x-la-cara-2021-02-13-fragmento.mp3', nota: 'Un fragmento de 1 min 43 s (minuto 9:43)' },
+    { texto: 'La entrevista completa', href: '/audio/radio-ecca-x-la-cara-2021-02-13.mp3', nota: 'X La Cara · con Cristina García, Radio ECCA · 14 min' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'El artículo completo', medio: 'leer', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
