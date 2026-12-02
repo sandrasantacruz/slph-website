@@ -64,7 +64,7 @@ const html = (e, pjSrc) => {
   .k svg{width:58px;height:58px;fill:#fadeaa}
   .k .l{width:70px;height:2px;background:#fadeaa}
   h1{position:absolute;left:96px;top:205px;width:880px;font-family:L;font-weight:900;font-size:${e.titular.length > 54 ? 82 : e.titular.length > 44 ? 92 : 108}px;line-height:.98;letter-spacing:-.01em;text-wrap:pretty}
-  .d{white-space:nowrap;color:#fadeaa;background-image:${ola};background-repeat:no-repeat;background-position:0 100%;background-size:100% .36em;padding-bottom:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .d{display:inline-block;margin-top:.12em;white-space:nowrap;color:#fadeaa;background-image:${ola};background-repeat:no-repeat;background-position:0 100%;background-size:100% .36em;padding-bottom:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
   .m{position:absolute;left:96px;bottom:110px;width:780px}
   .m .p{font-family:L;font-weight:900;font-size:46px;color:#64aad2}
   .m .c{margin-top:10px;font-size:32px;color:rgba(248,248,252,.85)}
