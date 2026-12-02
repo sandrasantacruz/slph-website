@@ -671,7 +671,7 @@ media-player media-provider video {
 }
 
 /* Instagram con el mismo marco que los demás vídeos (Sandra, 2 dic 2026). Va al final para
-   ganar al estilo antiguo de arriba. El iframe se ensancha 6 px y el marco lo recorta: así
+   ganar al estilo antiguo de arriba. El iframe se ensancha 12 px y el marco lo recorta: así
    desaparece la franja blanca que Instagram deja a la derecha al reproducir. */
 .prose-slph figure.ig-embed {
   margin: 2.75rem auto;
@@ -681,6 +681,6 @@ media-player media-provider video {
 }
 .prose-slph .embed-marco > figure.ig-embed { margin-block: 0; }
 .prose-slph figure.ig-embed iframe {
-  width: calc(100% + 6px);
-  margin-left: -3px;
+  width: calc(100% + 12px);
+  margin-left: -6px;
 }
