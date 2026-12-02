@@ -1,7 +1,6 @@
 ---
 import Ola from '../../components/Ola.astro';
 import Clip from './Clip.astro';
-import EnlaceFlecha from '../../components/EnlaceFlecha.astro';
 // Reciente arriba (25 nov 2026: Sandra no los tenía guardados; pantallazos en Drive,
 // PRENSA/Recopilación de prensa en internet). Debajo, el estreno de 2016.
 const recientes = [
@@ -138,11 +137,6 @@ const grupos = [
       ))
     }
 
-    <!-- El archivo completo de entrevistas (Sandra, 2 dic 2026) -->
-    <div class="reveal mt-12 text-center">
-      <EnlaceFlecha href="/repercusion/en-los-medios">Todas nuestras entrevistas en los medios</EnlaceFlecha>
-    </div>
-
     <!-- También en la radio: Noa Martín (Betta) en Radio Las Palmas. Antes estaba en
          “En los más pequeños”; aquí suma como repercusión en los medios. -->
     <div id="noa" class="mt-16 grid scroll-mt-28 items-center gap-10 sm:mt-20 lg:grid-cols-12 lg:gap-14">
@@ -167,6 +161,15 @@ const grupos = [
           caption="con Asunción Benítez, en Radio Las Palmas"
         />
       </div>
+    </div>
+    <!-- El archivo completo de entrevistas, al cerrar la sección de medios y bien visible
+         (Sandra, 2 dic 2026: entre los artículos y Noa costaba encontrarlo) -->
+    <div class="reveal mt-16 text-center sm:mt-20">
+      <p class="font-hand text-2xl leading-none text-celeste sm:text-3xl">y muchas más…</p>
+      <a href="/repercusion/en-los-medios" class="mt-5 inline-flex items-center gap-2 rounded-full bg-arena px-7 py-3.5 font-display text-lg text-azul shadow-lg transition hover:bg-caparol sm:text-xl">
+        Todas nuestras entrevistas en los medios
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </a>
     </div>
   </div>
 </section>
