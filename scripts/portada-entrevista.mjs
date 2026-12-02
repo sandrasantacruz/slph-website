@@ -30,7 +30,7 @@ const ola = `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg
 const AREA = 140000; // px² de dibujo en la portada
 const MAX_W = 580, MAX_H = 540;
 // Ajuste a ojo, pedido por Sandra: el área sola no basta para todos
-const AJUSTE = { 'dina.webp': 0.75, 'bubli.webp': 0.85, 'lorena-gafas.webp': 1.12, 'tentaculus.webp': 1.2, 'tentaculus-tridente.webp': 1.35, 'bella2.webp': 1.3, 'don-erizo.webp': 0.85, 'nela.webp': 0.85 };
+const AJUSTE = { 'alegria.webp': 1.25, 'dolphin.webp': 1.35, 'dina.webp': 0.75, 'bubli.webp': 0.85, 'lorena-gafas.webp': 1.12, 'tentaculus.webp': 1.2, 'tentaculus-tridente.webp': 1.35, 'bella2.webp': 1.3, 'don-erizo.webp': 0.85, 'nela.webp': 0.85 };
 // Posición a ojo (Sandra, 1 dic 2026): Bella Azul más arriba, Tentáculus más a la izquierda
 const MOVER = { 'bella2.webp': { right: 70, bottom: 120 }, 'tentaculus-tridente.webp': { right: 170, bottom: 50 }, 'lorena-gafas.webp': { right: 160, bottom: 60 } };
 // La burbuja grande, fuera del camino del personaje (Sandra, 2 dic 2026: con Lorena chocaba con su brazo)
