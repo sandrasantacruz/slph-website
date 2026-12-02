@@ -14,7 +14,8 @@ export type Escucha = { texto: string; href: string; nota?: string; medio?: Medi
 
 export const ESCUCHAS: Record<string, Escucha[]> = {
   'la-otra-manana-tercera-edicion-2026': [
-    { texto: 'La entrevista completa', href: 'https://www.ivoox.com/otra-manana-2026-10-01-audios-mp3_rf_181516875_1.html', nota: 'En iVoox · nuestra parte empieza en el minuto 63' },
+    // Corte de Sandra (min 63-87 del programa de iVoox), guardado en la web y en Drive (2 dic 2026)
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2026-10-01.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 25 min' },
     { texto: 'Noa, con 5 años', href: '/noticias/radio-las-palmas-la-pequena-betta-2023', nota: 'La entrevista que recordó Asunción' },
   ],
   // Audio del WhatsApp de Sandra (1 dic 2026). El vídeo «Hola, Sandra» va insertado en el texto.
@@ -82,6 +83,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: 'El artículo completo', medio: 'leer', href: 'https://www.eldiario.es/canariasahora/cultura/hablaran-espectaculo-multidisciplinar-defensa-mar_1_3921160.html', nota: 'En elDiario.es · julio de 2016' },
   ],
   'si-los-peces-hablaran-en-el-espejo-canario': [
-    { texto: 'La entrevista completa', href: 'https://www.ivoox.com/noticia-sabrosa-si-peces-hablaran-audios-mp3_rf_12196242_1.html', nota: 'En iVoox · El Espejo Canario, 14 de julio de 2016' },
+    // Audio de iVoox guardado en la web y en Drive (2 dic 2026)
+    { texto: 'La entrevista completa', href: '/audio/el-espejo-canario-2016.mp3', nota: 'El Espejo Canario · días antes del estreno · 4 min' },
   ],
 };
