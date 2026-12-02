@@ -681,6 +681,8 @@ media-player media-provider video {
 }
 .prose-slph .embed-marco > figure.ig-embed { margin-block: 0; }
 .prose-slph figure.ig-embed iframe {
-  width: calc(100% + 12px);
-  margin-left: -6px;
+  /* +22 px, casi todo a la derecha: ahí dibuja macOS la barra de desplazamiento del
+     iframe cuando el sistema muestra las barras siempre (ratón). */
+  width: calc(100% + 22px);
+  margin-left: -4px;
 }
