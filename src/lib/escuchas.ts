@@ -39,6 +39,11 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: '“Seño, haznos magia”', href: '/audio/radio-aguimes-la-mirilla-2022-12-23-fragmento.mp3', nota: 'Un fragmento de 1 min 27 s (minuto 11:12)' },
     { texto: 'La entrevista completa', href: '/audio/radio-aguimes-la-mirilla-2022-12-23.mp3', nota: 'La Mirilla · con Jerónimo Romero, Radio Agüimes · 22 min' },
   ],
+  // Radio Faro, «El Batiburrillo» con Nery (iVoox «Sin los peces hablaran», 2 dic 2026)
+  'radio-faro': [
+    { texto: '“El angelote”', href: '/audio/radio-faro-2022-12-20-fragmento.mp3', nota: 'Un fragmento de 1 min 37 s (minuto 7:16)' },
+    { texto: 'La entrevista completa', href: '/audio/radio-faro-2022-12-20.mp3', nota: 'El Batiburrillo · con Nery, Radio Faro · 19 min' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'El artículo completo', medio: 'leer', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
