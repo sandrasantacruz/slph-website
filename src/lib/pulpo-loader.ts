@@ -88,7 +88,8 @@ const comillas = (t: string): string => {
           return /[\s(\[\u2014\u2013\/¡¿]/.test(antes) ? '“' : '”';
         });
       if (trozo.length) prev = trozo[trozo.length - 1];
-      return out;
+      // Norma de la casa (Sandra, 2 dic 2026): sin punto tras ? o !, aunque haya comillas o paréntesis
+      return out.replace(/([?!][»”’"')]*)\.(?![\p{L}\d.])/gu, '$1');
     })
     .join('');
 };
