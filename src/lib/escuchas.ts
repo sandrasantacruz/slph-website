@@ -31,6 +31,14 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: '“Les duele la tripita”', href: '/audio/la-otra-manana-2020-fragmento.mp3', nota: 'Un fragmento de 1 min 13 s (minuto 14:13)' },
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 25 min' },
   ],
+  // La Mirilla (Radio Agüimes), descargadas de iVoox el 2 dic 2026
+  'radio-aguimes-la-mirilla-2021': [
+    { texto: 'La entrevista completa', href: '/audio/radio-aguimes-la-mirilla-2021-04-14.mp3', nota: 'La Mirilla · con Jerónimo Romero, Radio Agüimes · 11 min' },
+  ],
+  'radio-aguimes-la-mirilla-2022': [
+    { texto: '“Seño, haznos magia”', href: '/audio/radio-aguimes-la-mirilla-2022-12-23-fragmento.mp3', nota: 'Un fragmento de 1 min 27 s (minuto 11:12)' },
+    { texto: 'La entrevista completa', href: '/audio/radio-aguimes-la-mirilla-2022-12-23.mp3', nota: 'La Mirilla · con Jerónimo Romero, Radio Agüimes · 22 min' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'El artículo completo', medio: 'leer', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },
