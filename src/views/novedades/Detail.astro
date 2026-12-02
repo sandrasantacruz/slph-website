@@ -10,6 +10,7 @@ import { coverBox, isPastEvent, postPath, type Post } from '../../lib/posts';
 import { portadaDe } from '../../lib/portadas';
 import { ESCUCHAS } from '../../lib/escuchas';
 import EscuchaEntrevista from '../../components/EscuchaEntrevista.astro';
+import mediosEntrevistas from '../../assets/portadas-entrevistas/medios.json';
 import { FOTOS_NOTICIAS } from '../../lib/fotos-noticias';
 import FotosNoticia from '../../components/FotosNoticia.astro';
 import {
@@ -190,6 +191,11 @@ const itemSchema = isEvent
       <h1 class="mt-3 font-display text-4xl leading-[1.05] text-caparol sm:text-6xl">
         {title}
       </h1>
+
+      {/* Subtítulo de las entrevistas (criterio editorial, Sandra, 2 dic 2026): da personalidad */}
+      {post.id in mediosEntrevistas && teaser && (
+        <p class="mt-5 text-xl leading-snug text-caparol/85 sm:text-2xl">{teaser}</p>
+      )}
 
       {isEvent && location && (
         <p class="mt-4 flex items-center gap-2 text-base text-caparol/85">

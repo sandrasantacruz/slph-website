@@ -34,7 +34,10 @@ const items = posts.map((p) => {
   const t0 = p.data.title.replace(new RegExp('\\.\\s*' + d.medio.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*$'), '');
   const generico = [d.medio, d.programa].filter(Boolean).some((x) => norm(t0) === norm(x) || norm(t0).startsWith(norm(x) + ',') || norm(t0).startsWith(norm(x) + ' ·'))
     || /^entrevista en\b/i.test(t0);
-  const titulo = generico ? ((titulares as Record<string, string>)[p.id] ?? t0) : t0;
+  // Títulos con el formato «Medio · acontecimiento» (criterio editorial): la tarjeta ya enseña el medio
+  const [pre, ...resto] = t0.split(' · ');
+  const tras = resto.length && [d.medio, d.programa].filter(Boolean).some((x) => norm(pre).includes(norm(x))) ? resto.join(' · ') : '';
+  const titulo = tras ? tras : generico ? ((titulares as Record<string, string>)[p.id] ?? t0) : t0;
   return {
     p,
     titulo,
@@ -109,6 +112,7 @@ const breadcrumb = breadcrumbSchema([
                 </div>
                 <p class="font-display text-lg leading-tight text-arena">{d.medio}{d.programa && ` · ${d.programa}`}</p>
                 <h2 class="font-display text-xl leading-tight text-caparol group-hover:text-arena">{titulo}</h2>
+                {p.data.teaser && <p class="line-clamp-2 text-sm text-caparol/75">{p.data.teaser}</p>}
                 {(audio || video || articulo) && (
                   <p class="mt-auto flex flex-wrap gap-2 pt-3 text-xs font-medium text-caparol/80">
                     {audio && <span class="rounded-full border border-caparol/25 px-2.5 py-1">🎧 Audio</span>}

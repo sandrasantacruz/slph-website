@@ -64,7 +64,6 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   // Dulce María Facundo (Radio Las Palmas): audios del WhatsApp de Sandra
   'radio-las-palmas-ciudad-alta-2024': [
-    { texto: '“Somos la última generación”', href: '/audio/radio-las-palmas-dulce-maria-2024-06-06-fragmento.mp3', nota: 'Un fragmento de 1 min 36 s (minuto 6:25)' },
     { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2024-06-06.mp3', nota: 'Radio Las Palmas · con Dulce María Facundo · 12 min' },
   ],
   'radio-las-palmas-nino-hospitalizado-2025': [
