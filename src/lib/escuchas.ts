@@ -62,6 +62,19 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: '“¿La cultura es segura?”', href: '/audio/radio-ecca-x-la-cara-2021-02-13-fragmento.mp3', nota: 'Un fragmento de 1 min 43 s (minuto 9:43)' },
     { texto: 'La entrevista completa', href: '/audio/radio-ecca-x-la-cara-2021-02-13.mp3', nota: 'X La Cara · con Cristina García, Radio ECCA · 14 min' },
   ],
+  // Dulce María Facundo (Radio Las Palmas): audios del WhatsApp de Sandra
+  'radio-las-palmas-ciudad-alta-2024': [
+    { texto: '“Somos la última generación”', href: '/audio/radio-las-palmas-dulce-maria-2024-06-06-fragmento.mp3', nota: 'Un fragmento de 1 min 36 s (minuto 6:25)' },
+    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2024-06-06.mp3', nota: 'Radio Las Palmas · con Dulce María Facundo · 12 min' },
+  ],
+  'radio-las-palmas-nino-hospitalizado-2025': [
+    { texto: '“Una historia personal”', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13-fragmento.mp3', nota: 'Un fragmento de 40 s (minuto 2:37)' },
+    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13.mp3', nota: 'Buenos Días a las 8 · con Dulce María Facundo · 6 min' },
+  ],
+  'radio-las-palmas-leon-y-castillo-2025': [
+    { texto: '“Cuando se quiere, se puede”', href: '/audio/radio-las-palmas-dulce-maria-2025-06-12-fragmento.mp3', nota: 'Un fragmento de 20 s (minuto 1:14)' },
+    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2025-06-12.mp3', nota: 'Radio Las Palmas · con Dulce María Facundo · 8 min' },
+  ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
     { texto: 'El artículo completo', medio: 'leer', href: 'https://www.laprovincia.es/cultura/2016/07/14/peces-hablaran-denuncia-contaminacion-medio-9881951.html', nota: 'En La Provincia · julio de 2016' },

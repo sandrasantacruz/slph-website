@@ -166,5 +166,23 @@
   "medio": "Radio Las Palmas",
   "programa": "Buenos Días a las 8",
   "con": "Dulce María Facundo"
+ },
+ "radio-las-palmas-ciudad-alta-2024": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "",
+  "con": "Dulce María Facundo"
+ },
+ "radio-las-palmas-nino-hospitalizado-2025": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "Buenos Días a las 8",
+  "con": "Dulce María Facundo"
+ },
+ "radio-las-palmas-leon-y-castillo-2025": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "",
+  "con": "Dulce María Facundo"
  }
 }
