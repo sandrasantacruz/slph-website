@@ -40,10 +40,10 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: '“Seño, haznos magia”', href: '/audio/radio-aguimes-la-mirilla-2022-12-23-fragmento.mp3', nota: 'Un fragmento de 1 min 27 s (minuto 11:12)' },
     { texto: 'La entrevista completa', href: '/audio/radio-aguimes-la-mirilla-2022-12-23.mp3', nota: 'La Mirilla · con Jerónimo Romero, Radio Agüimes · 22 min' },
   ],
-  // Radio Faro, «El Batiburrillo» con Nery (iVoox «Sin los peces hablaran», 2 dic 2026)
+  // Radio Faro, «El Batiburrillo» con Nery Pérez (iVoox «Sin los peces hablaran», 2 dic 2026)
   'radio-faro': [
     { texto: '“El angelote”', href: '/audio/radio-faro-2022-12-20-fragmento.mp3', nota: 'Un fragmento de 1 min 37 s (minuto 7:16)' },
-    { texto: 'La entrevista completa', href: '/audio/radio-faro-2022-12-20.mp3', nota: 'El Batiburrillo · con Nery, Radio Faro · 19 min' },
+    { texto: 'La entrevista completa', href: '/audio/radio-faro-2022-12-20.mp3', nota: 'El Batiburrillo · con Nery Pérez, Radio Faro · 19 min' },
   ],
   // Buenos Días a las 8, 12 jun 2026 (archivo de Drive), sin la retransmisión de la llegada del Papa
   'radio-las-palmas-fiestas-fundacionales-2026': [
