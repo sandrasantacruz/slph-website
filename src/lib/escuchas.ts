@@ -13,6 +13,13 @@ export type Medio = 'escuchar' | 'ver' | 'leer';
 export type Escucha = { texto: string; href: string; nota?: string; medio?: Medio };
 
 export const ESCUCHAS: Record<string, Escucha[]> = {
+  // Prensa 2019-2020: páginas guardadas de MMD (Issuu ya no existe). De Crónicas, solo la pág. 50 (la 51 tiene niños) (3 dic 2026)
+  'entrevista-en-cronicas-g-c': [
+    { texto: 'El artículo completo', href: '/assets/prensa/cronicas-gc-2019-12-pag-50.webp', nota: 'Crónicas GC · diciembre 2019 – enero 2020 · pág. 50', medio: 'leer' },
+  ],
+  'entrevista-en-enjoy': [
+    { texto: 'El artículo completo', href: '/assets/prensa/enjoy-el-muelle-2020-01-pag-32.webp', nota: 'Enjoy El Muelle · enero – febrero 2020 · pág. 32', medio: 'leer' },
+  ],
   // iVoox «De la noche al día» 16 jun 2026, 10-11 h, min 35:36-40:40 (3 dic 2026)
   'la-radio-canaria-el-remate-2026': [
     { texto: 'La entrevista completa', href: '/audio/la-radio-canaria-el-remate-2026-06-16.mp3', nota: 'El remate · con Mariam Moragas y Alexis Hernández · 5 min' },

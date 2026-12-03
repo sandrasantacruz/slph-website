@@ -115,13 +115,13 @@
  },
  "entrevista-en-cronicas-g-c": {
   "tipo": "prensa",
-  "medio": "Crónicas de Gran Canaria",
-  "programa": "",
+  "medio": "Crónicas GC",
+  "programa": "Cultura & Libros",
   "con": ""
  },
  "entrevista-en-enjoy": {
   "tipo": "prensa",
-  "medio": "Revista Enjoy",
+  "medio": "Enjoy El Muelle",
   "programa": "Entrevista bilingüe",
   "con": ""
  },
