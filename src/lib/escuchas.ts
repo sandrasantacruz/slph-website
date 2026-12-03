@@ -13,6 +13,10 @@ export type Medio = 'escuchar' | 'ver' | 'leer';
 export type Escucha = { texto: string; href: string; nota?: string; medio?: Medio };
 
 export const ESCUCHAS: Record<string, Escucha[]> = {
+  // iVoox «De la noche al día» 16 jun 2026, 10-11 h, min 35:36-40:40 (3 dic 2026)
+  'la-radio-canaria-el-remate-2026': [
+    { texto: 'La entrevista completa', href: '/audio/la-radio-canaria-el-remate-2026-06-16.mp3', nota: 'El remate · con Mariam Moragas y Alexis Hernández · 5 min' },
+  ],
   'la-otra-manana-tercera-edicion-2026': [
     // Corte de Sandra (min 63-87 del programa de iVoox), guardado en la web y en Drive (2 dic 2026)
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2026-10-01.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 25 min' },

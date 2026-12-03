@@ -83,12 +83,6 @@
   "programa": "",
   "con": "Asunción Benítez"
  },
- "entrevista-en-radio-las-palmas": {
-  "tipo": "radio",
-  "medio": "Radio Las Palmas",
-  "programa": "Es la mañana",
-  "con": "Dulce María Facundo"
- },
  "la-otra-manana-tercera-edicion-2026": {
   "tipo": "radio",
   "medio": "Radio Las Palmas",
@@ -178,5 +172,11 @@
   "medio": "Radio Las Palmas",
   "programa": "",
   "con": "Dulce María Facundo"
+ },
+ "la-radio-canaria-el-remate-2026": {
+  "tipo": "radio",
+  "medio": "La Radio Canaria",
+  "programa": "De la noche al día · El remate",
+  "con": "Mariam Moragas y Alexis Hernández"
  }
 }

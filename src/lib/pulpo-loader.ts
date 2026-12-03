@@ -111,6 +111,8 @@ const RENOMBRES: Record<string, string> = {
   'entrevista-en-radio-dunas-3': 'radio-dunas-primera-entrevista-2019',
   'entrevista-en-radio-dunas-2': 'radio-dunas-feria-del-libro-2020',
   'radio-las-palmas': 'radio-las-palmas-la-pequena-betta-2023',
+  // Era «Es la mañana» de Radio Las Palmas por error: fue El remate de La Radio Canaria (Sandra, 3 dic 2026)
+  'entrevista-en-radio-las-palmas': 'la-radio-canaria-el-remate-2026',
 };
 const renombrar = (id: string): string => RENOMBRES[id] ?? id;
 
