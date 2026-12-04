@@ -26,7 +26,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   'la-otra-manana-tercera-edicion-2026': [
     // Corte de Sandra (min 63-87 del programa de iVoox), guardado en la web y en Drive (2 dic 2026)
-    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2026-10-01.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 25 min' },
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2026-10-01.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 24 min' },
     { texto: 'Noa, con 5 años', href: '/noticias/radio-las-palmas-la-pequena-betta-2023', nota: 'La entrevista que recordó Asunción' },
   ],
   // Audio del WhatsApp de Sandra (1 dic 2026). El vídeo «Hola, Sandra» va insertado en el texto.
@@ -35,12 +35,12 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   // Audio que Sandra tenía en su WhatsApp (1 dic 2026), guardado en la propia web
   'entrevista-en-radio-dunas': [
-    { texto: '“¿Y en Madrid?”', href: '/audio/radio-dunas-mercy-garcia-2021-fragmento.mp3', nota: 'Un fragmento de 1 min 36 s (minuto 20:15)' },
+    { texto: '“¿Y en Madrid?”', href: '/audio/radio-dunas-mercy-garcia-2021-fragmento.mp3', nota: 'Un fragmento de 1 min 34 s (minuto 20:05)' },
     { texto: 'La entrevista completa', href: '/audio/radio-dunas-mercy-garcia-2021.mp3', nota: 'Radio Dunas · con Mercy García, 2 de junio de 2021 · 30 min' },
   ],
   // Audio del WhatsApp de Sandra (1 dic 2026); sin los 26 s iniciales de una canción comercial
   'la-otra-manana-radio-las-palmas-2020': [
-    { texto: '“Les duele la tripita”', href: '/audio/la-otra-manana-2020-fragmento.mp3', nota: 'Un fragmento de 1 min 13 s (minuto 14:13)' },
+    { texto: '“Les duele la tripita”', href: '/audio/la-otra-manana-2020-fragmento.mp3', nota: 'Un fragmento de 1 min 13 s (minuto 14:08)' },
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 25 min' },
   ],
   // La Mirilla (Radio Agüimes), descargadas de iVoox el 2 dic 2026
@@ -48,7 +48,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: 'La entrevista completa', href: '/audio/radio-aguimes-la-mirilla-2021-04-14.mp3', nota: 'La Mirilla · con Jerónimo Romero, Radio Agüimes · 11 min' },
   ],
   'radio-aguimes-la-mirilla-2022': [
-    { texto: '“Seño, haznos magia”', href: '/audio/radio-aguimes-la-mirilla-2022-12-23-fragmento.mp3', nota: 'Un fragmento de 1 min 27 s (minuto 11:12)' },
+    { texto: '“Seño, haznos magia”', href: '/audio/radio-aguimes-la-mirilla-2022-12-23-fragmento.mp3', nota: 'Un fragmento de 1 min 27 s (minuto 11:05)' },
     { texto: 'La entrevista completa', href: '/audio/radio-aguimes-la-mirilla-2022-12-23.mp3', nota: 'La Mirilla · con Jerónimo Romero, Radio Agüimes · 22 min' },
   ],
   // Radio Faro, «El Batiburrillo» con Nery Pérez (iVoox «Sin los peces hablaran», 2 dic 2026)
@@ -62,12 +62,12 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   // La Otra Mañana 2020 (archivo de Drive «Entrevistas SLPH (archivo)»)
   'la-otra-manana-vuelta-al-magazine-2020': [
-    { texto: '“Hola, soy Bella Azul”', href: '/audio/la-otra-manana-2020-06-05-fragmento.mp3', nota: 'Un fragmento de 1 min (minuto 11:56)' },
+    { texto: '“Hola, soy Bella Azul”', href: '/audio/la-otra-manana-2020-06-05-fragmento.mp3', nota: 'Un fragmento de 1 min (minuto 11:46)' },
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-06-05.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 17 min' },
   ],
   'la-otra-manana-octubre-2020': [
-    { texto: '“La cara y la cruz del plástico”', href: '/audio/la-otra-manana-2020-10-21-fragmento.mp3', nota: 'Un fragmento de 1 min 31 s (minuto 2:14)' },
-    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-10-21.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 15 min' },
+    { texto: '“La cara y la cruz del plástico”', href: '/audio/la-otra-manana-2020-10-21-fragmento.mp3', nota: 'Un fragmento de 1 min 31 s (minuto 2:04)' },
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-10-21.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 14 min' },
   ],
   // X La Cara (Radio ECCA), 13 feb 2021, iVoox; la encontró Cristina García
   'radio-ecca-2021': [
@@ -79,12 +79,12 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2024-06-06.mp3', nota: 'Radio Las Palmas · con Dulce María Facundo · 12 min' },
   ],
   'radio-las-palmas-nino-hospitalizado-2025': [
-    { texto: '“Una historia personal”', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13-fragmento.mp3', nota: 'Un fragmento de 40 s (minuto 2:37)' },
+    { texto: '“Una historia personal”', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13-fragmento.mp3', nota: 'Un fragmento de 40 s (minuto 2:24)' },
     { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13.mp3', nota: 'Buenos Días a las 8 · con Dulce María Facundo · 6 min' },
   ],
   'radio-las-palmas-leon-y-castillo-2025': [
-    { texto: '“Cuando se quiere, se puede”', href: '/audio/radio-las-palmas-dulce-maria-2025-06-12-fragmento.mp3', nota: 'Un fragmento de 20 s (minuto 1:14)' },
-    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2025-06-12.mp3', nota: 'Radio Las Palmas · con Dulce María Facundo · 8 min' },
+    { texto: '“Cuando se quiere, se puede”', href: '/audio/radio-las-palmas-dulce-maria-2025-06-12-fragmento.mp3', nota: 'Un fragmento de 20 s (minuto 1:06)' },
+    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2025-06-12.mp3', nota: 'Radio Las Palmas · con Dulce María Facundo · 9 min' },
   ],
   // Estreno del musical, 2016 (mismos enlaces que en Repercusión › Prensa)
   'si-los-peces-hablaran-denuncia-la-contaminacion-del-medio-marino-la-provincia': [
