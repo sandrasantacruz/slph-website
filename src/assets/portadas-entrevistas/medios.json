@@ -35,12 +35,6 @@
   "programa": "",
   "con": "Mercy García"
  },
- "rocas-y-cotufas": {
-  "tipo": "radio",
-  "medio": "Canarias Radio",
-  "programa": "Rocas y Cotufas",
-  "con": "Kiko Barroso"
- },
  "la-otra-manana-radio-las-palmas-2020": {
   "tipo": "radio",
   "medio": "Radio Las Palmas",
@@ -190,5 +184,11 @@
   "medio": "Radio Las Palmas",
   "programa": "La Otra Mañana",
   "con": "Asunción Benítez"
+ },
+ "roscas-y-cotufas-2020": {
+  "tipo": "radio",
+  "medio": "Canarias Radio",
+  "programa": "Roscas y Cotufas",
+  "con": "Kiko Barroso"
  }
 }

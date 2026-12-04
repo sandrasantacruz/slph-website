@@ -111,6 +111,8 @@ const RENOMBRES: Record<string, string> = {
   'entrevista-en-radio-dunas-3': 'radio-dunas-primera-entrevista-2019',
   'entrevista-en-radio-dunas-2': 'radio-dunas-feria-del-libro-2020',
   'radio-las-palmas': 'radio-las-palmas-la-pequena-betta-2023',
+  // El programa es «Roscas y Cotufas», con s (Sandra, 4 dic 2026)
+  'rocas-y-cotufas': 'roscas-y-cotufas-2020',
 };
 const renombrar = (id: string): string => RENOMBRES[id] ?? id;
 
