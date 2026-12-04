@@ -321,12 +321,27 @@ function highlights(html: string): string {
     .join('');
 }
 
+/** RTVE Play (Sandra, 4 dic 2026: Somos 8 de RTVE Canarias). Reproductor oficial insertable. */
+const RTVE_RE = /^https?:\/\/(?:www\.)?rtve\.es\/play\/videos\/[^/]+\/[^/]+\/(\d+)\/?/i;
+function rtveFigure(url: string): string | null {
+  const m = RTVE_RE.exec(url);
+  if (!m) return null;
+  const src = `https://www.rtve.es/drmn/embed/video/${m[1]}`;
+  return (
+    `<figure class="video-embed" data-embed data-embed-provider="rtve"` +
+    ` data-embed-src="${src}" data-embed-url="${url}">` +
+    `<a class="embed-fallback" href="${url}" target="_blank" rel="noopener noreferrer">` +
+    `Ver este vídeo en RTVE Play</a>` +
+    `</figure>`
+  );
+}
+
 function resolveEmbeds(html: string): string {
   html = highlights(internalLinks(html));
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;
-    const figure = instagramFigure(href) ?? youtubeFigure(href);
+    const figure = instagramFigure(href) ?? youtubeFigure(href) ?? rtveFigure(href);
     if (!figure) return whole;
     const caption = embedCaption(/<a\b[^>]*>([\s\S]*?)<\/a>/i.exec(whole)?.[1] ?? '');
     return caption
