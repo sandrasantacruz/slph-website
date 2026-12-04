@@ -13,6 +13,10 @@ export type Medio = 'escuchar' | 'ver' | 'leer';
 export type Escucha = { texto: string; href: string; nota?: string; medio?: Medio };
 
 export const ESCUCHAS: Record<string, Escucha[]> = {
+  // iVoox La Otra Mañana 2025-07-02, min 11:36-28:23 (encontrada el 4 dic 2026)
+  'la-otra-manana-2025-07-02': [
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2025-07-02.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 17 min' },
+  ],
   // Prensa 2019-2020: páginas guardadas de MMD (Issuu ya no existe). De Crónicas, solo la pág. 50 (la 51 tiene niños) (3 dic 2026)
   'entrevista-en-cronicas-g-c': [
     { texto: 'El artículo completo', href: '/assets/prensa/cronicas-gc-2019-12-pag-50.webp', nota: 'Crónicas GC · diciembre 2019 – enero 2020 · pág. 50', medio: 'leer' },
