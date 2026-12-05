@@ -7,6 +7,24 @@ export type FotoNoticia = { src: string; alt: string; pie: string; ancho: number
 export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[] };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
+  // Fotos de Drive («Eventos_Arguineguín…», dic 2018). Sin caras de escolares de frente: no consta
+  // autorización para estos eventos (Sandra, 5 dic 2026).
+  'biblioteca-publica-municipal-de-mogan': {
+    titulo: 'primera parada: Arguineguín',
+    fotos: [
+      { src: '/assets/noticias/mogan-2018/1-bella-azul-paciencia.webp', ancho: 900, alto: 1200, pie: 'la Bella Azul y doña Paciencia', alt: 'La Bella Azul, una mujer y doña Paciencia sobre el escenario de Arguineguín, junto al cartel de Si los peces hablaran…' },
+      { src: '/assets/noticias/mogan-2018/2-escolares-escenario.webp', ancho: 1200, alto: 900, pie: 'escolares de todo el municipio', alt: 'Escolares sentados de espaldas ante el escenario de Arguineguín, con la pantalla de Si los peces hablaran… al fondo' },
+    ],
+  },
+  // Fotos de Drive («Eventos_Biblioteca de Arucas…», cámara: 20 dic 2018). Escolares solo de espaldas.
+  'biblioteca-municipal-de-arucas': {
+    titulo: 'seis días después, Arucas',
+    fotos: [
+      { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'la Bella Azul, ante los escolares', alt: 'La Bella Azul habla en el escenario del auditorio de la Biblioteca de Arucas ante escolares sentados de espaldas' },
+      { src: '/assets/noticias/arucas-2018/3-bella-azul-cartel.webp', ancho: 900, alto: 1200, pie: 'el mar, en la biblioteca', alt: 'La Bella Azul junto al cartel de Si los peces hablaran… y una ilustración del cuento en la Biblioteca de Arucas' },
+      { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'con el equipo de la biblioteca', alt: 'Tres mujeres con diademas de algas, la Bella Azul y doña Paciencia posan junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
+    ],
+  },
   // Fotos de Museos del Cabildo (correo de Luz Fleitas, 30 jul 2025). Hay autorización para el
   // alumnado del CEIP Príncipe de Asturias (Sandra, 5 dic 2026). Originales en Drive › Prensa escrita.
   'oceanos-2025-museo-leon-y-castillo': {
