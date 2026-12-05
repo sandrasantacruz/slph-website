@@ -7,37 +7,41 @@ import Ola from '../../components/Ola.astro';
 // la Asociación AL TRES (subvención) y el Cabildo (1.ª edición). La Red de Puntos Azules es
 // una propuesta nueva para bibliotecas.
 
+// Ordenadas por DECISIÓN, no por tipo de entidad (Sandra, 5 dic 2026): contratar, patrocinar o
+// sumarse como persona son decisiones distintas, con motivaciones distintas. Patrocinio confirmado
+// por Sandra: el logo sale en lo que se patrocina y en la web (noticias) y en las redes; se puede
+// patrocinar: nuevas ediciones, funciones gratuitas para escolares, proyectos sociales (Oncología).
 const formas = [
   {
     icon: 'game-icons:theater',
-    para: 'para entidades',
+    para: 'contratar una actividad',
     titulo: 'Lleva SLPH a tu espacio',
-    texto: 'Colegios, bibliotecas, museos, ayuntamientos o empresas: llevamos a tu espacio talleres, espectáculos, conferencias o un evento a medida. Más de 60 entidades ya lo han hecho.\n¿Te subes a bordo de esta travesía?',
+    texto: 'Colegios, bibliotecas, museos, ayuntamientos o asociaciones culturales y medioambientales: llevamos a tu espacio talleres, espectáculos, conferencias o un evento a medida. Más de 60 entidades ya lo han hecho.\n¿Te subes a bordo de esta travesía?',
     enlaces: [
       { href: '/programa#formatos', label: 'Ver los formatos' },
       { href: '/contacto', label: 'Escríbenos' },
     ],
   },
   {
+    icon: 'game-icons:shaking-hands',
+    para: 'patrocinar un proyecto',
+    titulo: 'Impulsa lo que viene',
+    texto: 'Empresas, fundaciones e instituciones pueden hacer posibles nuevas ediciones del cuento, funciones gratuitas para escolares o proyectos sociales como el de Oncología Infantil. Tu logo aparece en lo que patrocinas, en nuestra web, en las noticias y en las redes.\nAsí nacieron la 1.ª edición (Cabildo de Gran Canaria y Fundación Belén María) y la 3.ª con su cuadernillo (Candidatura LPGC 2031, con Sagulpa a través de ALTRES y el Centro de Danza Sandra Santa Cruz).\n¿Impulsamos juntos el próximo?',
+    enlaces: [{ href: '/contacto', label: 'Hablemos' }],
+  },
+  {
     icon: 'game-icons:megaphone',
-    para: 'para ti',
+    para: 'sumarte como persona',
     titulo: 'Comparte el mensaje',
-    texto: 'Únete al Club SLPH: cuéntale a alguien lo que has aprendido sobre el mar y asegúrate de que se lo cuente a otra persona. Y en el día a día, gestos sencillos: reciclar y reutilizar.',
+    texto: 'Únete al Club SLPH: cuéntale a alguien lo que has aprendido sobre el mar y asegúrate de que se lo cuente a otra persona. Y en el día a día, gestos sencillos: reciclar y reutilizar. Comprar o regalar nuestro cuento y el cuadernillo de actividades también sostiene el proyecto.',
     // Gara (alumna del Centro de Danza; permiso de su familia, 26 nov 2026), en un trabajo
     // del cole sobre Gran Canaria: “¡No, no, no a la contaminación!”. 10 s, bucle, sin sonido.
     video: { src: '/assets/colabora/gara-mensaje.mp4', poster: '/assets/colabora/gara-mensaje.webp', pie: 'Gara lo contó en un trabajo del cole' },
     enlaces: [
       { href: '/club', label: 'Únete al Club SLPH' },
+      { href: '/comprar', label: 'El cuento' },
       { href: 'https://www.instagram.com/silospeceshablaran', label: 'Instagram', externo: true },
-      { href: '/noticias', label: 'Noticias' },
     ],
-  },
-  {
-    icon: 'game-icons:shaking-hands',
-    para: 'para asociaciones y fundaciones',
-    titulo: 'Impulsa un proyecto',
-    texto: 'SLPH crece gracias a quienes creen en él. La 1.ª edición del cuento fue posible gracias a una subvención del Cabildo de Gran Canaria y al patrocinio de la Fundación Belén María. La 3.ª y su cuadernillo, el patrocinio de la Candidatura LPGC 2031, con la ayuda de Sagulpa (a través de la asociación ALTRES) y del Centro de Danza Sandra Santa Cruz. Si tu asociación, fundación o institución quiere impulsar un nuevo proyecto, hablemos.',
-    enlaces: [{ href: '/contacto', label: 'Escríbenos' }],
   },
 ];
 
@@ -45,7 +49,7 @@ const ventajas = [
   { icon: 'game-icons:microscope', titulo: 'Rigor científico', texto: 'Contenidos supervisados por investigadoras del Instituto ECOAQUA de la ULPGC.' },
   { icon: 'game-icons:puzzle', titulo: 'A tu medida', texto: 'Se puede adaptar a cada espacio, público y presupuesto.' },
   { icon: 'game-icons:podium', titulo: 'Impacto demostrado', texto: 'Más de 3.000 escolares, más de 60 entidades y más de 30 colegios.' },
-  { icon: 'game-icons:radar-sweep', titulo: 'Visibilidad', texto: 'Televisión Canaria, la prensa y la radio se han hecho eco del programa.' },
+  { icon: 'game-icons:radar-sweep', titulo: 'Visibilidad', texto: 'La televisión, la radio y la prensa se han hecho eco del programa.' },
   { icon: 'game-icons:calendar', titulo: 'Fechas señaladas', texto: 'El Día Mundial de los Océanos, del Libro o de las Bibliotecas, con una propuesta con sentido.' },
   { icon: 'game-icons:graduate-cap', titulo: 'Valor educativo', texto: 'Alineado con los ODS, la LOMLOE y el DUA, y avalado por el profesorado.' },
   { icon: 'game-icons:family-house', titulo: 'Llega a las familias', texto: 'Los peques se llevan el mensaje a casa y lo contagian.' },
@@ -71,7 +75,7 @@ const ventajas = [
           <p class="mt-5 font-hand text-xl leading-tight text-celeste sm:text-2xl">{f.para}</p>
           <h3 class="mt-2 font-display text-2xl leading-tight text-caparol sm:text-3xl">{f.titulo}</h3>
           <div class:list={['mt-3 space-y-3 text-base leading-relaxed text-caparol/85', !f.video && 'flex-1']}>
-            {f.texto.split('\n').map((t, k) => <p class={k > 0 ? 'font-hand text-xl leading-snug text-arena sm:text-2xl' : undefined}>{t}</p>)}
+            {f.texto.split('\n').map((t, k) => <p class={k > 0 && t.length < 60 ? 'font-hand text-xl leading-snug text-arena sm:text-2xl' : k > 0 ? 'text-sm leading-relaxed text-caparol/70' : undefined}>{t}</p>)}
           </div>
           {f.video && (
             <figure class="mt-5 flex-1">
@@ -126,7 +130,7 @@ const ventajas = [
 <section id="entidades" class="relative isolate scroll-mt-28 overflow-hidden pb-20 sm:pb-28">
   <div class="mx-auto max-w-6xl px-6">
     <div class="reveal max-w-3xl">
-      <p class="font-hand text-3xl leading-none text-celeste sm:text-4xl">para entidades</p>
+      <p class="font-hand text-3xl leading-none text-celeste sm:text-4xl">si contratas una actividad</p>
       <h2 class="mt-3 font-display text-[clamp(2rem,5vw,3.5rem)] leading-[0.95] text-caparol">
         Qué gana <Ola class="text-arena">tu entidad</Ola>
       </h2>
