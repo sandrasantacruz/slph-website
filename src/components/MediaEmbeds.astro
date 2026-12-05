@@ -179,7 +179,11 @@
       // Gemerkt wird das Seitenverhältnis der Medienfläche, nicht ihre Höhe:
       // Instagram meldet nur einmal, beim Laden. Nach einer Drehung des Geräts
       // wäre eine gespeicherte Pixelhöhe falsch, das Verhältnis bleibt richtig.
-      const width = fig.clientWidth;
+      // En los vídeos verticales ampliados (.ig-recorte, ver global.css) el iframe es más ancho que el
+      // marco: la proporción se mide respecto al iframe, o el ajuste anularía la ampliación (5 dic 2026).
+      const width = fig.classList.contains('ig-recorte')
+        ? (fig.querySelector('iframe')?.clientWidth ?? fig.clientWidth)
+        : fig.clientWidth;
       const media = height - HEAD - FOOT;
       if (width > 0 && media > 0) {
         fig.style.setProperty('--ig-ratio', String(media / width));

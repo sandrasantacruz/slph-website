@@ -687,8 +687,11 @@ media-player media-provider video {
   margin-left: -4px;
 }
 
-/* Vídeo vertical dentro de la caja 4:5 de Instagram: se amplía el iframe hasta que el
-   vídeo ocupa todo el ancho y las franjas negras quedan fuera del marco (Pedagopria). */
+/* Vídeo vertical dentro de la caja 4:5 de Instagram (Pedagopria, Suma Festival…): Instagram llena
+   siempre su caja 4:5 y centra el vídeo vertical con dos franjas negras. Se amplía el iframe hasta que
+   el vídeo ocupa todo el ancho y se centra: las franjas quedan fuera del marco. OJO: MediaEmbeds.astro
+   recalcula --ig-ratio con el aviso MEASURE de Instagram; en .ig-recorte debe medir el iframe, no el
+   marco, o se anula la ampliación (comprobado reproduciendo los vídeos, 5 dic 2026). */
 .prose-slph figure.ig-embed.ig-recorte iframe {
   --zoom: calc(var(--ig-video) / var(--ig-ratio, 1.25));
   width: calc(100% * var(--zoom));

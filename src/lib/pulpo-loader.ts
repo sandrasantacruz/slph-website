@@ -237,6 +237,11 @@ const YT_START_RE = /[?&](?:t|start)=(\d+)s?(?:&|$)/i;
  */
 const IG_VIDEO_RATIO: Record<string, number> = {
   Cqdh8nco5yO: 768 / 432, // Pedagopria, directo 9:16
+  // Revisión de todos los vídeos de Instagram (5 dic 2026, yt-dlp): los verticales 9:16
+  DLDU3YwokwE: 1280 / 720, // Suma Festival de Tenerife
+  DB52juVI3Ej: 1280 / 720, // Charlas de Bolsillo
+  DLNRypyqted: 1280 / 720, // Rumbo a Fuerteventura
+  DRPFDQyDzs8: 640 / 360, // Proyecto TAC de arquitectura urbana
 };
 
 function instagramFigure(url: string): string | null {
