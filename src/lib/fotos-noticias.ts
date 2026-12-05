@@ -13,7 +13,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     titulo: 'la Casa-Museo, vestida de mar',
     fotos: [
       { src: '/assets/noticias/leon-y-castillo-2025/2-patio-logo.webp', ancho: 1200, alto: 900, pie: 'el mar entra en el museo', alt: 'Patio de la Casa-Museo León y Castillo con una red cargada de botellas de plástico, el cartel de Si los peces hablaran… y los retratos de los hermanos León y Castillo' },
-      { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada.webp', ancho: 1200, alto: 900, pie: 'los peces espada y la Bella Azul', alt: 'Bailarinas con tutú negro y espadas, la Bella Azul y otro personaje en escena, ante una pared de bloques de plástico' },
+      { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada.webp', ancho: 960, alto: 1200, pie: 'los peces espada y la Bella Azul', alt: 'Dos peces espada con tutú negro y espada y la Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
       { src: '/assets/noticias/leon-y-castillo-2025/5-actividad.webp', ancho: 900, alto: 1200, pie: 'atentos a la pantalla', alt: 'El alumnado sigue la representación, con la pantalla y los bloques de plástico al fondo' },
       { src: '/assets/noticias/leon-y-castillo-2025/6-retrato.webp', ancho: 900, alto: 1200, pie: 'junto a un León y Castillo', alt: 'Retrato pintado de uno de los hermanos León y Castillo junto al cartel de Si los peces hablaran… y una papelera de reciclaje' },
     ],
