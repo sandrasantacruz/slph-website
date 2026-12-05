@@ -341,8 +341,28 @@ function rtveFigure(url: string): string | null {
   );
 }
 
+/**
+ * Firma común de SLPH (Sandra, 5 dic 2026): «¡No te quedes de Aletas Cruzadas! Gracias por
+ * acompañarnos en esta travesía. 💙» ya no forma parte del texto de cada noticia, sino de la
+ * plantilla (FirmaSLPH.astro), siempre igual y después de enlaces y audios. Aquí se quita del
+ * FINAL del cuerpo, si viene escrita en el CMS; los agradecimientos que la precedan en el mismo
+ * párrafo se quedan como párrafo propio. La frase dentro del relato (p. ej. «Día del Libro») no se toca.
+ */
+const FIRMA_FINAL =
+  /\s*!?\s*(?:==)?¡No te quedes de Aletas Cruzadas!(?:==)?\s*(?:Gracias por acompañarnos en esta travesía\.)?\s*(?:💙)?\s*(?:<br\s*\/?>)?\s*$/;
+function quitarFirma(html: string): string {
+  let h = html.replace(/(?:\s*<p>\s*(?:<br\s*\/?>)?\s*<\/p>)+\s*$/, '');
+  // La firma partida en dos párrafos (concierto sinfónico de la OFGC)
+  h = h.replace(/<p>\s*Gracias por acompañarnos en esta travesía\.\s*💙\s*(?:<br\s*\/?>)?\s*<\/p>\s*$/, '');
+  const m = /<p>((?:(?!<p>)[\s\S])*?)<\/p>\s*$/.exec(h);
+  if (!m || !FIRMA_FINAL.test(m[1])) return h;
+  const resto = m[1].replace(FIRMA_FINAL, '').trim();
+  const vacio = !resto.replace(/<[^>]+>|&nbsp;|\s/g, '');
+  return h.slice(0, m.index) + (vacio ? '' : `<p>${resto}</p>`);
+}
+
 function resolveEmbeds(html: string): string {
-  html = highlights(internalLinks(html));
+  html = highlights(internalLinks(quitarFirma(html)));
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;

@@ -1,0 +1,15 @@
+---
+/**
+ * Firma editorial permanente de SLPH (Sandra, 5 dic 2026). Cierra todas las noticias, hablen de
+ * lo que hablen, y devuelve al lector a la misma identidad. Va después del desarrollo, las fotos,
+ * los agradecimientos propios y los enlaces/audios de cada noticia, y antes de «Sigue navegando».
+ * El texto ya no se escribe en el CMS: el cargador lo quita del final del cuerpo (quitarFirma).
+ */
+import SeparadorCaracola from './SeparadorCaracola.astro';
+---
+
+<footer class="mx-auto mt-14 max-w-3xl px-4 text-center" aria-label="Firma de Si los peces hablaran…">
+  <SeparadorCaracola motivo="botella" revelar={false} />
+  <p class="mt-6 font-hand text-3xl leading-tight text-arena sm:text-4xl">¡No te quedes de Aletas Cruzadas!</p>
+  <p class="mt-2 text-lg text-balance text-caparol/85 sm:text-xl">Gracias por acompañarnos en esta travesía. <span aria-hidden="true">💙</span></p>
+</footer>

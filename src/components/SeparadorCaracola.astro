@@ -12,13 +12,15 @@ interface Props {
   class?: string;
   /** 'globo': la bola del mundo “Save the planet” en lugar de las conchas (encima de los ODS). */
   motivo?: 'caracola' | 'globo' | 'botella';
+  /** false en páginas sin el script de aparición (las noticias): si no, el separador se queda invisible. */
+  revelar?: boolean;
 }
-const { class: className, motivo = 'caracola' } = Astro.props;
+const { class: className, motivo = 'caracola', revelar = true } = Astro.props;
 const globo = motivo === 'globo';
 const botella = motivo === 'botella';
 ---
 
-<div class:list={['sep-caracola reveal', globo && 'sep-globo', botella && 'sep-botella', className]} aria-hidden="true">
+<div class:list={['sep-caracola', revelar && 'reveal', globo && 'sep-globo', botella && 'sep-botella', className]} aria-hidden="true">
   <span class="ola ola-izq"></span>
   {botella ? (
     <img src="/assets/contacto-botella.webp" alt="" width="377" height="420" loading="lazy" decoding="async" />
