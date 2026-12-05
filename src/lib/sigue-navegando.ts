@@ -8,7 +8,7 @@
 export type Destino = { href: string; antetitulo: string; texto: string };
 
 const D = {
-  medios: { href: '/repercusion/en-los-medios', antetitulo: 'en los medios', texto: 'Todas nuestras entrevistas' },
+  medios: { href: '/repercusion/en-los-medios', antetitulo: 'en los medios', texto: 'Zambúllete en nuestras entrevistas' },
   autora: { href: '/autor', antetitulo: 'la autora', texto: 'Conoce a Sandra Santa Cruz' },
   programadores: { href: '/programa#para-programadores', antetitulo: 'para programadores', texto: 'Programa el mar' },
   galeriaEsp: { href: '/galeria#espectaculos', antetitulo: 'galería', texto: 'Los espectáculos, en imágenes' },
