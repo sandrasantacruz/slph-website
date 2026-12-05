@@ -1,7 +1,7 @@
 {
  "rtv-canarias": {
   "tipo": "tv",
-  "medio": "Televisión Canaria",
+  "medio": "RTVE Canarias",
   "programa": "Cerca de ti",
   "con": "Raquel Falcón"
  },
@@ -19,7 +19,7 @@
  },
  "entrevista-en-cerca-de-ti": {
   "tipo": "tv",
-  "medio": "Televisión Canaria",
+  "medio": "RTVE Canarias",
   "programa": "Cerca de ti",
   "con": "Roberto Herrera"
  },
