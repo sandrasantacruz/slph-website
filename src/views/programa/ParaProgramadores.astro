@@ -33,6 +33,14 @@ const propuestas = [
 
 const claves = ['Aprox. 1 hora', 'Público familiar y escolar', 'Sin límite de aforo', 'Elenco profesional', 'Música grabada por la OFGC'];
 const flecha = 'M5 12h14M13 6l6 6-6 6';
+
+// Fotos del Día Mundial de los Océanos 2026 en el Centro Jesús Arencibia (Descargas de Sandra, inéditas en la web).
+// Plano corto, medio y general: la danza, el elenco y el escenario (Sandra, 5 dic 2026).
+const fotos = [
+  { src: 'jesus-arencibia-2026-danza-medusa', pie: 'la danza', giro: 'tilt-l1', alt: 'Una bailarina sostiene una medusa sobre el escenario de Si los peces hablaran…, con luz violeta' },
+  { src: 'jesus-arencibia-2026-elenco', pie: 'el elenco', giro: 'tilt-r1', alt: 'Tres intérpretes con trajes de baño de rayas y aletas ante un fondo de coral en Si los peces hablaran…' },
+  { src: 'jesus-arencibia-2026-escenario', pie: 'el escenario', giro: 'tilt-l1', alt: 'Escenario completo de Si los peces hablaran… con focos, pantalla y la primera fila del público, en el Centro Jesús Arencibia' },
+];
 ---
 
 <section id="para-programadores" aria-labelledby="para-programadores-titulo" class="relative isolate scroll-mt-24 py-16 sm:py-20">
@@ -49,6 +57,16 @@ const flecha = 'M5 12h14M13 6l6 6-6 6';
         Fundacionales de Las Palmas de Gran Canaria y el auditorio de Corralejo, en Fuerteventura, entre otros.
       </p>
     </div>
+
+    <ul class="reveal reveal-delay-1 mx-auto mt-10 grid max-w-5xl gap-8 sm:grid-cols-3 sm:gap-6" aria-label="Si los peces hablaran… en escena, Día Mundial de los Océanos 2026">
+      {fotos.map((f) => (
+        <li class:list={['polaroid', f.giro, 'mx-auto w-full max-w-[22rem]']}>
+          <img src={`/assets/programa/${f.src}-960.webp`} srcset={`/assets/programa/${f.src}-640.webp 640w, /assets/programa/${f.src}-960.webp 960w`} sizes="(min-width: 640px) 30vw, 90vw" alt={f.alt} width="960" height="640" class="aspect-[3/2] w-full object-cover" loading="lazy" decoding="async" />
+          <span class="absolute inset-x-3 bottom-2 text-center font-hand text-lg text-azul sm:text-xl">{f.pie}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="reveal mt-4 text-center text-sm text-caparol/60">Día Mundial de los Océanos 2026 · Centro Jesús Arencibia</p>
 
     <ul class="reveal reveal-delay-1 mx-auto mt-10 grid max-w-4xl gap-5 sm:gap-6 md:grid-cols-2">
       {
