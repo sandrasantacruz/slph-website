@@ -1,0 +1,87 @@
+---
+/**
+ * «El viaje continúa» (Sandra, 5 dic 2026): que Repercusión no parezca terminar en lo antiguo.
+ * Tres hitos del año en curso, enlazados a sus noticias, con su foto de portada.
+ * OJO: ACTUALIZAR CADA AÑO (como la edad de la autora en enero): año del antetítulo y las tres tarjetas.
+ */
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import Ola from '../../components/Ola.astro';
+import { coverBox, postPath } from '../../lib/posts';
+import { portadaDe } from '../../lib/portadas';
+
+const ANIO = '2026';
+const hitos = [
+  {
+    id: 'oxigenar-hospitales-infantiles',
+    mes: 'febrero',
+    titulo: 'El cuento llega a Oncología Infantil',
+    texto: 'Una edición especial del cuento y su cuadernillo para acompañar a los niños hospitalizados y a sus familias.',
+  },
+  {
+    id: 'dia-mundial-de-los-oceanos-2026',
+    mes: 'junio',
+    titulo: 'El Día de los Océanos, en La Palma y en Gran Canaria',
+    texto: 'Del musical para escolares en Tijarafe al espectáculo del Centro Jesús Arencibia, dentro de las Fiestas Fundacionales.',
+    // la portada de la noticia es el busto de Jesús Arencibia: aquí, una foto del espectáculo, inédita y distinta de las de Programa
+    foto: { src: '/assets/programa/jesus-arencibia-2026-tortuga', alt: 'La tortuga y dos intérpretes de Si los peces hablaran… en el escenario del Centro Jesús Arencibia, junio de 2026' },
+  },
+  {
+    id: 'publicar-feria-del-libro-de-teror',
+    mes: 'octubre',
+    titulo: 'La tercera edición del cuento',
+    texto: 'Presentada en la Feria del Libro de Teror, ahora también en tapa blanda para llegar a más lugares.',
+  },
+];
+
+const posts = await getCollection('posts');
+const tarjetas = hitos.map((h) => {
+  const p = posts.find((x) => x.id === h.id);
+  const cover = p ? portadaDe(p) : null;
+  return { ...h, href: p ? postPath(p) : `/noticias/${h.id}`, cover };
+});
+---
+
+<section id="viaje" class="relative isolate scroll-mt-28 py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="reveal mx-auto max-w-3xl text-center">
+      <p class="font-hand text-2xl text-celeste sm:text-3xl">{ANIO}</p>
+      <h2 class="mt-2 font-display text-[clamp(2rem,5.5vw,3.75rem)] leading-[1.05] text-caparol">
+        El viaje <Ola class="whitespace-nowrap text-arena">continúa</Ola>
+      </h2>
+      <p class="mt-5 text-base leading-relaxed text-caparol/85 sm:text-lg">
+        <em class="not-italic text-arena">Si los peces hablaran…</em> sigue abriendo puertas.
+        Estos son algunos de los momentos de este año.
+      </p>
+    </div>
+
+    <ul class="mt-10 grid gap-6 md:grid-cols-3">
+      {tarjetas.map((t, i) => {
+        const box = t.cover ? coverBox(t.cover, 900, [400, 800]) : null;
+        return (
+          <li class={`reveal reveal-delay-${i + 1}`}>
+            <a href={t.href} class="group flex h-full flex-col overflow-hidden rounded-2xl border border-arena/25 bg-azul/50 ring-1 ring-caparol/10 transition duration-300 hover:-translate-y-1 hover:border-arena/60">
+              <div class="relative aspect-[3/2] overflow-hidden bg-azul/40">
+                {t.foto ? (
+                  <img src={`${t.foto.src}-960.webp`} srcset={`${t.foto.src}-640.webp 640w, ${t.foto.src}-960.webp 960w`} sizes="(min-width: 768px) 360px, 90vw" alt={t.foto.alt} width="960" height="640" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                ) : t.cover && (
+                  <Image src={t.cover.src} alt={t.cover.alt ?? ''} width={box!.width} height={box!.height} widths={box!.widths} fit="cover" position={box!.position}
+                    sizes="(min-width: 768px) 360px, 90vw" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                )}
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <span class="font-display text-sm tracking-[0.3em] text-celeste uppercase">{t.mes}</span>
+                <span class="mt-2 font-display text-xl leading-tight text-caparol group-hover:text-arena">{t.titulo}</span>
+                <span class="mt-3 flex-1 text-base leading-relaxed text-caparol/80">{t.texto}</span>
+                <span class="mt-5 inline-flex items-center gap-2 font-display text-xs tracking-[0.2em] text-arena uppercase">
+                  Leer la noticia
+                  <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                </span>
+              </div>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</section>
