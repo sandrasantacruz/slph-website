@@ -13,9 +13,9 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     titulo: 'SLPH llena de mar la Casa-Museo',
     fotos: [
       { src: '/assets/noticias/leon-y-castillo-2025/2-patio-logo.webp', ancho: 1200, alto: 900, pie: 'dejando huella en cada visitante', alt: 'Patio de la Casa-Museo León y Castillo con una red cargada de botellas de plástico, el cartel de Si los peces hablaran… y los retratos de los hermanos León y Castillo' },
-      { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada.webp', ancho: 960, alto: 1200, pie: 'los peces espada y la Bella Azul', alt: 'Dos peces espada con tutú negro y espada y la Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
+      { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada-recorte.webp', ancho: 960, alto: 1200, pie: 'los peces espada y la Bella Azul', alt: 'Dos peces espada con tutú negro y espada y la Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
       { src: '/assets/noticias/leon-y-castillo-2025/5-actividad.webp', ancho: 900, alto: 1200, pie: 'Colorines pide estar atentos a la pantalla', alt: 'El alumnado sigue la representación, con la pantalla y los bloques de plástico al fondo' },
-      { src: '/assets/noticias/leon-y-castillo-2025/6-retrato.webp', ancho: 900, alto: 1200, pie: 'junto a un León y Castillo', alt: 'Retrato pintado de uno de los hermanos León y Castillo junto al cartel de Si los peces hablaran… y una papelera de reciclaje' },
+      { src: '/assets/noticias/leon-y-castillo-2025/6-retrato.webp', ancho: 900, alto: 1200, pie: 'junto a Fernando León y Castillo', alt: 'Retrato pintado de Fernando León y Castillo junto al cartel de Si los peces hablaran… y una papelera de reciclaje' },
     ],
   },
   // Permiso de Marta, la madre de Noa (confirmado por Sandra, 1 dic 2026)
