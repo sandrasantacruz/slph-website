@@ -10,7 +10,7 @@ export type Destino = { href: string; antetitulo: string; texto: string };
 const D = {
   medios: { href: '/repercusion/en-los-medios', antetitulo: 'en los medios', texto: 'Zambúllete en nuestras entrevistas' },
   autora: { href: '/autor', antetitulo: 'la autora', texto: 'Conoce a Sandra Santa Cruz' },
-  programadores: { href: '/programa#para-programadores', antetitulo: 'para programadores', texto: 'Programa el mar' },
+  programadores: { href: '/programa#para-programadores', antetitulo: 'para teatros y ayuntamientos', texto: 'Lleva el espectáculo a tu escenario' },
   galeriaEsp: { href: '/galeria#espectaculos', antetitulo: 'galería', texto: 'Los espectáculos, en imágenes' },
   aula: { href: '/programa#para-tu-centro', antetitulo: 'para el profesorado', texto: 'Lleva el mar a tu aula' },
   galeriaAulas: { href: '/galeria#talleres', antetitulo: 'galería', texto: 'En las aulas, en imágenes' },
