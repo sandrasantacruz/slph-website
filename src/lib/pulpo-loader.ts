@@ -470,6 +470,7 @@ export function pulpoPosts(options: PulpoPostsOptions = {}): Loader {
                 }
               : undefined,
             tags: Array.isArray(rec.tags) ? (rec.tags as string[]) : [],
+            category: (rec.category as string) || undefined,
             author: (rec.author as string) || undefined,
             updated: isoDate(rec.updated),
           },

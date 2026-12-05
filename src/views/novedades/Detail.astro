@@ -10,6 +10,7 @@ import { coverBox, isPastEvent, postPath, type Post } from '../../lib/posts';
 import { portadaDe } from '../../lib/portadas';
 import { ESCUCHAS } from '../../lib/escuchas';
 import EscuchaEntrevista from '../../components/EscuchaEntrevista.astro';
+import SigueNavegando from '../../components/SigueNavegando.astro';
 import mediosEntrevistas from '../../assets/portadas-entrevistas/medios.json';
 import { FOTOS_NOTICIAS } from '../../lib/fotos-noticias';
 import FotosNoticia from '../../components/FotosNoticia.astro';
@@ -224,6 +225,7 @@ const itemSchema = isEvent
     </div>
     {FOTOS_NOTICIAS[post.id] && <FotosNoticia galeria={FOTOS_NOTICIAS[post.id]} />}
     {ESCUCHAS[post.id] && <EscuchaEntrevista escuchas={ESCUCHAS[post.id]} />}
+    <SigueNavegando id={post.id} category={post.data.category} />
     <MediaEmbeds />
 
     {isEvent && location && !isPast && (

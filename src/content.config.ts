@@ -46,6 +46,8 @@ const posts = defineCollection({
       })
       .optional(),
     tags: z.array(z.string()).default([]),
+    /** id de la categoría de pulpo (post_categories); ver src/lib/sigue-navegando.ts */
+    category: z.string().optional(),
     author: z.string().optional(),
     updated: z.coerce.date().optional(),
   }),
