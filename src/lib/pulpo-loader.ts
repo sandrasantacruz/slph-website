@@ -361,12 +361,29 @@ function quitarFirma(html: string): string {
   return h.slice(0, m.index) + (vacio ? '' : `<p>${resto}</p>`);
 }
 
+/**
+ * Vídeos propios (Sandra, 5 dic 2026): cortes nuestros en /videos (p. ej. solo la entrevista de
+ * un programa de RTVE, cuyo reproductor no deja empezar en un minuto concreto). En pulpo basta un
+ * enlace a https://silospeceshablaran.com/videos/<nombre>.mp4 en su propio párrafo; el texto del
+ * enlace es el pie. Portada: /videos/<nombre>-poster.webp. preload="none": no pesa hasta pulsar.
+ */
+const VIDEO_PROPIO_RE = /^(?:https?:\/\/(?:www\.)?silospeceshablaran\.com)?(\/videos\/[a-z0-9-]+)\.mp4$/i;
+function videoPropioFigure(url: string): string | null {
+  const m = VIDEO_PROPIO_RE.exec(url);
+  if (!m) return null;
+  return (
+    `<figure class="video-embed video-propio">` +
+    `<video controls playsinline preload="none" poster="${m[1]}-poster.webp" src="${m[1]}.mp4"></video>` +
+    `</figure>`
+  );
+}
+
 function resolveEmbeds(html: string): string {
   html = highlights(internalLinks(quitarFirma(html)));
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;
-    const figure = instagramFigure(href) ?? youtubeFigure(href) ?? rtveFigure(href);
+    const figure = instagramFigure(href) ?? youtubeFigure(href) ?? rtveFigure(href) ?? videoPropioFigure(href);
     if (!figure) return whole;
     const caption = embedCaption(/<a\b[^>]*>([\s\S]*?)<\/a>/i.exec(whole)?.[1] ?? '');
     return caption
