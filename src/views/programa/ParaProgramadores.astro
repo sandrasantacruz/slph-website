@@ -1,0 +1,94 @@
+---
+/**
+ * «Programa el mar»: el bloque para quien programa (teatros, ayuntamientos, festivales).
+ * Hermano de «Lleva el mar a tu aula» (ParaTuCentro.astro). Sandra, 5 dic 2026: el carácter
+ * profesional de las propuestas artísticas no estaba tan claro como su dimensión educativa.
+ * Datos confirmados por Sandra: elenco siempre profesional (varía según la fecha), duración
+ * aprox. 1 hora, suena la música original grabada por la OFGC. El concierto sinfónico de 2021
+ * fue un proyecto exclusivo de la Fundación OFGC: NO se ofrece como formato.
+ * Sin límite de aforo (Sandra: «nos da igual bailar para 100 personas que para 1000»); lo que importa
+ * es que el espacio reúna las condiciones. La ficha técnica varía según la propuesta y el escenario.
+ * La iluminación y el sonido los pone el espacio escénico (Sandra, 5 dic 2026).
+ */
+import { Icon } from 'astro-icon/components';
+import Ola from '../../components/Ola.astro';
+import { SETTINGS, mailHref } from '../../lib/settings';
+
+const correo = SETTINGS.email
+  ? `${mailHref(SETTINGS.email)}?subject=${encodeURIComponent('Ficha técnica y propuesta de Si los peces hablaran…')}`
+  : '';
+
+const propuestas = [
+  {
+    icono: 'game-icons:theater',
+    titulo: 'El musical',
+    texto: 'Teatro-danza para público familiar y escolar, con los personajes del cuento, marionetas y un soporte audiovisual que acerca la contaminación marina incluso a los más pequeños.',
+  },
+  {
+    icono: 'game-icons:ballerina-shoes',
+    titulo: 'Performances y eventos a medida',
+    texto: 'Para efemérides como el Día Mundial de los Océanos o el Día del Libro, ferias y programación cultural: diseñamos la propuesta según tu espacio, tu público y tu fecha.',
+  },
+];
+
+const claves = ['Aprox. 1 hora', 'Público familiar y escolar', 'Sin límite de aforo', 'Elenco profesional', 'Música grabada por la OFGC'];
+const flecha = 'M5 12h14M13 6l6 6-6 6';
+---
+
+<section id="para-programadores" aria-labelledby="para-programadores-titulo" class="relative isolate scroll-mt-24 py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="reveal mx-auto max-w-3xl text-center">
+      <p class="font-hand text-2xl text-celeste sm:text-3xl">para teatros, ayuntamientos y festivales</p>
+      <h2 id="para-programadores-titulo" class="mt-2 font-display text-[clamp(2rem,5.5vw,3.75rem)] leading-[1.05] text-caparol">
+        Programa <Ola class="whitespace-nowrap text-arena">el mar</Ola>
+      </h2>
+      <p class="mt-5 text-base leading-relaxed text-caparol/85 sm:text-lg">
+        Espectáculos de teatro-danza interpretados por la Compañía de Danza Sandra Santa Cruz y un elenco de
+        artistas profesionales, con <span class="text-arena">música original grabada por la Orquesta Filarmónica de Gran Canaria</span>.
+        Desde 2016 han pasado por el Teatro CICCA, Poema del Mar, el Suma Festival de Tenerife, las Fiestas
+        Fundacionales de Las Palmas de Gran Canaria y el auditorio de Corralejo, en Fuerteventura, entre otros.
+      </p>
+    </div>
+
+    <ul class="reveal reveal-delay-1 mx-auto mt-10 grid max-w-4xl gap-5 sm:gap-6 md:grid-cols-2">
+      {
+        propuestas.map((p) => (
+          <li class="flex flex-col rounded-3xl border border-arena/25 bg-azul/30 p-7">
+            <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-arena/10 text-arena">
+              <Icon name={p.icono} class="h-8 w-8" aria-hidden="true" />
+            </span>
+            <h3 class="mt-4 font-display text-2xl leading-tight text-caparol">{p.titulo}</h3>
+            <p class="mt-3 text-base leading-relaxed text-caparol/85">{p.texto}</p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <ul class="reveal reveal-delay-2 mt-8 flex flex-wrap justify-center gap-3" aria-label="Datos del espectáculo">
+      {claves.map((c) => <li class="rounded-full bg-celeste/15 px-4 py-1.5 font-display text-base text-celeste">{c}</li>)}
+    </ul>
+
+    <div class="reveal reveal-delay-2 mx-auto mt-12 max-w-3xl rounded-3xl bg-azul/40 p-7 text-center ring-1 ring-caparol/15 sm:p-9">
+      <p class="font-display text-2xl text-arena">¿Quieres llevar <em>Si los peces hablaran…</em> a tu espacio?</p>
+      <dl class="mx-auto mt-5 grid max-w-xl gap-3 text-left text-base leading-snug text-caparol/90">
+        <div class="flex flex-col gap-0.5 sm:flex-row sm:gap-2"><dt class="shrink-0 font-semibold text-caparol">Aforo:</dt><dd>sin límite, siempre que el espacio reúna las condiciones técnicas necesarias.</dd></div>
+        <div class="flex flex-col gap-0.5 sm:flex-row sm:gap-2"><dt class="shrink-0 font-semibold text-caparol">Iluminación y sonido:</dt><dd>a cargo del espacio escénico.</dd></div>
+        <div class="flex flex-col gap-0.5 sm:flex-row sm:gap-2"><dt class="shrink-0 font-semibold text-caparol">Ficha técnica:</dt><dd>adaptada a cada propuesta y a cada escenario.</dd></div>
+      </dl>
+      <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-caparol/90">
+        Indícanos la fecha y el espacio, y te enviaremos la ficha técnica y el presupuesto.
+      </p>
+      <div class="mt-7 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+        {correo && (
+          <a href={correo} class="group inline-flex items-center gap-3 rounded-full bg-arena px-7 py-3 font-display text-xl text-azul shadow-lg transition hover:brightness-95 sm:text-2xl">
+            Pide la ficha técnica
+            <svg viewBox="0 0 24 24" class="h-5 w-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d={flecha} /></svg>
+          </a>
+        )}
+        <a href="/contacto" class="font-display text-lg text-celeste underline decoration-celeste/40 underline-offset-4 transition hover:text-arena hover:decoration-arena">
+          Otras formas de contacto
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
