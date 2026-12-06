@@ -71,7 +71,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
       { src: '/assets/noticias/alisios-2020/5-alumna-43.webp', ancho: 1200, alto: 900, pie: 'con una alumna de su Centro de Danza', alt: 'Sandra Santa Cruz abraza a una alumna del Centro de Danza junto al cartel de Si los peces hablaran…, en la carpa de El Libro Técnico' },
       { src: '/assets/noticias/alisios-2020/3-cuento-43.webp', ancho: 1200, alto: 900, pie: 'descubriendo Si los peces hablaran…', alt: 'Cuatro niños, de espaldas, miran una doble página del cuento con un caballito de mar' },
       { src: '/assets/noticias/alisios-2020/7-pez-43.webp', ancho: 1200, alto: 900, pie: 'un abrazo al pez gigante', alt: 'Doña Paciencia abraza el gran pez de colores de la entrada del Centro Comercial Alisios' },
-      { src: '/assets/noticias/alisios-2020/4-tiovivo-cuento.webp', ancho: 1200, alto: 900, pie: 'el cuento llegó hasta el tiovivo', alt: 'Doña Paciencia junto al tiovivo navideño de Alisios, con el cuento apoyado en la valla' },
+      { src: '/assets/noticias/alisios-2020/4-tiovivo-cuento.webp', ancho: 1200, alto: 900, pie: 'concienciando hasta en el tiovivo', alt: 'Doña Paciencia junto al tiovivo navideño de Alisios, con el cuento apoyado en la valla' },
     ],
   },
   // Fotos de Macu García Expósito (WhatsApp, 21 may 2019): el profesorado cuelga los dibujos del concurso.
