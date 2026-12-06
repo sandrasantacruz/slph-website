@@ -15,7 +15,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     titulo: 'el océano entró en escena',
     credito: 'Fotos: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria)',
     fotos: [
-      { src: '/assets/noticias/jesus-arencibia-2026/1-peluca-morada.webp', ancho: 1200, alto: 800, pie: 'toda la emoción en escena', alt: 'Un personaje con peluca morada de plumas y traje de colores tira de un hilo de plástico en el escenario, bajo un foco azul' },
+      { src: '/assets/noticias/jesus-arencibia-2026/1-dona-paciencia-arrecife.webp', ancho: 1200, alto: 800, pie: 'doña Paciencia, en pleno arrecife', alt: 'Doña Paciencia, la tortuga, con las aletas abiertas ante un arrecife de coral proyectado en la pantalla' },
       { src: '/assets/noticias/jesus-arencibia-2026/2-mar-de-plastico.webp', ancho: 1200, alto: 800, pie: 'un mar de plástico', alt: 'Una larga tela blanca de plástico ondula por el escenario junto a un personaje de peluca morada y un muñeco azul sobre una pila de libros' },
       { src: '/assets/noticias/jesus-arencibia-2026/3-liberando-a-dona-paciencia.webp', ancho: 1200, alto: 800, pie: 'liberando a doña Paciencia del plástico', alt: 'Un bañista con traje de rayas rojas le quita una bolsa de plástico a doña Paciencia, la tortuga, ante un arrecife de coral proyectado' },
       { src: '/assets/noticias/jesus-arencibia-2026/4-duelo-tridente.webp', ancho: 1200, alto: 800, pie: 'un duelo bajo el mar', alt: 'Un personaje de peluca morada empuña un tridente amarillo frente a una bailarina, junto a un muñeco azul de pelo sobre una pila de libros' },
