@@ -69,7 +69,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
       // Google Photos de Sandra (20 dic 2018, 11:47), sin la pantalla de arriba (6 dic 2026).
       { src: '/assets/noticias/arucas-2018/4-red-peces-arucascultura.webp', ancho: 1200, alto: 750, pie: 'el mar les habló nada más llegar', alt: 'Decorado de redes, neumáticos y bolsas de basura con peces de colores en el suelo del auditorio, junto al photocall #ArucasCultura del Ayuntamiento de Arucas' },
       { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'gran conexión con los escolares', alt: 'Doña Paciencia y Bella Azul en el escenario del auditorio de la Biblioteca de Arucas, ante escolares sentados de espaldas' },
-      { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'también el público se sumó', alt: 'Tres mujeres del público con diademas de algas posan con Bella Azul y doña Paciencia junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
+      { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'SLPH también conquistó al público adulto', alt: 'Tres mujeres del público con diademas de algas posan con Bella Azul y doña Paciencia junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
     ],
   },
   // Fotos de Museos del Cabildo (correo de Luz Fleitas, 30 jul 2025). Hay autorización para el
