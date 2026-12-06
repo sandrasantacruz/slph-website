@@ -6,9 +6,19 @@
 export type FotoNoticia = { src: string; alt: string; pie: string; ancho: number; alto: number };
 /** Tira tipo carrete de fotos, más pequeña, debajo de la galería (Sandra, 6 dic 2026: los bocetos del concurso). */
 export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[]; enlace?: { href: string; texto: string } };
-export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string };
+/** `texto`: con una sola foto, se pinta la polaroid con este texto manuscrito al lado (Sandra, 6 dic 2026). */
+export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string; texto?: string };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
+  // Foto de Drive (TOBÍAS › Doña Paciencia › para Noticias). Sandra tiene la autorización del alumnado
+  // (6 dic 2026). Sandra buscará más fotos de 2018.
+  'arucas-y-el-mar-2018': {
+    titulo: 'nuestras alumnas, también peces',
+    texto: 'Las alumnas de Predanza I y II se convirtieron en peces de colores para contar, junto a Bella Azul y doña Paciencia, lo que sufre el mar.',
+    fotos: [
+      { src: '/assets/noticias/arucas-y-el-mar-2018/paseo-alumnas.webp', ancho: 1200, alto: 855, pie: 'frente al mar de Bañaderos', alt: 'Bella Azul, tres alumnas de Predanza con peces de colores y doña Paciencia en el paseo marítimo de Bañaderos, con el mar detrás' },
+    ],
+  },
   // Fotos de la Concejalía de Medio Ambiente de Arucas y del equipo (correos de sep-oct 2017). Sin caras
   // de menores: la del micrófono va recortada por abajo (6 dic 2026).
   'arucas-y-el-mar-2017': {
