@@ -3,6 +3,7 @@ import type { GaleriaNoticia } from '../lib/fotos-noticias';
 interface Props { galeria: GaleriaNoticia }
 const { galeria } = Astro.props;
 // Polaroids como en Programa y Galería: marco claro, pie manuscrito y un leve giro alterno.
+// Las fotos apaisadas se muestran apaisadas (4:3), no recortadas en vertical (Sandra, 6 dic 2026: Alisios).
 const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
 ---
 
@@ -16,7 +17,7 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
           alt={f.alt}
           width={f.ancho}
           height={f.alto}
-          class="aspect-[4/5] w-full object-cover"
+          class:list={['w-full object-cover', f.ancho > f.alto * 1.2 ? 'aspect-[4/3]' : 'aspect-[4/5]']}
           loading="lazy"
           decoding="async"
         />
@@ -24,4 +25,75 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
       </li>
     ))}
   </ul>
+
+  {galeria.tira && (
+    <figure class="tira relative left-1/2 mt-16 w-[min(100vw-1.5rem,64rem)] -translate-x-1/2" aria-label={galeria.tira.titulo}>
+      <figcaption class="text-center font-hand text-2xl leading-none text-celeste sm:text-3xl">{galeria.tira.titulo}</figcaption>
+      <div class="tira-carrete mt-6">
+        <ul class="tira-fotos">
+          {galeria.tira.fotos.map((f) => (
+            <li><img src={f.src} alt={f.alt} width="480" height="333" loading="lazy" decoding="async" /></li>
+          ))}
+        </ul>
+      </div>
+      {galeria.tira.enlace && (
+        <p class="mt-4 text-center">
+          <a href={galeria.tira.enlace.href} target="_blank" rel="noopener noreferrer" class="font-display text-sm tracking-[0.2em] text-arena uppercase underline decoration-arena/40 underline-offset-4 hover:text-caparol">
+            {galeria.tira.enlace.texto} ↗
+          </a>
+        </p>
+      )}
+    </figure>
+  )}
 </section>
+
+<style>
+  /* Carrete de fotos (Sandra, 6 dic 2026): película oscura con perforaciones arriba y abajo;
+     en móvil se desliza en horizontal. */
+  .tira-carrete {
+    position: relative;
+    background: #14161c;
+    border-radius: 6px;
+    padding: 22px 0;
+    box-shadow: 0 18px 40px -22px rgb(0 0 0 / 0.8), 0 0 0 1px rgb(from var(--color-arena) r g b / 0.25);
+  }
+  .tira-carrete::before,
+  .tira-carrete::after {
+    content: '';
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    height: 10px;
+    background: repeating-linear-gradient(90deg, rgb(245 240 225 / 0.85) 0 12px, transparent 12px 24px);
+    border-radius: 2px;
+    pointer-events: none;
+  }
+  .tira-carrete::before { top: 6px; }
+  .tira-carrete::after { bottom: 6px; }
+  .tira-fotos {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 0 12px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+  .tira-fotos li { flex: 0 0 auto; scroll-snap-align: center; }
+  .tira-fotos img {
+    display: block;
+    height: 118px;
+    width: auto;
+    border-radius: 2px;
+    background: #fff;
+  }
+  @media (min-width: 640px) {
+    .tira-fotos img { height: 132px; }
+  }
+</style>
+
+<script>
+  // La tira empieza a mitad de recorrido: asoma un trozo de foto por los dos lados (Sandra, 6 dic 2026).
+  document.querySelectorAll<HTMLElement>('.tira-fotos').forEach((u) => {
+    u.scrollLeft = (u.scrollWidth - u.clientWidth) / 2;
+  });
+</script>

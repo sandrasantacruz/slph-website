@@ -4,9 +4,47 @@
  * Solo con permiso de las personas que salen (en menores, de su familia).
  */
 export type FotoNoticia = { src: string; alt: string; pie: string; ancho: number; alto: number };
-export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[] };
+/** Tira tipo carrete de fotos, más pequeña, debajo de la galería (Sandra, 6 dic 2026: los bocetos del concurso). */
+export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[]; enlace?: { href: string; texto: string } };
+export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
+  // Fotos que Sandra envió a Jaime (correo «Alisios», 14 ene 2020; tomadas el 4 ene 2020). Sin caras de menores.
+  'firma-en-alisios': {
+    titulo: 'una tarde de Reyes en Alisios',
+    fotos: [
+      { src: '/assets/noticias/alisios-2020/1-reyes-43.webp', ancho: 1200, alto: 900, pie: 'doña Paciencia, con los Reyes Magos', alt: 'Doña Paciencia posa con los tres Reyes Magos ante un gran pez de colores en el Centro Comercial Alisios' },
+      { src: '/assets/noticias/alisios-2020/2-carpa-43.webp', ancho: 1200, alto: 900, pie: 'en la carpa de El Libro Técnico', alt: 'Sandra Santa Cruz y otra mujer junto al cartel de Si los peces hablaran… y doña Paciencia, en la carpa de El Libro Técnico' },
+      { src: '/assets/noticias/alisios-2020/3-cuento-43.webp', ancho: 1200, alto: 900, pie: 'descubriendo el cuento', alt: 'Cuatro niños, de espaldas, miran una doble página del cuento con un caballito de mar' },
+      { src: '/assets/noticias/alisios-2020/4-tiovivo-cuento.webp', ancho: 1200, alto: 900, pie: 'hasta el tiovivo', alt: 'Doña Paciencia junto al tiovivo navideño de Alisios, con el cuento apoyado en la valla' },
+    ],
+  },
+  // Fotos de Macu García Expósito (WhatsApp, 21 may 2019): el profesorado cuelga los dibujos del concurso.
+  'concurso-slph': {
+    titulo: 'pasillos llenos de Tentáculus',
+    fotos: [
+      { src: '/assets/noticias/concurso-2019/1-colgando.webp', ancho: 900, alto: 1200, pie: 'el primer Tentáculus, a la pared', alt: 'Una profesora cuelga un dibujo del Sr. Tentáculus en la pared del pasillo de un colegio' },
+      { src: '/assets/noticias/concurso-2019/2-entre-dos.webp', ancho: 900, alto: 1200, pie: 'entre dos, más rápido', alt: 'Dos profesoras cuelgan dibujos de pulpos en la pared morada de un pasillo escolar' },
+      { src: '/assets/noticias/concurso-2019/3-seleccion.webp', ancho: 1200, alto: 900, pie: 'la difícil tarea de elegir', alt: 'Dos profesoras revisan los dibujos del concurso sobre una mesa llena de láminas' },
+      { src: '/assets/noticias/concurso-2019/4-pared.webp', ancho: 1200, alto: 900, pie: 'cada dibujo, un premio', alt: 'Pared de un pasillo escolar cubierta de dibujos de pulpos de colores' },
+    ],
+    tira: {
+      titulo: 'la primera selección de bocetos',
+      fotos: [
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-04.webp', alt: 'Sr. Tentáculus 4 del concurso, con tortuga y basura dibujada' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-05.webp', alt: 'Sr. Tentáculus 5 del concurso, entre algas, con basura dibujada' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-06.webp', alt: 'Sr. Tentáculus 6 del concurso, con pompones, abalorios y «no plástico» escrito con arena' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-08.webp', alt: 'Sr. Tentáculus 8 del concurso, con algodón, abalorios, limpiapipas y arena' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-09.webp', alt: 'Sr. Tentáculus 9 del concurso, hecho con legumbres, pasta y algodón' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-10.webp', alt: 'Sr. Tentáculus 10 del concurso, rosa, con telas y botellas pegadas' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-11.webp', alt: 'Sr. Tentáculus 11 del concurso, con pompones, algodón, limpiapipas y garbanzos' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-12.webp', alt: 'Sr. Tentáculus 12 del concurso, entre burbujas, con una red' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-44.webp', alt: 'Sr. Tentáculus 44 del concurso, hecho con semillas y estrellas' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-62.webp', alt: 'Sr. Tentáculus 62 del concurso, de colores del arcoíris con una nube de algodón' },
+      ],
+      enlace: { href: 'https://www.flickr.com/photos/105927613@N05/albums/72157708752846193/', texto: 'Ver todos en Flickr' },
+    },
+  },
   // Fotos de Drive («Eventos_Arguineguín…», dic 2018). Sin caras de escolares de frente: no consta
   // autorización para estos eventos (Sandra, 5 dic 2026).
   'biblioteca-publica-municipal-de-mogan': {
@@ -20,9 +58,9 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   'biblioteca-municipal-de-arucas': {
     titulo: 'seis días después, Arucas',
     fotos: [
-      { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'la Bella Azul, ante los escolares', alt: 'La Bella Azul habla en el escenario del auditorio de la Biblioteca de Arucas ante escolares sentados de espaldas' },
-      { src: '/assets/noticias/arucas-2018/3-bella-azul-cartel.webp', ancho: 900, alto: 1200, pie: 'el mar, en la biblioteca', alt: 'La Bella Azul junto al cartel de Si los peces hablaran… y una ilustración del cuento en la Biblioteca de Arucas' },
-      { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'con el equipo de la biblioteca', alt: 'Tres mujeres con diademas de algas, la Bella Azul y doña Paciencia posan junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
+      { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'la Bella Azul y doña Paciencia, ante los escolares', alt: 'Doña Paciencia y la Bella Azul en el escenario del auditorio de la Biblioteca de Arucas, ante escolares sentados de espaldas' },
+      { src: '/assets/noticias/arucas-2018/3-bella-azul-cartel.webp', ancho: 900, alto: 1200, pie: 'la Bella Azul, en la biblioteca', alt: 'La Bella Azul junto al cartel de Si los peces hablaran… y una ilustración del cuento en la Biblioteca de Arucas' },
+      { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'también el público se sumó', alt: 'Tres mujeres del público con diademas de algas posan con la Bella Azul y doña Paciencia junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
     ],
   },
   // Fotos de Museos del Cabildo (correo de Luz Fleitas, 30 jul 2025). Hay autorización para el

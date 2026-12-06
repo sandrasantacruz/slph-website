@@ -37,6 +37,12 @@
       processor: 'Google',
       title: 'Vídeo de YouTube',
     },
+    vimeo: {
+      key: 'slph:consent:vimeo',
+      brand: 'Vimeo',
+      processor: 'Vimeo',
+      title: 'Vídeo de Vimeo',
+    },
     rtve: {
       key: 'slph:consent:rtve',
       brand: 'RTVE Play',
@@ -85,6 +91,9 @@
       // gefährlich wäre sie nur bei Inhalten vom eigenen Origin, die sich die
       // Beschränkung dann selbst wieder abnehmen könnten.
       iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+    }
+    if (fig.dataset.embedProvider === 'vimeo') {
+      iframe.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture');
     }
     if (fig.dataset.embedProvider === 'rtve') {
       iframe.setAttribute('allow', 'autoplay; encrypted-media; fullscreen; picture-in-picture');

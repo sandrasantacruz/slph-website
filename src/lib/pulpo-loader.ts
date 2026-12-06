@@ -264,6 +264,21 @@ function instagramFigure(url: string): string | null {
   );
 }
 
+/** Vimeo (Sandra, 5 dic 2026: el vídeo de nuestras primeras bibliotecas, 2018). `dnt=1`: sin seguimiento. */
+const VIMEO_RE = /^https?:\/\/(?:www\.)?vimeo\.com\/(\d+)\/?(?:[?#].*)?$/i;
+function vimeoFigure(url: string): string | null {
+  const m = VIMEO_RE.exec(url);
+  if (!m) return null;
+  const src = `https://player.vimeo.com/video/${m[1]}?dnt=1`;
+  return (
+    `<figure class="video-embed" data-embed data-embed-provider="vimeo"` +
+    ` data-embed-src="${src}" data-embed-url="${url}">` +
+    `<a class="embed-fallback" href="${url}" target="_blank" rel="noopener noreferrer">` +
+    `Ver este vídeo en Vimeo</a>` +
+    `</figure>`
+  );
+}
+
 function youtubeFigure(url: string): string | null {
   const m = YT_RE.exec(url);
   if (!m) return null;
@@ -383,7 +398,7 @@ function resolveEmbeds(html: string): string {
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;
-    const figure = instagramFigure(href) ?? youtubeFigure(href) ?? rtveFigure(href) ?? videoPropioFigure(href);
+    const figure = instagramFigure(href) ?? youtubeFigure(href) ?? rtveFigure(href) ?? vimeoFigure(href) ?? videoPropioFigure(href);
     if (!figure) return whole;
     const caption = embedCaption(/<a\b[^>]*>([\s\S]*?)<\/a>/i.exec(whole)?.[1] ?? '');
     return caption
