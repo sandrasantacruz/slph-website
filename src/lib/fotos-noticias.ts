@@ -20,6 +20,23 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
       { src: '/assets/noticias/expo-recicla-2018/3-rana-rollos.webp', ancho: 1200, alto: 800, pie: 'segunda vida para un rollo de papel', alt: 'Rana verde hecha con un rollo de papel higiénico reutilizado, en una caja de fruta sobre una escalera de madera' },
       { src: '/assets/noticias/expo-recicla-2018/4-manos-a-la-obra.webp', ancho: 1200, alto: 800, pie: 'manos a la obra', alt: 'Diseño de papel decorado con corona, corazones, serpentinas y el logo de 3R+1 sobre la mesa del taller' },
     ],
+    // Carrete (Sandra, 6 dic 2026): detalles del taller, sin caras de menores.
+    tira: {
+      titulo: 'la cuarta erre, en detalle',
+      fotos: [
+        // Personas y trabajo alternados con detalles; nunca dos de lápices seguidas (Sandra, 6 dic 2026).
+        { src: '/assets/noticias/expo-recicla-2018/carrete/01-plaza.webp', alt: 'La Plaza de Arucas llena de carpas blancas de Expo-Recicla bajo un cielo con nubes' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/08-recortando.webp', alt: 'Una monitora del Centro de Danza recorta con tijeras el logo de 3R+1 pintado con los colores del arcoíris' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/02-botella.webp', alt: 'Botella de plástico reutilizada como portalápices, con el cartel de 3R+1 detrás' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/09-disenando.webp', alt: 'Una niña, de espaldas, decora su diseño de papel con purpurina, una corona y el logo de 3R+1' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/05-escaleras.webp', alt: 'Escaleras de madera con diseños de papel y figuras de materiales reutilizados colgadas con pinzas' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/04-pinzas.webp', alt: 'Vaso con recortes y pinzas de madera pintadas con los colores del arcoíris' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/10-creando.webp', alt: 'Un niño, de espaldas, monta una figura con un rollo de cartón y tapones reutilizados' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/06-manos.webp', alt: 'Unas manos adultas ayudan a pegar purpurina sobre un diseño de papel' },
+        { src: '/assets/noticias/expo-recicla-2018/carrete/07-carpas.webp', alt: 'Fila de carpas de Expo-Recicla con el público recorriendo los puestos' },
+      ],
+      enlace: { href: 'https://www.muchomasquedanza.com/expo-recicla-2018/', texto: 'La historia completa, en el Centro de Danza' },
+    },
   },
   // Fotos que Sandra envió a Jaime (correo «Alisios», 14 ene 2020; tomadas el 4 ene 2020). Sin caras de menores.
   'firma-en-alisios': {
