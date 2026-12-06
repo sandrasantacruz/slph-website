@@ -15,7 +15,9 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     fotos: [
       { src: '/assets/noticias/alisios-2020/1-reyes-43.webp', ancho: 1200, alto: 900, pie: 'doña Paciencia, con los Reyes Magos', alt: 'Doña Paciencia posa con los tres Reyes Magos ante un gran pez de colores en el Centro Comercial Alisios' },
       { src: '/assets/noticias/alisios-2020/2-carpa-43.webp', ancho: 1200, alto: 900, pie: 'con mi madre, Teresa, la abuela del cuento', alt: 'Sandra Santa Cruz y su madre, Teresa, que inspiró a la abuela del cuento, junto al cartel de Si los peces hablaran… y doña Paciencia, en la carpa de El Libro Técnico' },
+      { src: '/assets/noticias/alisios-2020/5-alumna-43.webp', ancho: 1200, alto: 900, pie: 'con una alumna del Centro', alt: 'Sandra Santa Cruz abraza a una alumna del Centro de Danza junto al cartel de Si los peces hablaran…, en la carpa de El Libro Técnico' },
       { src: '/assets/noticias/alisios-2020/3-cuento-43.webp', ancho: 1200, alto: 900, pie: 'descubriendo el cuento', alt: 'Cuatro niños, de espaldas, miran una doble página del cuento con un caballito de mar' },
+      { src: '/assets/noticias/alisios-2020/6-tren-43.webp', ancho: 1200, alto: 900, pie: 'junto al tren de Alisios', alt: 'Doña Paciencia junto al tren navideño de Alisios, con el cuento apoyado en el frontal' },
       { src: '/assets/noticias/alisios-2020/4-tiovivo-cuento.webp', ancho: 1200, alto: 900, pie: 'hasta el tiovivo', alt: 'Doña Paciencia junto al tiovivo navideño de Alisios, con el cuento apoyado en la valla' },
     ],
   },
