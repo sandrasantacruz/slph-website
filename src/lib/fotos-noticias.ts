@@ -52,7 +52,8 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   'biblioteca-publica-municipal-de-mogan': {
     titulo: 'primera parada: Arguineguín',
     fotos: [
-      { src: '/assets/noticias/mogan-2018/0-bella-azul-escena-recorte.webp', ancho: 1024, alto: 768, pie: 'Bella Azul abre la función', alt: 'Bella Azul en el escenario de la carpa de Arguineguín, junto a la pantalla de Si los peces hablaran…, doña Paciencia y el cartel' },
+      // Foto de Macu (14 dic 2018), mejor que la anterior tomada de lejos (Sandra, 6 dic 2026).
+      { src: '/assets/noticias/mogan-2018/0-bella-azul-escenario-macu.webp', ancho: 1200, alto: 900, pie: 'Bella Azul abre la función', alt: 'Bella Azul, con los brazos abiertos, en el escenario de la carpa de Arguineguín, ante la pantalla de Si los peces hablaran…, la tortuga, el delfín y el cartel, con los escolares sentados de espaldas' },
       { src: '/assets/noticias/mogan-2018/1-aplausos.webp', ancho: 1024, alto: 768, pie: '150 escolares, todo aplausos', alt: 'Escolares del CEIP Playa de Arguineguín aplauden sentados en sus sillas durante la función' },
       { src: '/assets/noticias/mogan-2018/2-bella-azul-macu-paciencia-centrada.webp', ancho: 1024, alto: 768, pie: 'Bella Azul, Macu García y doña Paciencia', alt: 'Bella Azul, Macu García Expósito, vicedirectora del CEIP Playa de Arguineguín, y doña Paciencia junto al cartel de Si los peces hablaran…' },
       { src: '/assets/noticias/mogan-2018/3-conga.webp', ancho: 1024, alto: 768, pie: 'y al final, ¡a bailar!', alt: 'Doña Paciencia, Bella Azul y el alumnado bailan en fila, en conga, delante del escenario de Arguineguín' },
@@ -65,6 +66,8 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
       { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'Bella Azul y doña Paciencia, ante los escolares', alt: 'Doña Paciencia y Bella Azul en el escenario del auditorio de la Biblioteca de Arucas, ante escolares sentados de espaldas' },
       { src: '/assets/noticias/arucas-2018/3-bella-azul-cartel.webp', ancho: 900, alto: 1200, pie: 'Bella Azul, en la biblioteca', alt: 'Bella Azul junto al cartel de Si los peces hablaran… y una ilustración del cuento en la Biblioteca de Arucas' },
       { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'también el público se sumó', alt: 'Tres mujeres del público con diademas de algas posan con Bella Azul y doña Paciencia junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
+      // Google Photos de Sandra (20 dic 2018, 11:47), sin la pantalla de arriba (6 dic 2026).
+      { src: '/assets/noticias/arucas-2018/4-red-peces-arucascultura.webp', ancho: 1200, alto: 750, pie: 'el mar que encontraron al entrar', alt: 'Decorado de redes, neumáticos y bolsas de basura con peces de colores en el suelo del auditorio, junto al photocall #ArucasCultura del Ayuntamiento de Arucas' },
     ],
   },
   // Fotos de Museos del Cabildo (correo de Luz Fleitas, 30 jul 2025). Hay autorización para el
