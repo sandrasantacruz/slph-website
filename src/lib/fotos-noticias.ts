@@ -13,6 +13,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
   'dia-mundial-de-los-oceanos-2026': {
     titulo: 'un domingo de océanos en Tamaraceite',
+    credito: 'Fotos: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria)',
     fotos: [
       { src: '/assets/noticias/jesus-arencibia-2026/1-medusa.webp', ancho: 1200, alto: 800, pie: 'la danza de la medusa', alt: 'Una bailarina sostiene una gran medusa de tela rosa bajo la luz violeta del escenario, con el fondo marino proyectado' },
       { src: '/assets/noticias/jesus-arencibia-2026/2-mar-de-plastico.webp', ancho: 1200, alto: 800, pie: 'un mar de plástico', alt: 'Una larga tela blanca de plástico ondula por el escenario junto a un personaje de peluca morada y un muñeco azul sobre una pila de libros' },
