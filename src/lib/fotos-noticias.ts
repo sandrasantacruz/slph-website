@@ -14,11 +14,11 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     titulo: 'una tarde de Reyes en Alisios',
     fotos: [
       { src: '/assets/noticias/alisios-2020/1-reyes-43.webp', ancho: 1200, alto: 900, pie: 'doña Paciencia, con los Reyes Magos', alt: 'Doña Paciencia posa con los tres Reyes Magos ante un gran pez de colores en el Centro Comercial Alisios' },
-      { src: '/assets/noticias/alisios-2020/2-carpa-43.webp', ancho: 1200, alto: 900, pie: 'con mi madre, Teresa, la abuela del cuento', alt: 'Sandra Santa Cruz y su madre, Teresa, que inspiró a la abuela del cuento, junto al cartel de Si los peces hablaran… y doña Paciencia, en la carpa de El Libro Técnico' },
-      { src: '/assets/noticias/alisios-2020/5-alumna-43.webp', ancho: 1200, alto: 900, pie: 'con una alumna del Centro', alt: 'Sandra Santa Cruz abraza a una alumna del Centro de Danza junto al cartel de Si los peces hablaran…, en la carpa de El Libro Técnico' },
-      { src: '/assets/noticias/alisios-2020/3-cuento-43.webp', ancho: 1200, alto: 900, pie: 'descubriendo el cuento', alt: 'Cuatro niños, de espaldas, miran una doble página del cuento con un caballito de mar' },
+      { src: '/assets/noticias/alisios-2020/2-carpa-43.webp', ancho: 1200, alto: 900, pie: 'con su madre, Teresa, la abuela del cuento', alt: 'Sandra Santa Cruz y su madre, Teresa, que inspiró a la abuela del cuento, junto al cartel de Si los peces hablaran… y doña Paciencia, en la carpa de El Libro Técnico' },
+      { src: '/assets/noticias/alisios-2020/5-alumna-43.webp', ancho: 1200, alto: 900, pie: 'con una alumna de su Centro de Danza', alt: 'Sandra Santa Cruz abraza a una alumna del Centro de Danza junto al cartel de Si los peces hablaran…, en la carpa de El Libro Técnico' },
+      { src: '/assets/noticias/alisios-2020/3-cuento-43.webp', ancho: 1200, alto: 900, pie: 'interés por descubrir el cuento', alt: 'Cuatro niños, de espaldas, miran una doble página del cuento con un caballito de mar' },
       { src: '/assets/noticias/alisios-2020/7-pez-43.webp', ancho: 1200, alto: 900, pie: 'un abrazo al pez gigante', alt: 'Doña Paciencia abraza el gran pez de colores de la entrada del Centro Comercial Alisios' },
-      { src: '/assets/noticias/alisios-2020/4-tiovivo-cuento.webp', ancho: 1200, alto: 900, pie: 'hasta el tiovivo', alt: 'Doña Paciencia junto al tiovivo navideño de Alisios, con el cuento apoyado en la valla' },
+      { src: '/assets/noticias/alisios-2020/4-tiovivo-cuento.webp', ancho: 1200, alto: 900, pie: 'el cuento llegó hasta el tiovivo', alt: 'Doña Paciencia junto al tiovivo navideño de Alisios, con el cuento apoyado en la valla' },
     ],
   },
   // Fotos de Macu García Expósito (WhatsApp, 21 may 2019): el profesorado cuelga los dibujos del concurso.
