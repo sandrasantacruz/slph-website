@@ -38,7 +38,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
         { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-06.webp', alt: 'Sr. Tentáculus 6 del concurso, con pompones, abalorios y «no plástico» escrito con arena' },
         { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-08.webp', alt: 'Sr. Tentáculus 8 del concurso, con algodón, abalorios, limpiapipas y arena' },
         { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-09.webp', alt: 'Sr. Tentáculus 9 del concurso, hecho con legumbres, pasta y algodón' },
-        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-10.webp', alt: 'Sr. Tentáculus 10 del concurso, rosa, con telas y botellas pegadas' },
+        { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-64.webp', alt: 'Sr. Tentáculus 64 del concurso, con abalorios, anillas y fotos reales de la contaminación marina, y un texto escrito por su autor' },
         { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-11.webp', alt: 'Sr. Tentáculus 11 del concurso, con pompones, algodón, limpiapipas y garbanzos' },
         { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-12.webp', alt: 'Sr. Tentáculus 12 del concurso, entre burbujas, con una red' },
         { src: '/assets/noticias/concurso-2019/bocetos/tentaculus-44.webp', alt: 'Sr. Tentáculus 44 del concurso, hecho con semillas y estrellas' },
