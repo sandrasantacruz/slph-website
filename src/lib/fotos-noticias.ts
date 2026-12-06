@@ -13,7 +13,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // Foto de Drive (TOBÍAS › Doña Paciencia › para Noticias). Sandra tiene la autorización del alumnado
   // (6 dic 2026). Sandra buscará más fotos de 2018.
   'arucas-y-el-mar-2018': {
-    titulo: 'nuestras alumnas, también peces',
+    titulo: 'el compromiso del alumnado del Centro de Danza Sandra Santa Cruz',
     texto: 'Las alumnas de Predanza I y II se convirtieron en peces de colores para contar, junto a Bella Azul y doña Paciencia, lo que sufre el mar.',
     fotos: [
       { src: '/assets/noticias/arucas-y-el-mar-2018/paseo-alumnas.webp', ancho: 1200, alto: 855, pie: 'frente al mar de Bañaderos', alt: 'Bella Azul, tres alumnas de Predanza con peces de colores y doña Paciencia en el paseo marítimo de Bañaderos, con el mar detrás' },
