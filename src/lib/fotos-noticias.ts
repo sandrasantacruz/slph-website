@@ -9,6 +9,18 @@ export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[
 export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
+  // Fotos de la Concejalía de Medio Ambiente de Arucas y del equipo (correos de sep-oct 2017). Sin caras
+  // de menores: la del micrófono va recortada por abajo (6 dic 2026).
+  'arucas-y-el-mar-2017': {
+    titulo: 'un domingo junto al mar',
+    fotos: [
+      { src: '/assets/noticias/arucas-y-el-mar-2017/2-bella-azul-microfono.webp', ancho: 1200, alto: 750, pie: 'Bella Azul y doña Paciencia, en el paseo', alt: 'Bella Azul, con el micrófono, y doña Paciencia, la tortuga, en el paseo marítimo de Bañaderos durante la IV Feria Arucas y el Mar' },
+      { src: '/assets/noticias/arucas-y-el-mar-2017/1-ciencias-del-mar.webp', ancho: 1200, alto: 750, pie: 'nuestro primer encuentro con Ciencias del Mar', alt: 'Doña Paciencia y Bella Azul con investigadoras ante el panel de un grupo de investigación marina de la Universidad de Las Palmas de Gran Canaria' },
+      { src: '/assets/noticias/arucas-y-el-mar-2017/3-microscopios-ethel.webp', ancho: 1200, alto: 750, pie: 'las fotos de Ethel, un año antes de Vigilia', alt: 'Stand de la Universidad de Las Palmas de Gran Canaria con microscopios, una revista sobre microplásticos y fotografías de Ethel Bartrán colgadas, con el mar al fondo' },
+      // La portada vuelve a ser la de Ciencias del Mar (hay autorización, Sandra, 6 dic 2026); el grupo pasa aquí.
+      { src: '/assets/noticias/arucas-y-el-mar-2017/4-grupo-cartel.webp', ancho: 1200, alto: 750, pie: 'foto de familia con Medio Ambiente de Arucas', alt: 'Bella Azul, doña Paciencia y el equipo, con el personal de la Concejalía de Medio Ambiente de Arucas, junto al cartel de Arucas y el Mar en el paseo de Bañaderos, con el mar detrás' },
+    ],
+  },
   // Fotos de Ethel Bartrán (Drive › ACADEMIA GENERAL › 3 R + 1 › FOTOS, 20 abr 2018). Sin caras de menores:
   // la de la catedral va recortada para dejar fuera a los niños (6 dic 2026).
   'expo-recicla-2018': {
