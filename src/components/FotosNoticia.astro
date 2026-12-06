@@ -25,6 +25,7 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
       </li>
     ))}
   </ul>
+  {galeria.credito && <p class="mt-8 text-center text-sm text-arena/80">{galeria.credito}</p>}
 
   {galeria.tira && (
     <figure class="tira relative left-1/2 mt-16 w-[min(100vw-1.5rem,64rem)] -translate-x-1/2" aria-label={galeria.tira.titulo}>

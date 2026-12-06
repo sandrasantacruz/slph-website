@@ -6,9 +6,21 @@
 export type FotoNoticia = { src: string; alt: string; pie: string; ancho: number; alto: number };
 /** Tira tipo carrete de fotos, más pequeña, debajo de la galería (Sandra, 6 dic 2026: los bocetos del concurso). */
 export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[]; enlace?: { href: string; texto: string } };
-export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia };
+export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
+  // Fotos de Ethel Bartrán (Drive › ACADEMIA GENERAL › 3 R + 1 › FOTOS, 20 abr 2018). Sin caras de menores:
+  // la de la catedral va recortada para dejar fuera a los niños (6 dic 2026).
+  'expo-recicla-2018': {
+    titulo: 'una tarde de 3R+1 en Arucas',
+    credito: 'Fotos: Ethel Bartrán',
+    fotos: [
+      { src: '/assets/noticias/expo-recicla-2018/1-catedral.webp', ancho: 1200, alto: 800, pie: '3R+1, a los pies de la catedral', alt: 'Cartel de 3R+1 con las letras de colores del arcoíris y la bandera del Centro de Danza Sandra Santa Cruz, con la iglesia de San Juan Bautista de Arucas al fondo' },
+      { src: '/assets/noticias/expo-recicla-2018/2-pinza-arcoiris.webp', ancho: 1200, alto: 800, pie: 'el arcoíris de un futuro mejor', alt: 'Pinza de madera pintada con los colores del arcoíris sobre el mantel rojo, junto al logo de 3R+1' },
+      { src: '/assets/noticias/expo-recicla-2018/3-rana-rollos.webp', ancho: 1200, alto: 800, pie: 'segunda vida para un rollo de papel', alt: 'Rana verde hecha con un rollo de papel higiénico reutilizado, en una caja de fruta sobre una escalera de madera' },
+      { src: '/assets/noticias/expo-recicla-2018/4-manos-a-la-obra.webp', ancho: 1200, alto: 800, pie: 'manos a la obra', alt: 'Diseño de papel decorado con corona, corazones, serpentinas y el logo de 3R+1 sobre la mesa del taller' },
+    ],
+  },
   // Fotos que Sandra envió a Jaime (correo «Alisios», 14 ene 2020; tomadas el 4 ene 2020). Sin caras de menores.
   'firma-en-alisios': {
     titulo: 'una tarde de Reyes en Alisios',
