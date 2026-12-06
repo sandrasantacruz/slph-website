@@ -50,19 +50,19 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   'biblioteca-publica-municipal-de-mogan': {
     titulo: 'primera parada: Arguineguín',
     fotos: [
-      { src: '/assets/noticias/mogan-2018/0-bella-azul-escena-recorte.webp', ancho: 1024, alto: 768, pie: 'Bella Azul abre la función', alt: 'La Bella Azul en el escenario de la carpa de Arguineguín, junto a la pantalla de Si los peces hablaran…, doña Paciencia y el cartel' },
+      { src: '/assets/noticias/mogan-2018/0-bella-azul-escena-recorte.webp', ancho: 1024, alto: 768, pie: 'Bella Azul abre la función', alt: 'Bella Azul en el escenario de la carpa de Arguineguín, junto a la pantalla de Si los peces hablaran…, doña Paciencia y el cartel' },
       { src: '/assets/noticias/mogan-2018/1-aplausos.webp', ancho: 1024, alto: 768, pie: '150 escolares, todo aplausos', alt: 'Escolares del CEIP Playa de Arguineguín aplauden sentados en sus sillas durante la función' },
-      { src: '/assets/noticias/mogan-2018/2-bella-azul-macu-paciencia-centrada.webp', ancho: 1024, alto: 768, pie: 'Bella Azul, Macu García y doña Paciencia', alt: 'La Bella Azul, Macu García Expósito, vicedirectora del CEIP Playa de Arguineguín, y doña Paciencia junto al cartel de Si los peces hablaran…' },
-      { src: '/assets/noticias/mogan-2018/3-conga.webp', ancho: 1024, alto: 768, pie: 'y al final, ¡a bailar!', alt: 'Doña Paciencia, la Bella Azul y el alumnado bailan en fila, en conga, delante del escenario de Arguineguín' },
+      { src: '/assets/noticias/mogan-2018/2-bella-azul-macu-paciencia-centrada.webp', ancho: 1024, alto: 768, pie: 'Bella Azul, Macu García y doña Paciencia', alt: 'Bella Azul, Macu García Expósito, vicedirectora del CEIP Playa de Arguineguín, y doña Paciencia junto al cartel de Si los peces hablaran…' },
+      { src: '/assets/noticias/mogan-2018/3-conga.webp', ancho: 1024, alto: 768, pie: 'y al final, ¡a bailar!', alt: 'Doña Paciencia, Bella Azul y el alumnado bailan en fila, en conga, delante del escenario de Arguineguín' },
     ],
   },
   // Fotos de Drive («Eventos_Biblioteca de Arucas…», cámara: 20 dic 2018). Escolares solo de espaldas.
   'biblioteca-municipal-de-arucas': {
     titulo: 'seis días después, Arucas',
     fotos: [
-      { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'la Bella Azul y doña Paciencia, ante los escolares', alt: 'Doña Paciencia y la Bella Azul en el escenario del auditorio de la Biblioteca de Arucas, ante escolares sentados de espaldas' },
-      { src: '/assets/noticias/arucas-2018/3-bella-azul-cartel.webp', ancho: 900, alto: 1200, pie: 'la Bella Azul, en la biblioteca', alt: 'La Bella Azul junto al cartel de Si los peces hablaran… y una ilustración del cuento en la Biblioteca de Arucas' },
-      { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'también el público se sumó', alt: 'Tres mujeres del público con diademas de algas posan con la Bella Azul y doña Paciencia junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
+      { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'Bella Azul y doña Paciencia, ante los escolares', alt: 'Doña Paciencia y Bella Azul en el escenario del auditorio de la Biblioteca de Arucas, ante escolares sentados de espaldas' },
+      { src: '/assets/noticias/arucas-2018/3-bella-azul-cartel.webp', ancho: 900, alto: 1200, pie: 'Bella Azul, en la biblioteca', alt: 'Bella Azul junto al cartel de Si los peces hablaran… y una ilustración del cuento en la Biblioteca de Arucas' },
+      { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'también el público se sumó', alt: 'Tres mujeres del público con diademas de algas posan con Bella Azul y doña Paciencia junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
     ],
   },
   // Fotos de Museos del Cabildo (correo de Luz Fleitas, 30 jul 2025). Hay autorización para el
@@ -71,7 +71,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     titulo: 'SLPH llena de mar la Casa-Museo',
     fotos: [
       { src: '/assets/noticias/leon-y-castillo-2025/2-patio-logo.webp', ancho: 1200, alto: 900, pie: 'dejando huella en cada visitante', alt: 'Patio de la Casa-Museo León y Castillo con una red cargada de botellas de plástico, el cartel de Si los peces hablaran… y los retratos de los hermanos León y Castillo' },
-      { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada-recorte.webp', ancho: 960, alto: 1200, pie: 'los peces espada y la Bella Azul', alt: 'Dos peces espada con tutú negro y espada y la Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
+      { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada-recorte.webp', ancho: 960, alto: 1200, pie: 'los peces espada y Bella Azul', alt: 'Dos peces espada con tutú negro y espada y Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
       { src: '/assets/noticias/leon-y-castillo-2025/5-actividad.webp', ancho: 900, alto: 1200, pie: 'Colorines pide estar atentos a la pantalla', alt: 'El alumnado sigue la representación, con la pantalla y los bloques de plástico al fondo' },
       { src: '/assets/noticias/leon-y-castillo-2025/6-retrato.webp', ancho: 900, alto: 1200, pie: 'junto a Fernando León y Castillo', alt: 'Retrato pintado de Fernando León y Castillo junto al cartel de Si los peces hablaran… y una papelera de reciclaje' },
     ],
