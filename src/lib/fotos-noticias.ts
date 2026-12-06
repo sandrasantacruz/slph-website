@@ -12,13 +12,13 @@ export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: Tira
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
   'dia-mundial-de-los-oceanos-2026': {
-    titulo: 'un domingo de océanos en Tamaraceite',
+    titulo: 'el océano entró en escena',
     credito: 'Fotos: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria)',
     fotos: [
-      { src: '/assets/noticias/jesus-arencibia-2026/1-medusa.webp', ancho: 1200, alto: 800, pie: 'la danza de la medusa', alt: 'Una bailarina sostiene una gran medusa de tela rosa bajo la luz violeta del escenario, con el fondo marino proyectado' },
+      { src: '/assets/noticias/jesus-arencibia-2026/1-peluca-morada.webp', ancho: 1200, alto: 800, pie: 'toda la emoción en escena', alt: 'Un personaje con peluca morada de plumas y traje de colores tira de un hilo de plástico en el escenario, bajo un foco azul' },
       { src: '/assets/noticias/jesus-arencibia-2026/2-mar-de-plastico.webp', ancho: 1200, alto: 800, pie: 'un mar de plástico', alt: 'Una larga tela blanca de plástico ondula por el escenario junto a un personaje de peluca morada y un muñeco azul sobre una pila de libros' },
       { src: '/assets/noticias/jesus-arencibia-2026/3-liberando-a-dona-paciencia.webp', ancho: 1200, alto: 800, pie: 'liberando a doña Paciencia del plástico', alt: 'Un bañista con traje de rayas rojas le quita una bolsa de plástico a doña Paciencia, la tortuga, ante un arrecife de coral proyectado' },
-      { src: '/assets/noticias/jesus-arencibia-2026/4-banistas-arrecife.webp', ancho: 1200, alto: 800, pie: 'un baile en el arrecife', alt: 'Tres bailarines con trajes de baño de rayas y aletas bailan delante de un arrecife de coral proyectado en la pantalla' },
+      { src: '/assets/noticias/jesus-arencibia-2026/4-duelo-tridente.webp', ancho: 1200, alto: 800, pie: 'un duelo bajo el mar', alt: 'Un personaje de peluca morada empuña un tridente amarillo frente a una bailarina, junto a un muñeco azul de pelo sobre una pila de libros' },
     ],
   },
   // Foto de Drive (TOBÍAS › Doña Paciencia › para Noticias). Sandra tiene la autorización del alumnado
