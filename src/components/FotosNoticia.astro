@@ -17,7 +17,7 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
           alt={f.alt}
           width={f.ancho}
           height={f.alto}
-          class:list={['w-full object-cover', f.ancho > f.alto * 1.2 ? 'aspect-[4/3]' : 'aspect-[4/5]']}
+          class:list={['w-full object-cover', f.ancho > f.alto * 1.45 ? 'aspect-[16/10]' : f.ancho > f.alto * 1.2 ? 'aspect-[4/3]' : 'aspect-[4/5]']}
           loading="lazy"
           decoding="async"
         />
