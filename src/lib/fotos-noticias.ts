@@ -10,6 +10,16 @@ export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[
 export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string; texto?: string };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
+  // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
+  'dia-mundial-de-los-oceanos-2026': {
+    titulo: 'un domingo de océanos en Tamaraceite',
+    fotos: [
+      { src: '/assets/noticias/jesus-arencibia-2026/1-medusa.webp', ancho: 1200, alto: 800, pie: 'la danza de la medusa', alt: 'Una bailarina sostiene una gran medusa de tela rosa bajo la luz violeta del escenario, con el fondo marino proyectado' },
+      { src: '/assets/noticias/jesus-arencibia-2026/2-mar-de-plastico.webp', ancho: 1200, alto: 800, pie: 'un mar de plástico', alt: 'Una larga tela blanca de plástico ondula por el escenario junto a un personaje de peluca morada y un muñeco azul sobre una pila de libros' },
+      { src: '/assets/noticias/jesus-arencibia-2026/3-liberando-a-dona-paciencia.webp', ancho: 1200, alto: 800, pie: 'liberando a doña Paciencia del plástico', alt: 'Un bañista con traje de rayas rojas le quita una bolsa de plástico a doña Paciencia, la tortuga, ante un arrecife de coral proyectado' },
+      { src: '/assets/noticias/jesus-arencibia-2026/4-banistas-arrecife.webp', ancho: 1200, alto: 800, pie: 'un baile en el arrecife', alt: 'Tres bailarines con trajes de baño de rayas y aletas bailan delante de un arrecife de coral proyectado en la pantalla' },
+    ],
+  },
   // Foto de Drive (TOBÍAS › Doña Paciencia › para Noticias). Sandra tiene la autorización del alumnado
   // (6 dic 2026). Sandra buscará más fotos de 2018.
   'arucas-y-el-mar-2018': {
