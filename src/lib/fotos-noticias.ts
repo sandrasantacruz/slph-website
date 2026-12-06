@@ -52,7 +52,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     fotos: [
       { src: '/assets/noticias/mogan-2018/0-bella-azul-escena-recorte.webp', ancho: 1024, alto: 768, pie: 'la Bella Azul abre la función', alt: 'La Bella Azul en el escenario de la carpa de Arguineguín, junto a la pantalla de Si los peces hablaran…, doña Paciencia y el cartel' },
       { src: '/assets/noticias/mogan-2018/1-aplausos.webp', ancho: 1024, alto: 768, pie: '150 escolares, todo aplausos', alt: 'Escolares del CEIP Playa de Arguineguín aplauden sentados en sus sillas durante la función' },
-      { src: '/assets/noticias/mogan-2018/2-bella-azul-macu-paciencia-zoom.webp', ancho: 1024, alto: 640, pie: 'Bella Azul, Macu García y doña Paciencia', alt: 'La Bella Azul, Macu García Expósito, vicedirectora del CEIP Playa de Arguineguín, y doña Paciencia junto al cartel de Si los peces hablaran…' },
+      { src: '/assets/noticias/mogan-2018/2-bella-azul-macu-paciencia-43.webp', ancho: 1024, alto: 768, pie: 'Bella Azul, Macu García y doña Paciencia', alt: 'La Bella Azul, Macu García Expósito, vicedirectora del CEIP Playa de Arguineguín, y doña Paciencia junto al cartel de Si los peces hablaran…' },
       { src: '/assets/noticias/mogan-2018/3-conga.webp', ancho: 1024, alto: 768, pie: 'y al final, ¡a bailar!', alt: 'Doña Paciencia, la Bella Azul y el alumnado bailan en fila, en conga, delante del escenario de Arguineguín' },
     ],
   },
