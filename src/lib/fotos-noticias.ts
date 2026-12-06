@@ -13,6 +13,8 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // de menores: la del micrófono va recortada por abajo (6 dic 2026).
   'arucas-y-el-mar-2017': {
     titulo: 'un domingo junto al mar',
+    // La portada es de Ciencias del Mar; Sandra tiene su autorización (6 dic 2026).
+    credito: 'Portada: Proyecto Microtrofic (Ciencias del Mar, ULPGC)',
     fotos: [
       { src: '/assets/noticias/arucas-y-el-mar-2017/2-bella-azul-microfono.webp', ancho: 1200, alto: 750, pie: 'Bella Azul y doña Paciencia, en el paseo', alt: 'Bella Azul, con el micrófono, y doña Paciencia, la tortuga, en el paseo marítimo de Bañaderos durante la IV Feria Arucas y el Mar' },
       { src: '/assets/noticias/arucas-y-el-mar-2017/1-ciencias-del-mar.webp', ancho: 1200, alto: 750, pie: 'primer encuentro con Ciencias del Mar', alt: 'Doña Paciencia y Bella Azul con investigadoras ante el panel de un grupo de investigación marina de la Universidad de Las Palmas de Gran Canaria' },
