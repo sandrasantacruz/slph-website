@@ -15,10 +15,11 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   'rumbo-a-la-palma': {
     titulo: 'un martes de noviembre en Puntallana',
     fotos: [
-      { src: '/assets/noticias/puntallana-2025/1-sala-llena.webp', ancho: 1200, alto: 900, pie: 'una sala llena de mar', alt: 'La sala de la Casa de la Cultura de Puntallana llena de escolares, vista desde atrás, con el escenario iluminado en azul, una pantalla con el fondo marino y la pancarta «¡No a la basura, el mar no se contamina!»' },
-      { src: '/assets/noticias/puntallana-2025/2-red-de-plastico.webp', ancho: 1200, alto: 900, pie: 'el plástico lo atrapa todo', alt: 'Bajo luz negra, un personaje con una gran peluca azul tira de una larga red de plástico junto a una pila de libros y garrafas en el escenario de Puntallana' },
-      { src: '/assets/noticias/puntallana-2025/3-decorado.webp', ancho: 1200, alto: 900, pie: 'antes de zarpar', alt: 'Sandra Santa Cruz, con peluca azul, en el escenario de la Casa de la Cultura de Puntallana entre rocas, neumáticos, libros apilados y carteles sobre el plástico en el mar' },
-      { src: '/assets/noticias/puntallana-2025/4-dona-paciencia.webp', ancho: 1200, alto: 900, pie: 'con doña Paciencia, lista para salir', alt: 'Sandra Santa Cruz sonríe junto a doña Paciencia, la tortuga gigante, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
+      // Orden de la jornada (Sandra, 7 dic 2026): antes, durante y después. La de doña Paciencia es al acabar.
+      { src: '/assets/noticias/puntallana-2025/1-decorado.webp', ancho: 1200, alto: 900, pie: 'antes de zarpar', alt: 'Sandra Santa Cruz, con peluca azul, en el escenario de la Casa de la Cultura de Puntallana entre rocas, neumáticos, libros apilados y carteles sobre el plástico en el mar' },
+      { src: '/assets/noticias/puntallana-2025/2-sala-llena.webp', ancho: 1200, alto: 900, pie: 'todos a una por el mar', alt: 'La sala de la Casa de la Cultura de Puntallana llena de escolares, vista desde atrás, con el escenario iluminado en azul, una pantalla con el fondo marino y la pancarta «¡No a la basura, el mar no se contamina!»' },
+      { src: '/assets/noticias/puntallana-2025/3-red-de-plastico.webp', ancho: 1200, alto: 900, pie: 'el plástico lo atrapa todo', alt: 'Bajo luz negra, un personaje con una gran peluca azul tira de una larga red de plástico junto a una pila de libros y garrafas en el escenario de Puntallana' },
+      { src: '/assets/noticias/puntallana-2025/4-dona-paciencia.webp', ancho: 1200, alto: 900, pie: 'misión cumplida', alt: 'Al terminar la función, Sandra Santa Cruz sonríe junto a doña Paciencia, la tortuga gigante, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
     ],
   },
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
