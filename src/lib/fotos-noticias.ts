@@ -13,7 +13,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
   'dia-mundial-de-los-oceanos-2026': {
     titulo: 'el océano entró en escena',
-    credito: 'Fotos del escenario: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria)',
+    credito: 'Fotos del escenario: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria) · Photocall: Si los peces hablaran…',
     // Arriba, el escenario (fotos de LPA Cultura); abajo, el photocall (tarjeta de la cámara de Sandra). Hay autorización
     // del alumnado del Centro y de Marta, la madre de Noa (6-7 dic 2026).
     fotos: [
