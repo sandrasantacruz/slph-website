@@ -13,12 +13,14 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
   'dia-mundial-de-los-oceanos-2026': {
     titulo: 'el océano entró en escena',
-    credito: 'Fotos: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria)',
+    credito: 'Fotos del escenario: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria)',
+    // Arriba, el escenario (fotos de LPA Cultura); abajo, el photocall (tarjeta de la cámara de Sandra). Hay autorización
+    // del alumnado del Centro y de Marta, la madre de Noa (6-7 dic 2026).
     fotos: [
-      { src: '/assets/noticias/jesus-arencibia-2026/1-dona-paciencia-arrecife.webp', ancho: 1200, alto: 800, pie: 'doña Paciencia, en pleno arrecife', alt: 'Doña Paciencia, la tortuga, con las aletas abiertas ante un arrecife de coral proyectado en la pantalla' },
       { src: '/assets/noticias/jesus-arencibia-2026/2-mar-de-plastico.webp', ancho: 1200, alto: 800, pie: 'un mar de plástico', alt: 'Una larga tela blanca de plástico ondula por el escenario junto a un personaje de peluca morada y un muñeco azul sobre una pila de libros' },
       { src: '/assets/noticias/jesus-arencibia-2026/3-liberando-a-dona-paciencia.webp', ancho: 1200, alto: 800, pie: 'liberando a doña Paciencia del plástico', alt: 'Un bañista con traje de rayas rojas le quita una bolsa de plástico a doña Paciencia, la tortuga, ante un arrecife de coral proyectado' },
-      { src: '/assets/noticias/jesus-arencibia-2026/4-duelo-tridente.webp', ancho: 1200, alto: 800, pie: 'un duelo bajo el mar', alt: 'Un personaje de peluca morada empuña un tridente amarillo frente a una bailarina, junto a un muñeco azul de pelo sobre una pila de libros' },
+      { src: '/assets/noticias/jesus-arencibia-2026/5-alumnado-centro.webp', ancho: 1200, alto: 800, pie: 'el alumnado del Centro de Danza', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz posan en el photocall con los personajes de Si los peces hablaran…, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
+      { src: '/assets/noticias/jesus-arencibia-2026/6-noa.webp', ancho: 1200, alto: 800, pie: 'Noa, nuestra pequeña Betta', alt: 'Noa y su familia posan en el photocall con los personajes de Si los peces hablaran…, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
     ],
   },
   // Foto de Drive (TOBÍAS › Doña Paciencia › para Noticias). Sandra tiene la autorización del alumnado
