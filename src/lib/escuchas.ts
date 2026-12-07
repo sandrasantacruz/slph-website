@@ -99,6 +99,6 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   'si-los-peces-hablaran-en-el-espejo-canario': [
     // Audio de iVoox guardado en la web y en Drive (2 dic 2026)
-    { texto: 'La entrevista completa', href: '/audio/el-espejo-canario-2016.mp3', nota: 'El Espejo Canario · días antes del estreno · 4 min' },
+    { texto: 'La entrevista completa', href: '/audio/el-espejo-canario-2016-completa.mp3', nota: 'El Espejo Canario · días antes del estreno · 4 min' },
   ],
 };
