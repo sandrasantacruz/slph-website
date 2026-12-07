@@ -6,7 +6,7 @@ import sharp from 'sharp'; import fs from 'node:fs'; import os from 'node:os'; i
 import { execFileSync } from 'node:child_process';
 const [src, vtt, dst] = process.argv.slice(2);
 const FONT = 'node_modules/@fontsource/varela-round/files/varela-round-latin-400-normal.woff';
-const [W, H] = execFileSync('ffprobe', ['-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0', src]).toString().trim().split(',').map(Number);
+const [W, H] = execFileSync('ffprobe', ['-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0', src]).toString().trim().split('\n')[0].split(',').map(Number); // ffprobe 9 repite la línea (stream groups)
 const k = W / 1280, vertical = H > W;
 // vídeos verticales: letra mayor, porque en la web se ven estrechos (unos 290 px)
 // SUB_LETRA=0.05 … tamaño de letra como fracción del ancho (vídeos pequeños dentro de tarjetas)
@@ -45,7 +45,10 @@ const y = Math.round(H - BH - H*0.035);
 const fband=path.join(dir,'franja.png'); const bwid=W-BX-BXR;
 await sharp(Buffer.from(`<svg width="${bwid}" height="${BH}"><rect width="${bwid}" height="${BH}" fill="rgb(35,35,35)" fill-opacity="0.55"/></svg>`)).png().toFile(fband);
 const capas=[...bloques.map(b=>({f:fband,a:b.a,z:b.z})), ...ins];
-const args=['-v','error','-y','-i',src]; capas.forEach(c=>args.push('-i',c.f));
+// Cada PNG se repite durante todo el vídeo (-loop 1 -t): desde ffmpeg 9 una imagen suelta
+// ya no se queda en pantalla tras su primer fotograma y los subtítulos no aparecían.
+const DUR = execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',src]).toString().trim().split('\n')[0];
+const args=['-v','error','-y','-i',src]; capas.forEach(c=>args.push('-loop','1','-t',DUR,'-i',c.f));
 let chain='[0:v]'; const fc=capas.map((c,i)=>{ const o=i<capas.length-1?`[v${i}]`:'[vout]'; const s=`${chain}[${i+1}:v]overlay=x=${BX}:y=${y}:enable='between(t,${c.a.toFixed(3)},${c.z.toFixed(3)})'${o}`; chain=o; return s; });
 args.push('-filter_complex',fc.join(';'),'-map','[vout]','-map','0:a?','-c:v','libx264','-preset','slow','-crf','25','-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart',dst);
 execFileSync('ffmpeg',args,{stdio:'inherit'});
