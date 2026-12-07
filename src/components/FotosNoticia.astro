@@ -43,7 +43,14 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
     ))}
   </ul>
   )}
-  {galeria.credito && <p class="mt-8 text-center text-sm text-arena/80">{galeria.credito}</p>}
+  {/* Cada parte del crédito (separadas por « · ») en su línea; el nombre del proyecto nunca se parte (Sandra, 7 dic 2026). */}
+  {galeria.credito && (
+    <p class="mt-8 text-center text-sm text-arena/80">
+      {galeria.credito.split(' · ').map((parte, i) => (
+        <span class="block" set:html={parte.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace('Si los peces hablaran…', '<span class="whitespace-nowrap">Si los peces hablaran…</span>')} />
+      ))}
+    </p>
+  )}
 
   {galeria.tira && (
     <figure class="tira relative left-1/2 mt-16 w-[min(100vw-1.5rem,64rem)] -translate-x-1/2" aria-label={galeria.tira.titulo}>
