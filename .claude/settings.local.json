@@ -31,7 +31,6 @@
       "Bash(gh auth *)",
       "Bash(gh repo *)",
       "Bash(git remote *)",
-      "Bash(git push *)",
       "Bash(actionlint /Users/tobi/Projects/sandra/slph-website/.github/workflows/docker.yml)",
       "Bash(go get *)",
       "Bash(pnpm why *)",
@@ -237,7 +236,32 @@
       "Bash(grep -oE \"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\\\.[a-zA-Z]{2,}|tel:[+0-9 ]+|telefono|teléfono|móvil|whatsapp\" -i)",
       "Bash(grep *)",
       "Bash(awk '/id: .gran-canaria./,/id: .tenerife./' /Users/tobi/Projects/sandra/slph-website/src/views/comprar/Librerias.astro)",
-      "Bash(awk '/id: .tenerife./,0' /Users/tobi/Projects/sandra/slph-website/src/views/comprar/Librerias.astro)"
+      "Bash(awk '/id: .tenerife./,0' /Users/tobi/Projects/sandra/slph-website/src/views/comprar/Librerias.astro)",
+      "Bash(pnpm build)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(sips *)",
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(sed -n *)",
+      "Bash(mdls *)",
+      "Bash(mdfind *)",
+      "Bash(git status *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(python3 *)",
+      "Bash(/private/tmp/claude-501/-Users-sandraslph-proyectos-slph-website/*/scratchpad/venv/bin/python *)",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" *)",
+      "Bash(cd /Users/sandraslph/proyectos/slph-website *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git commit *)"
     ]
   }
 }
