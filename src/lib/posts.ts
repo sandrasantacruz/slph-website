@@ -18,6 +18,16 @@ export function postDate(post: Post): Date | undefined {
   return post.data.kind === 'event' ? post.data.startsAt : post.data.publishedAt;
 }
 
+/** Jahr für den Filter in /noticias: Termin, sonst Veröffentlichung. */
+export function postYear(post: Post): number | undefined {
+  return (post.data.startsAt ?? post.data.publishedAt)?.getFullYear();
+}
+
+/** Alle Jahre mit Beiträgen, neuestes zuerst. Jedes wird /noticias/<año>. */
+export function postYears(posts: Post[]): number[] {
+  return [...new Set(posts.map(postYear).filter((y): y is number => y !== undefined))].sort((a, b) => b - a);
+}
+
 /** Neueste zuerst; Beiträge ohne Datum ans Ende. */
 export function byDateDesc(a: Post, b: Post): number {
   return (postDate(b)?.getTime() ?? 0) - (postDate(a)?.getTime() ?? 0);

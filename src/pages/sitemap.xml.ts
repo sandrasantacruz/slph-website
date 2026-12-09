@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 
-import { postPath } from '../lib/posts';
+import { postPath, postYears } from '../lib/posts';
 import { SITE_URL } from '../lib/seo';
 
 // Zur Build-Zeit erzeugt: die Artikel kommen aus der Content-Collection, die
@@ -61,7 +61,12 @@ function urlNode(entry: UrlEntry): string {
 export const GET: APIRoute = async () => {
   const entries: UrlEntry[] = [...STATIC_URLS];
 
-  for (const post of await getCollection('posts')) {
+  const posts = await getCollection('posts');
+  for (const anio of postYears(posts)) {
+    entries.push({ loc: `/noticias/${anio}`, changefreq: anio === new Date().getFullYear() ? 'weekly' : 'yearly', priority: 0.5 });
+  }
+
+  for (const post of posts) {
     const lastmod = post.data.updated ?? post.data.publishedAt;
     entries.push({
       loc: postPath(post),

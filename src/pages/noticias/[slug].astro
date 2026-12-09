@@ -2,15 +2,26 @@
 import { getCollection } from 'astro:content';
 
 import Detail from '../../views/novedades/Detail.astro';
+import Page from '../../views/novedades/Page.astro';
+import { postYears } from '../../lib/posts';
 
 // Eine Seite je Beitrag zur Build-Zeit. Der Parameter ist die Entry-ID
 // (`postKey` im Ziel), nicht der Route-Slug aus dem CMS — siehe lib/posts.ts.
+// Dazu eine Seite je Jahr (/noticias/2026): die Übersicht, vorgefiltert.
+// Beide teilen sich den Pfad, deshalb in einer Route; ein Beitrag mit einer
+// Jahreszahl als ID bricht den Build ab, statt still überschrieben zu werden.
 export async function getStaticPaths() {
   const posts = await getCollection('posts');
-  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+  const years = postYears(posts).map(String);
+  const choque = posts.find((post) => years.includes(post.id));
+  if (choque) throw new Error(`La noticia «${choque.id}» choca con la página del año /noticias/${choque.id}`);
+  return [
+    ...posts.map((post) => ({ params: { slug: post.id }, props: { post } })),
+    ...years.map((anio) => ({ params: { slug: anio }, props: { anio } })),
+  ];
 }
 
-const { post } = Astro.props;
+const { post, anio } = Astro.props;
 ---
 
-<Detail post={post} />
+{post ? <Detail post={post} /> : <Page anio={anio} />}

@@ -2,7 +2,7 @@
 import { fechaDia, fechaMesCorto, fechaLarga, rangoFechas } from '../../lib/fechas';
 import { Image } from 'astro:assets';
 
-import { coverBox, postPath, type Post } from '../../lib/posts';
+import { coverBox, postPath, postYear, type Post } from '../../lib/posts';
 import { portadaDe } from '../../lib/portadas';
 
 interface Props {
@@ -46,7 +46,7 @@ const href = postPath(item);
 const box = cover ? coverBox(cover, 900, [400, 800]) : null;
 ---
 
-<li hidden={hidden} data-search={search} data-kind={isEvent ? 'event' : 'article'} data-year={String((startsAt ?? publishedAt)?.getFullYear() ?? '')} class:list={[
+<li hidden={hidden} data-search={search} data-kind={isEvent ? 'event' : 'article'} data-year={String(postYear(item) ?? '')} class:list={[
   'group relative flex h-full flex-col overflow-hidden rounded-2xl ring-1 transition',
   past
     ? 'bg-white/[0.03] ring-white/10 hover:ring-arena/30'

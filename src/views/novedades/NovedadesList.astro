@@ -1,17 +1,22 @@
 ---
 import NovedadCard from './NovedadCard.astro';
-import { byDateDesc, type Post } from '../../lib/posts';
+import { byDateDesc, postYear, postYears, type Post } from '../../lib/posts';
 
 interface Props {
   items: Post[];
+  /** Auf /noticias/2026 schon beim Build vorgefiltert (funktioniert auch ohne JS). */
+  anio?: string;
 }
 
-const { items } = Astro.props;
+const { items, anio } = Astro.props;
 const BATCH = 12;
 
 const sorted = [...items].sort(byDateDesc);
 // Filtros (26 nov 2026): con más de 100 entradas, por tipo y por año
-const years = [...new Set(sorted.map((it) => (it.data.startsAt ?? it.data.publishedAt)?.getFullYear()).filter(Boolean))].sort((a, b) => b! - a!);
+// Jahre sind Links auf eigene Seiten (/noticias/2026); der Klick filtert sofort
+// und ändert nur die Adresse, ein direkter Aufruf liefert die fertige Seite.
+const years = postYears(sorted);
+const visible = (it: Post, i: number) => (anio ? String(postYear(it)) === anio : i < BATCH);
 ---
 
 <section class="mx-auto max-w-6xl px-4 pb-24">
@@ -27,20 +32,21 @@ const years = [...new Set(sorted.map((it) => (it.data.startsAt ?? it.data.publis
         </div>
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm" role="group" aria-label="Filtrar por año">
           <span class="font-hand text-xl text-celeste">año:</span>
-          <button type="button" data-anio="all" aria-pressed="true" class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">Todos</button>
+          <a href="/noticias" data-anio="all" aria-current={anio ? undefined : 'true'} class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">Todos</a>
           {years.map((y) => (
-            <button type="button" data-anio={String(y)} aria-pressed="false" class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">{y}</button>
+            <a href={`/noticias/${y}`} data-anio={String(y)} aria-current={anio === String(y) ? 'true' : undefined} class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">{y}</a>
           ))}
         </div>
         <p data-sin-resultados hidden class="text-caparol/70">No hay entradas con esos filtros.</p>
       </div>
       <ul id="novedades-list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {sorted.map((item, i) => <NovedadCard item={item} hidden={i >= BATCH} />)}
+        {sorted.map((item, i) => <NovedadCard item={item} hidden={!visible(item, i)} />)}
       </ul>
       {sorted.length > BATCH && (
         <div
           id="novedades-sentinel"
           data-batch={BATCH}
+          hidden={!!anio}
           class="mt-12 flex h-1 items-center justify-center"
           aria-hidden="true"
         ></div>
@@ -64,13 +70,14 @@ const years = [...new Set(sorted.map((it) => (it.data.startsAt ?? it.data.publis
 
 <style>
   .filtro[aria-pressed='true'] { background: var(--color-arena); border-color: var(--color-arena); color: var(--color-azul); }
-  .filtro-anio[aria-pressed='true'] { color: var(--color-arena); text-decoration: underline; text-underline-offset: 6px; }
+  .filtro-anio[aria-current='true'] { color: var(--color-arena); text-decoration: underline; text-underline-offset: 6px; }
 </style>
 
 <script>
   // Filtros por tipo y año: al filtrar se muestran todas las coincidencias (sin carga por tandas)
   const lista = document.getElementById('novedades-list');
-  const estado = { tipo: 'all', anio: 'all' };
+  const anioDeRuta = () => location.pathname.match(/^\/noticias\/(\d{4})\/?$/)?.[1] ?? 'all';
+  const estado = { tipo: 'all', anio: anioDeRuta() };
   const aplicar = () => {
     if (!lista) return;
     const todo = estado.tipo === 'all' && estado.anio === 'all';
@@ -88,11 +95,26 @@ const years = [...new Set(sorted.map((it) => (it.data.startsAt ?? it.data.publis
     document.querySelectorAll('[data-tipo]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     aplicar();
   }));
-  document.querySelectorAll<HTMLButtonElement>('[data-anio]').forEach((b) => b.addEventListener('click', () => {
-    estado.anio = b.dataset.anio!;
-    document.querySelectorAll('[data-anio]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  // Año = página propia (/noticias/2026). El clic filtra al instante y cambia
+  // la dirección; «atrás» vuelve al año anterior.
+  const marcarAnio = (anio: string) => {
+    estado.anio = anio;
+    // mismo título que la página estática del año (views/novedades/Page.astro)
+    document.title = anio === 'all' ? 'Noticias · Si los peces hablaran…' : `Noticias de ${anio} · Si los peces hablaran…`;
+    document.querySelectorAll<HTMLElement>('[data-anio]').forEach((x) => {
+      if (x.dataset.anio === anio) x.setAttribute('aria-current', 'true');
+      else x.removeAttribute('aria-current');
+    });
     aplicar();
+  };
+  document.querySelectorAll<HTMLAnchorElement>('[data-anio]').forEach((a) => a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return; // nueva pestaña: normal
+    e.preventDefault();
+    if (a.dataset.anio === estado.anio) return;
+    history.pushState(null, '', a.href);
+    marcarAnio(a.dataset.anio!);
   }));
+  window.addEventListener('popstate', () => marcarAnio(anioDeRuta()));
 </script>
 
 <script>

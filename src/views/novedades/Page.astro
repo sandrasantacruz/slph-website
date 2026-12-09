@@ -5,29 +5,44 @@ import MainLayout from "../../layouts/MainLayout.astro";
 import Hero from "./Hero.astro";
 import NovedadesList from "./NovedadesList.astro";
 import SiguientePaso from "../../components/SiguientePaso.astro";
-import { byDateDesc, postPath } from "../../lib/posts";
+import { byDateDesc, postPath, postYear } from "../../lib/posts";
 import { breadcrumbSchema, SITE_URL, absoluteUrl } from "../../lib/seo";
 
 // Zur Build-Zeit aus pulpo geladen (src/lib/pulpo-loader.ts). Fällt die Quelle
 // aus, bricht der Build ab — besser als eine still leere Liste im Deploy.
 const items = (await getCollection("posts")).sort(byDateDesc);
 
+// /noticias/2026: dieselbe Übersicht, vorgefiltert, mit eigenem Titel für Google
+interface Props {
+  anio?: string;
+}
+const { anio } = Astro.props;
+const path = anio ? `/noticias/${anio}` : "/noticias";
+const delAnio = anio ? items.filter((it) => String(postYear(it)) === anio) : items;
+const title = anio
+  ? `Noticias de ${anio} · Si los peces hablaran…`
+  : "Noticias · Si los peces hablaran…";
+const description = anio
+  ? `Lo que vivimos en ${anio}: actividades, encuentros y notas de prensa de Si los peces hablaran…`
+  : "Sigue nuestra estela: lo que hemos vivido y lo que está por llegar. Actividades, encuentros y notas de prensa de Si los peces hablaran…";
+
 const breadcrumb = breadcrumbSchema([
   { name: "Inicio", url: "/" },
   { name: "Noticias", url: "/noticias" },
+  ...(anio ? [{ name: anio, url: path }] : []),
 ]);
 
 const collectionPage = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "@id": `${SITE_URL}/noticias`,
-  url: `${SITE_URL}/noticias`,
-  name: "Noticias · Si los peces hablaran",
+  "@id": `${SITE_URL}${path}`,
+  url: `${SITE_URL}${path}`,
+  name: anio ? `Noticias de ${anio} · Si los peces hablaran` : "Noticias · Si los peces hablaran",
   description:
     "Eventos, encuentros y notas de prensa del proyecto Si los peces hablaran.",
   isPartOf: { "@id": `${SITE_URL}/#website` },
   about: { "@id": `${SITE_URL}/#organization` },
-  hasPart: items.slice(0, 20).map((it) => ({
+  hasPart: delAnio.slice(0, 20).map((it) => ({
     "@type": it.data.kind === "event" ? "Event" : "NewsArticle",
     name: it.data.title,
     url: absoluteUrl(postPath(it)),
@@ -42,12 +57,12 @@ const collectionPage = {
 ---
 
 <MainLayout
-  title="Noticias · Si los peces hablaran…"
-  description="Sigue nuestra estela: lo que hemos vivido y lo que está por llegar. Actividades, encuentros y notas de prensa de Si los peces hablaran…"
+  title={title}
+  description={description}
   jsonLd={[collectionPage, breadcrumb]}
 >
   <Hero />
-  <NovedadesList items={items} />
+  <NovedadesList items={items} anio={anio} />
   <SiguientePaso
     antetitulo="¿la próxima noticia?"
     titulo="La próxima aventura"
