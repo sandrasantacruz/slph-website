@@ -66,29 +66,31 @@
       </figure>
     </div>
 
-    <!-- Schlusssatz mit Bild daneben, ab md nebeneinander -->
-    <div
-      class="reveal reveal-delay-3 mx-auto mt-12 flex max-w-4xl flex-col items-center gap-8 md:flex-row-reverse md:gap-12"
-    >
-      <img
-        src="/assets/repercusion/nina.webp"
-        alt="Una niña con corona y tutú sentada en un sillón frente al mar"
-        width="1000"
-        height="556"
-        loading="lazy"
-        decoding="async"
-        class="w-full max-w-md rounded-[1.5rem] ring-1 ring-caparol/15 shadow-[0_28px_50px_-24px_rgba(6,15,44,0.85)] md:w-1/2 md:max-w-none"
-      />
-
-      <p
-        class="text-center text-lg leading-relaxed text-caparol/90 sm:text-xl md:flex-1 md:text-left"
-      >
-        Los más pequeños son nuestro motor y la razón de que
-        <em class="text-arena not-italic">Si los peces hablaran…</em>
-        siga creciendo y llegando cada vez a más personas.
-      </p>
-    </div>
   </div>
+
+  <!-- Foto a ancho completo; la frase vive en el cielo (desde md), debajo en móvil -->
+  <figure class="reveal reveal-delay-3 relative mx-auto mt-14 max-w-6xl px-0 sm:px-6">
+    <img
+      src="/assets/repercusion/nina-cielo.webp"
+      alt="Una niña con corona y tutú rosa y turquesa, de pie sobre las rocas junto al mar, sujeta una enorme tela blanca y azul que el viento lleva hacia la derecha"
+      width="1620"
+      height="930"
+      loading="lazy"
+      decoding="async"
+      class="w-full sm:rounded-[1.75rem] sm:ring-1 sm:ring-caparol/15 sm:shadow-[0_28px_50px_-24px_rgba(6,15,44,0.85)]"
+    />
+    <figcaption
+      class="px-6 pt-6 text-center text-lg leading-relaxed text-caparol/90 sm:text-xl md:absolute md:inset-x-6 md:top-0 md:flex md:justify-end md:px-[6%] md:pt-[5%] md:text-right md:font-display md:text-[clamp(1.27rem,2.01vw,1.84rem)] md:leading-[1.25] md:text-azul"
+    >
+      <!-- Desde md: tres líneas fijas, tal como las quiere Sandra -->
+      <span class="md:block">
+        <span class="md:block md:whitespace-nowrap md:text-[1.052em]">Los más pequeños son nuestro <em class="not-italic md:uppercase">motor</em></span>
+        <span class="md:block md:whitespace-nowrap">y la razón de que
+          <em class="text-arena not-italic whitespace-nowrap md:italic md:text-azul">Si los peces hablaran…</em></span>
+        <span class="md:block md:whitespace-nowrap md:font-sans md:text-[0.784em]">crezca y llegue cada vez a más personas.</span>
+      </span>
+    </figcaption>
+  </figure>
 </section>
 
 <style>
