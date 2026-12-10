@@ -64,6 +64,10 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   'radio-las-palmas-fiestas-fundacionales-2026': [
     { texto: 'La entrevista', href: '/audio/radio-las-palmas-dulce-maria-2026-06-12.mp3', nota: 'Buenos Días a las 8 · con Dulce María Facundo · 7 min, sin la retransmisión de la llegada del Papa' },
   ],
+  // Café de Tarde, 12 jun 2026 (iVoox «Café De Tarde 2026-06-12», min 8:13-24:18)
+  'radio-las-palmas-cafe-de-tarde-2026': [
+    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-manolo-santana-2026-06-12.mp3', nota: 'Café de Tarde · con Manolo Santana · 16 min' },
+  ],
   // La Otra Mañana 2020 (archivo de Drive «Entrevistas SLPH (archivo)»)
   'la-otra-manana-vuelta-al-magazine-2020': [
     { texto: '“Hola, soy Bella Azul”', href: '/audio/la-otra-manana-2020-06-05-fragmento.mp3', nota: 'Un fragmento de 1 min (minuto 11:46)' },

@@ -190,5 +190,11 @@
   "medio": "RTVE Canarias",
   "programa": "Cerca de ti",
   "con": "Roberto Herrera"
+ },
+ "radio-las-palmas-cafe-de-tarde-2026": {
+  "tipo": "radio",
+  "medio": "Radio Las Palmas",
+  "programa": "Café de Tarde",
+  "con": "Manolo Santana"
  }
 }
