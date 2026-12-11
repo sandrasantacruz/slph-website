@@ -33,7 +33,8 @@ const MAX_W = 580, MAX_H = 540;
 const AJUSTE = { 'alegria.webp': 1.25, 'dolphin.webp': 1.35, 'dina.webp': 0.75, 'bubli.webp': 0.85, 'lorena-gafas.webp': 1.12, 'tentaculus.webp': 1.2, 'tentaculus-tridente.webp': 1.35, 'bella2.webp': 1.3, 'don-erizo.webp': 0.85, 'nela.webp': 1.1 };
 // Posición a ojo (Sandra, 1 dic 2026): Bella Azul más arriba, Tentáculus más a la izquierda
 const MOVER = { 'nela.webp': { right: 80, bottom: 110 }, 'bella2.webp': { right: 70, bottom: 120 }, 'tentaculus-tridente.webp': { right: 170, bottom: 50 }, 'lorena-gafas.webp': { right: 160, bottom: 60 } };
-// La burbuja grande, fuera del camino del personaje (Sandra, 2 dic 2026: con Lorena chocaba con su brazo)
+// La burbuja grande, fuera del camino del personaje (Sandra, 2 dic 2026: con Lorena chocaba con su brazo).
+// Una portada concreta puede llevar su propia posición en el JSON: "burbuja": { "left": …, "top": … }
 const BURBUJA = { 'lorena-gafas.webp': { left: 880, top: 560 } };
 const recorte = async (f) => {
   const buf = await sharp(path.resolve(raiz, pj(f))).trim().png().toBuffer();
@@ -72,7 +73,7 @@ const html = (e, pjSrc) => {
   .logo{position:absolute;right:70px;top:70px;height:120px}
   .f{position:absolute;right:96px;bottom:60px;font-family:L;font-weight:900;font-size:30px;letter-spacing:.2em;color:#fadeaa;opacity:.9}
   </style></head><body>
-  <img class="burbuja" src="${img('public/assets/burbuja.webp')}" style="left:${(BURBUJA[path.basename(e.personaje || '')] ?? { left: 1060 }).left}px;top:${(BURBUJA[path.basename(e.personaje || '')] ?? { top: 420 }).top}px;width:120px">
+  <img class="burbuja" src="${img('public/assets/burbuja.webp')}" style="left:${(e.burbuja ?? BURBUJA[path.basename(e.personaje || '')] ?? { left: 1060 }).left}px;top:${(e.burbuja ?? BURBUJA[path.basename(e.personaje || '')] ?? { top: 420 }).top}px;width:120px">
   <img class="burbuja" src="${img('public/assets/burbuja.webp')}" style="left:1010px;top:250px;width:60px">
   <img class="burbuja" src="${img('public/assets/burbuja.webp')}" style="left:720px;top:60px;width:80px">
   <img class="logo" src="${img('public/assets/logo-borde.webp')}">
