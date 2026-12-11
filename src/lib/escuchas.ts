@@ -74,7 +74,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-06-05.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 17 min' },
   ],
   'la-otra-manana-octubre-2020': [
-    { texto: '“La cara y la cruz del plástico”', href: '/audio/la-otra-manana-2020-10-21-fragmento.mp3', nota: 'Un fragmento de 1 min 31 s (minuto 2:04)' },
+    { texto: '“La cara y la cruz de la moneda”', href: '/audio/la-otra-manana-2020-10-21-fragmento.mp3', nota: 'Un fragmento de 1 min 31 s (minuto 2:04)' },
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-10-21.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 14 min' },
   ],
   // X La Cara (Radio ECCA), 13 feb 2021, iVoox; la encontró Cristina García
