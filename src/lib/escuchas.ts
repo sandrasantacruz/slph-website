@@ -88,7 +88,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   'radio-las-palmas-nino-hospitalizado-2025': [
     { texto: '“Una historia personal”', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13-fragmento.mp3', nota: 'Un fragmento de 40 s (minuto 2:24)' },
-    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13-v2.mp3', nota: 'Buenos Días a las 8 · con Dulce María Facundo · 6 min' },
+    { texto: 'La entrevista completa', href: '/audio/radio-las-palmas-dulce-maria-2025-05-13-v2.mp3', nota: 'Buenos Días Gran Canaria · con Dulce María Facundo · 6 min' },
   ],
   'radio-las-palmas-leon-y-castillo-2025': [
     { texto: '“Cuando se quiere, se puede”', href: '/audio/radio-las-palmas-dulce-maria-2025-06-12-fragmento.mp3', nota: 'Un fragmento de 20 s (minuto 1:06)' },
