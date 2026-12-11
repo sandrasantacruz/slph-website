@@ -6,6 +6,8 @@ import NovedadCard from '../novedades/NovedadCard.astro';
 import { byDateDesc } from '../../lib/posts';
 import { normalize } from '../../lib/search';
 import { breadcrumbSchema } from '../../lib/seo';
+import medios from '../../assets/portadas-entrevistas/medios.json';
+import titulares from '../../assets/portadas-entrevistas/titulares.json';
 
 // Statische Seiten — Suchindex direkt im Code, da sie nicht in PB liegen.
 // Reicht für eine kleine Site; wenn das wächst, in eine eigene Datei ziehen.
@@ -124,6 +126,14 @@ const posts = (await getCollection('posts')).sort(byDateDesc);
 const haystack = (...parts: (string | undefined)[]) =>
   normalize(parts.filter(Boolean).join(' '));
 
+// Entrevistas (Sandra, 11 dic 2026): el título ya no nombra el programa («TeveoCanarias · Mucho
+// más que un cuento»), así que se busca también por medio, programa, periodista y portada.
+const extraEntrevista = (id: string): string[] => {
+  const m = (medios as Record<string, { medio?: string; programa?: string; con?: string }>)[id];
+  const t = (titulares as Record<string, string>)[id];
+  return [m?.medio, m?.programa, m?.con, t].filter((x): x is string => Boolean(x));
+};
+
 const breadcrumb = breadcrumbSchema([
   { name: 'Inicio', url: '/' },
   { name: 'Buscar', url: '/buscar' },
@@ -212,7 +222,7 @@ const pageDescription =
           <NovedadCard
             item={item}
             hidden
-            search={haystack(item.data.title, item.data.teaser, item.data.location)}
+            search={haystack(item.data.title, item.data.teaser, item.data.location, ...extraEntrevista(item.id))}
           />
         ))}
       </ul>
