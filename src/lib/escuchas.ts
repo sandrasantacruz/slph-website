@@ -70,7 +70,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   // La Otra Mañana 2020 (archivo de Drive «Entrevistas SLPH (archivo)»)
   'la-otra-manana-vuelta-al-magazine-2020': [
-    { texto: '“Hola, soy Bella Azul”', href: '/audio/la-otra-manana-2020-06-05-fragmento.mp3', nota: 'Un fragmento de 1 min (minuto 11:46)' },
+    { texto: 'Hola, soy Bella Azul', href: '/audio/la-otra-manana-2020-06-05-fragmento.mp3', nota: 'Un fragmento de 1 min (minuto 11:46)' },
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2020-06-05.mp3', nota: 'La Otra Mañana · con Asunción Benítez, Radio Las Palmas · 17 min' },
   ],
   'la-otra-manana-octubre-2020': [
