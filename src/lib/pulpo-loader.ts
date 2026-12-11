@@ -381,13 +381,16 @@ function quitarFirma(html: string): string {
  * un programa de RTVE, cuyo reproductor no deja empezar en un minuto concreto). En pulpo basta un
  * enlace a https://silospeceshablaran.com/videos/<nombre>.mp4 en su propio párrafo; el texto del
  * enlace es el pie. Portada: /videos/<nombre>-poster.webp. preload="none": no pesa hasta pulsar.
+ * Si <nombre> acaba en «-vertical», va en el marco vertical (9:16).
  */
 const VIDEO_PROPIO_RE = /^(?:https?:\/\/(?:www\.)?silospeceshablaran\.com)?(\/videos\/[a-z0-9-]+)\.mp4$/i;
 function videoPropioFigure(url: string): string | null {
   const m = VIDEO_PROPIO_RE.exec(url);
   if (!m) return null;
+  // Vídeos verticales (Sandra, 11 dic 2026): si el nombre acaba en «-vertical», marco 9:16 como los Shorts.
+  const vertical = m[1].endsWith('-vertical');
   return (
-    `<figure class="video-embed video-propio">` +
+    `<figure class="video-embed video-propio${vertical ? ' is-vertical' : ''}">` +
     `<video controls playsinline preload="none" poster="${m[1]}-poster.webp" src="${m[1]}.mp4"></video>` +
     `</figure>`
   );
