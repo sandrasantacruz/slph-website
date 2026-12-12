@@ -10,12 +10,15 @@ interface Props {
   items: Post[];
 }
 
-const DESTACADAS = [
+type Foto = { src: string; ancho: number; alto: number; alt: string };
+const DESTACADAS: { id: string; dimension: string; titulo: string; texto: string; foto?: Foto }[] = [
   {
     id: 'publicar-feria-del-libro-de-teror',
     dimension: 'Editorial',
     titulo: 'La 3.ª edición, acompañada de un cuadernillo de actividades',
-    texto: 'Más ilustraciones en color y tapa blanda: un libro más ligero, pensado para abrir una ventana a otros mundos también desde un hospital.',
+    texto: 'Más ilustraciones en color y tapa blanda: un libro más ligero, pensado para abrir una ventana a otros mundos.',
+    // Foto propia de la tarjeta (dentro, la noticia conserva su portada: la firma)
+    foto: { src: '/assets/cuento/nina-cuento-y-cuadernillo', ancho: 1500, alto: 1006, alt: 'Una alumna del Centro de Danza Sandra Santa Cruz sostiene la 3.ª edición del cuento en una mano y el cuadernillo de actividades en la otra' },
   },
   {
     id: 'oxigenar-hospitales-infantiles',
@@ -60,7 +63,19 @@ const tarjetas = DESTACADAS.flatMap((d) => {
         <li class="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white/5 ring-1 ring-arena/30 transition hover:ring-arena/70">
           <a href={t.href} class="flex h-full flex-col">
             <div class="relative aspect-[3/2] overflow-hidden bg-azul/40">
-              {t.cover && t.box ? (
+              {t.foto ? (
+                <img
+                  src={`${t.foto.src}.webp`}
+                  srcset={`${t.foto.src}-640.webp 640w, ${t.foto.src}-960.webp 960w, ${t.foto.src}.webp ${t.foto.ancho}w`}
+                  sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 90vw"
+                  alt={t.foto.alt}
+                  width={t.foto.ancho}
+                  height={t.foto.alto}
+                  loading="lazy"
+                  decoding="async"
+                  class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              ) : t.cover && t.box ? (
                 <Image
                   src={t.cover.src}
                   alt={t.cover.alt ?? ''}
