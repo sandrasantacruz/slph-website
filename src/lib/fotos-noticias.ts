@@ -39,7 +39,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // Fotos de WhatsApp del 4 nov 2025 (Descargas › PHOTO-2025-11-04-*). Solo para la noticia, no para /galeria:
   // no tienen calidad para eso (Sandra, 7 dic 2026). La sala, de espaldas.
   'rumbo-a-la-palma': {
-    titulo: 'un martes de noviembre en Puntallana',
+    titulo: 'navegando hasta La Palma',
     fotos: [
       // Orden de la jornada (Sandra, 7 dic 2026): antes, durante y después. La de doña Paciencia es al acabar.
       { src: '/assets/noticias/puntallana-2025/1-decorado.webp', ancho: 1200, alto: 900, pie: 'antes de zarpar', alt: 'Sandra Santa Cruz, con peluca azul, en el escenario de la Casa de la Cultura de Puntallana entre rocas, neumáticos, libros apilados y carteles sobre el plástico en el mar' },
