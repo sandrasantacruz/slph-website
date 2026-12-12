@@ -48,6 +48,17 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
       { src: '/assets/noticias/puntallana-2025/4-dona-paciencia.webp', ancho: 1200, alto: 900, pie: 'misión cumplida', alt: 'Al terminar la función, Sandra Santa Cruz sonríe junto a doña Paciencia, la tortuga gigante, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
     ],
   },
+  // Fotos de WhatsApp del 7 jun 2024 (Descargas › «…Ciudad Alta…PHOTO-2024-06-08/22-*»; el «2023» del nombre es un error: Sandra confirma 2024, 12 dic 2026).
+  // Elegidas por Sandra (12 dic 2026): 4 de 6; fuera los peces de luz (oscura) y el alumnado de espaldas. El mural y la barca son de dic 2023.
+  'dia-mundial-de-los-oceanos-2024': {
+    titulo: 'los más pequeños, grandes aliados del mar',
+    fotos: [
+      { src: '/assets/noticias/oceanos-2024/si-los-peces-hablaran-oceanos-2024-banistas.webp', ancho: 1200, alto: 900, pie: 'el plástico, cada vez más cerca', alt: 'Un bañista con traje de rayas rojas, doña Paciencia la tortuga y dos bañistas de rayas azules en el escenario de La Ballena, con un arrecife proyectado detrás y un muro de envases de plástico delante' },
+      { src: '/assets/noticias/oceanos-2024/si-los-peces-hablaran-oceanos-2024-dona-paciencia-y-bella-azul.webp', ancho: 1200, alto: 900, pie: '¿qué le ha sucedido a doña Paciencia?', alt: 'Doña Paciencia, la tortuga gigante, de pie en el escenario mientras Bella Azul, con peluca azul, la escucha agachada a su lado' },
+      { src: '/assets/noticias/oceanos-2024/si-los-peces-hablaran-oceanos-2024-escena-final.webp', ancho: 1200, alto: 900, pie: 'las mascarillas invaden el océano', alt: 'Bella Azul, doña Paciencia y varios personajes rodean a una niña en el centro del escenario de La Ballena, sobre el muro de envases de plástico' },
+      { src: '/assets/noticias/oceanos-2024/si-los-peces-hablaran-oceanos-2024-saludo-final.webp', ancho: 1200, alto: 900, pie: 'el futuro, en manos de todos', alt: 'El alumnado más menudo del Centro de Danza Sandra Santa Cruz, con tutús amarillos, saluda junto a los personajes bajo el logotipo de Si los peces hablaran…, mientras el público lo graba con el móvil' },
+    ],
+  },
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
   'dia-mundial-de-los-oceanos-2026': {
     titulo: 'el océano entró en escena… y salió a saludar',
