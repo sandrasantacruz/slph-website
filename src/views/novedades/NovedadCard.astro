@@ -4,6 +4,7 @@ import { Image } from 'astro:assets';
 
 import { coverBox, postPath, postYear, type Post } from '../../lib/posts';
 import { portadaDe } from '../../lib/portadas';
+import { esEntrevista, etiquetaCategoria } from '../../lib/categorias';
 
 interface Props {
   item: Post;
@@ -13,8 +14,11 @@ interface Props {
 }
 
 const { item, hidden = false, search } = Astro.props;
-const { title, teaser, kind, location, startsAt, endsAt, publishedAt } =
+const { title, teaser, kind, location, startsAt, endsAt, publishedAt, category } =
   item.data;
+// Grupo del filtro y etiqueta: por categoría (Entrevista / tipo de evento), no por `kind`.
+const entrevista = esEntrevista(category);
+const etiqueta = etiquetaCategoria(category);
 const cover = portadaDe(item);
 
 const dayFmt = fechaDia;
@@ -46,7 +50,7 @@ const href = postPath(item);
 const box = cover ? coverBox(cover, 900, [400, 800]) : null;
 ---
 
-<li hidden={hidden} data-search={search} data-kind={isEvent ? 'event' : 'article'} data-year={String(postYear(item) ?? '')} class:list={[
+<li hidden={hidden} data-search={search} data-kind={entrevista ? 'entrevista' : 'evento'} data-year={String(postYear(item) ?? '')} class:list={[
   'group relative flex h-full flex-col overflow-hidden rounded-2xl ring-1 transition',
   past
     ? 'bg-white/[0.03] ring-white/10 hover:ring-arena/30'
@@ -89,11 +93,11 @@ const box = cover ? coverBox(cover, 900, [400, 800]) : null;
       <div class="flex items-center gap-2 text-xs uppercase tracking-wider">
         <span class:list={[
           'rounded-full px-2 py-0.5 font-medium',
-          isEvent
-            ? 'bg-arena/20 text-arena'
-            : 'bg-celeste/25 text-celeste',
+          entrevista
+            ? 'bg-celeste/25 text-celeste'
+            : 'bg-arena/20 text-arena',
         ]}>
-          {isEvent ? 'Evento' : 'Noticia'}
+          {etiqueta}
         </span>
         {dateLabel && (
           <span class={past ? 'text-caparol/50' : 'text-caparol/70'}>
