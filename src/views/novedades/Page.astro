@@ -4,6 +4,7 @@ import { getCollection } from "astro:content";
 import MainLayout from "../../layouts/MainLayout.astro";
 import Hero from "./Hero.astro";
 import NovedadesList from "./NovedadesList.astro";
+import Destacadas from "./Destacadas.astro";
 import SiguientePaso from "../../components/SiguientePaso.astro";
 import { byDateDesc, postPath, postYear } from "../../lib/posts";
 import { breadcrumbSchema, SITE_URL, absoluteUrl } from "../../lib/seo";
@@ -62,6 +63,7 @@ const collectionPage = {
   jsonLd={[collectionPage, breadcrumb]}
 >
   <Hero />
+  {!anio && <Destacadas items={items} />}
   <NovedadesList items={items} anio={anio} />
   <SiguientePaso
     antetitulo="¿la próxima noticia?"
