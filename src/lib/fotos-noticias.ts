@@ -23,6 +23,19 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   },
 
 
+  // Estreno de «¡Del musical al cuento!», Escaleritas, 14 dic 2019 (CELESTE › VIDEOS PENDIENTES › DE MUSICAL A CUENTO).
+  // 1 y 2 del fotógrafo (slph.jpg, slph11111.jpg); 3 y 4 de móvil, ANIMARTE (WA0100 y WA0090), recortadas y con el rojo corregido.
+  // Elegidas por Sandra (13 dic 2026). La portada (Neptuno con bailarines) se queda en pulpo.
+  'si-los-peces-hablaran-de-musical-a-cuento': {
+    titulo: 'la noche del estreno',
+    fotos: [
+      { src: '/assets/noticias/escaleritas-2019/si-los-peces-hablaran-escaleritas-2019-abuelo-y-lorena.webp', ancho: 1200, alto: 800, pie: 'Lorena y el Abuelo, con el cuento', alt: 'El Abuelo, con bastón y gafas, sonríe en el escenario mientras Lorena, con sudadera verde, le enseña el cuento Si los peces hablaran…, junto a un coral rojo del decorado' },
+      { src: '/assets/noticias/escaleritas-2019/si-los-peces-hablaran-escaleritas-2019-medusa.webp', ancho: 1200, alto: 800, pie: 'el baile de la medusa', alt: 'Una bailarina con malla brillante levanta una medusa blanca sobre su cabeza delante de una pantalla con el fondo marino' },
+      { src: '/assets/noticias/escaleritas-2019/si-los-peces-hablaran-escaleritas-2019-bella-azul-dona-paciencia-y-rey-neptuno.webp', ancho: 1200, alto: 800, pie: 'Bella Azul, doña Paciencia y el Rey Neptuno', alt: 'Bella Azul, con peluca azul, señala a doña Paciencia, la tortuga, y al Rey Neptuno con su corona, en el escenario del Centro Parroquial de Escaleritas' },
+      { src: '/assets/noticias/escaleritas-2019/si-los-peces-hablaran-escaleritas-2019-rey-neptuno-y-sr-tentaculus.webp', ancho: 1200, alto: 800, pie: 'el Rey Neptuno y el Sr. Tentáculus', alt: 'El Rey Neptuno, con tridente y cola de sirena, frente al Sr. Tentáculus, que sostiene un pulpo dorado, bajo los focos azules' },
+    ],
+  },
+
   // Fotos de WhatsApp del 4 nov 2025 (Descargas › PHOTO-2025-11-04-*). Solo para la noticia, no para /galeria:
   // no tienen calidad para eso (Sandra, 7 dic 2026). La sala, de espaldas.
   'rumbo-a-la-palma': {
