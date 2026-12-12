@@ -27,7 +27,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
   // 1 y 2 del fotógrafo (slph.jpg, slph11111.jpg); 3 y 4 de móvil, ANIMARTE (WA0100 y WA0090), recortadas y con el rojo corregido.
   // Elegidas por Sandra (13 dic 2026). La portada (Neptuno con bailarines) se queda en pulpo.
   'si-los-peces-hablaran-de-musical-a-cuento': {
-    titulo: 'la noche del estreno',
+    titulo: 'el estreno, en imágenes',
     fotos: [
       { src: '/assets/noticias/escaleritas-2019/si-los-peces-hablaran-escaleritas-2019-abuelo-y-lorena.webp', ancho: 1200, alto: 800, pie: 'Lorena le cuenta el cuento a su abuelo', alt: 'El Abuelo, con bastón y gafas, sonríe en el escenario mientras Lorena, con sudadera verde y el cuento Si los peces hablaran… en la mano, le cuenta la historia, junto a un coral rojo del decorado' },
       { src: '/assets/noticias/escaleritas-2019/si-los-peces-hablaran-escaleritas-2019-rey-neptuno-y-sr-tentaculus.webp', ancho: 1200, alto: 800, pie: 'la misión del Sr. Tentáculus', alt: 'El Rey Neptuno, con tridente y cola de sirena, frente al Sr. Tentáculus, que sostiene un pulpo dorado, bajo los focos azules' },
