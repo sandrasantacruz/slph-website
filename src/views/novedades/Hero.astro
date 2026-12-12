@@ -1,5 +1,15 @@
 ---
 import Ola from '../../components/Ola.astro';
+
+// Años cumplidos desde el estreno del musical (14 jul 2016), en letra.
+// Se calcula en cada build: al volver a publicar la web, la cifra sube sola.
+const estreno = new Date(2016, 6, 14);
+const hoy = new Date();
+let anios = hoy.getFullYear() - estreno.getFullYear();
+if (hoy < new Date(hoy.getFullYear(), estreno.getMonth(), estreno.getDate())) anios--;
+const enLetra = ['cero', 'un', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte'];
+const aniosTexto = enLetra[anios] ?? String(anios);
+const Anios = aniosTexto.charAt(0).toUpperCase() + aniosTexto.slice(1);
 ---
 
 <section class="relative mx-auto max-w-4xl px-4 pt-16 pb-8 sm:pt-24 sm:pb-12 lg:max-w-5xl">
@@ -10,11 +20,9 @@ import Ola from '../../components/Ola.astro';
   <h1 class="mt-6 font-display text-[clamp(2rem,10vw,4.5rem)] leading-[0.95] whitespace-nowrap text-caparol">
     ¿Listos? <Ola class="text-arena">¡Zarpamos!</Ola>
   </h1>
-  <!-- Jeder Satz auf eigener Zeile -->
   <p class="mt-8 max-w-2xl text-base leading-relaxed text-caparol/85 sm:text-lg lg:max-w-none">
-    <span class="block">¿Quieres conocer las novedades y embarcarte en próximos encuentros?</span>
-    <span class="block">¡No te pierdas las noticias!</span>
-    <span class="mt-3 block">También puedes poner rumbo a los eventos anteriores y navegar por nuestras entrevistas y ruedas de prensa.</span>
+    <span class="block font-semibold text-caparol">{Anios} años de aventuras, arte y compromiso con el océano.</span>
+    <span class="mt-3 block">¿Quieres descubrir la trayectoria de <em>Si los peces hablaran…</em>? Pon rumbo a nuestros espectáculos, encuentros y colaboraciones, navega por nuestras entrevistas y ruedas de prensa y conoce las nuevas iniciativas que llevan nuestro mensaje mucho más allá del escenario.</span>
   </p>
   <!-- Medusa rechts neben dem Text; mobil klein in der Ecke neben der Überschrift -->
   <img
