@@ -10,17 +10,18 @@ export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[
 export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string; texto?: string };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
-  // Tarjeta de la cámara de Sandra (JESÚS ARENCIBIA_ 14-06-26): IMG_1798, 1802, 1766 y 1808. Hay permiso
-  // de la familia (Sandra, 12 dic 2026). Arriba el cuento, abajo el cuadernillo. La portada es la niña del Centro.
+  // Las elegidas en CELESTE (SLPH_3ª Edición+Cuadernillo, «Si los peces hablaran_…»): IMG_1793, 1801, 1765 y 1778.
+  // Hay permiso de la familia (Sandra, 12 dic 2026). Arriba el cuento, abajo el cuadernillo. La portada es la niña del Centro.
   'tercera-edicion-del-cuento': {
     titulo: 'el cuento y su nuevo compañero',
     fotos: [
-      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-1-familia-leyendo.webp', ancho: 1200, alto: 800, pie: 'leyendo en familia', alt: 'Un niño lee la 3.ª edición de Si los peces hablaran… en un sillón de una terraza con cactus, mientras su padre y su hermana miran el libro' },
-      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-2-familia-con-el-cuento.webp', ancho: 1200, alto: 800, pie: 'el cuento, en familia', alt: 'Un padre, su hijo y su hija sonríen en una terraza con cactus; el niño, sentado, sostiene la 3.ª edición de Si los peces hablaran…' },
-      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-3-cuadernillo-laberinto.webp', ancho: 1200, alto: 800, pie: 'a jugar con el cuadernillo', alt: 'Una niña con vestido blanco resuelve con un lápiz el laberinto del cuadernillo de actividades de Si los peces hablaran…' },
-      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-4-cuadernillo-estrella-de-mar.webp', ancho: 1200, alto: 800, pie: 'el nuevo compañero', alt: 'El cuadernillo de actividades y personajes para colorear de Si los peces hablaran…, de pie sobre una mesa blanca, con una estrella de mar delante' },
+      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-leyendo-a-su-ritmo.webp', ancho: 1200, alto: 800, pie: 'leyendo a su ritmo', alt: 'Un niño lee la 3.ª edición de Si los peces hablaran… sentado en un sillón de una terraza con cactus' },
+      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-el-cuento-en-familia.webp', ancho: 1200, alto: 800, pie: 'el cuento, en familia', alt: 'Un padre, su hijo y su hija sonríen en una terraza con cactus; el niño, sentado, enseña la portada de la 3.ª edición de Si los peces hablaran…' },
+      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-a-jugar-con-el-cuadernillo.webp', ancho: 1200, alto: 800, pie: 'a jugar con el cuadernillo', alt: 'Una niña con vestido blanco resuelve con un lápiz el laberinto del cuadernillo de actividades de Si los peces hablaran…' },
+      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-quien-llegara-primero.webp', ancho: 1200, alto: 800, pie: '¿quién llegará primero?', alt: 'Primer plano del laberinto «¿Quién llegará primero al podio?» del cuadernillo de actividades, que una niña recorre con un bolígrafo' },
     ],
   },
+
 
   // Fotos de WhatsApp del 4 nov 2025 (Descargas › PHOTO-2025-11-04-*). Solo para la noticia, no para /galeria:
   // no tienen calidad para eso (Sandra, 7 dic 2026). La sala, de espaldas.
