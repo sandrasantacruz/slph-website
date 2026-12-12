@@ -10,7 +10,7 @@ export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[
 export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string; texto?: string };
 
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
-  // Las elegidas en CELESTE (SLPH_3ª Edición+Cuadernillo, «Si los peces hablaran_…»): IMG_1793, 1801, 1765 y 1778.
+  // Las elegidas en CELESTE (SLPH_3ª Edición+Cuadernillo, «Si los peces hablaran_…»): IMG_1793, 1801 y 1765; el bodegón 1808 es de la tarjeta (JESÚS ARENCIBIA_ 14-06-26), para no repetir a la niña (Sandra).
   // Hay permiso de la familia (Sandra, 12 dic 2026). Arriba el cuento, abajo el cuadernillo. La portada es la niña del Centro.
   'tercera-edicion-del-cuento': {
     titulo: 'el cuento y su nuevo compañero',
@@ -18,7 +18,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-leyendo-a-su-ritmo.webp', ancho: 1200, alto: 800, pie: 'leyendo a su ritmo', alt: 'Un niño lee la 3.ª edición de Si los peces hablaran… sentado en un sillón de una terraza con cactus' },
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-el-cuento-en-familia.webp', ancho: 1200, alto: 800, pie: 'el cuento, en familia', alt: 'Un padre, su hijo y su hija sonríen en una terraza con cactus; el niño, sentado, enseña la portada de la 3.ª edición de Si los peces hablaran…' },
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-a-jugar-con-el-cuadernillo.webp', ancho: 1200, alto: 800, pie: 'a jugar con el cuadernillo', alt: 'Una niña con vestido blanco resuelve con un lápiz el laberinto del cuadernillo de actividades de Si los peces hablaran…' },
-      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-quien-llegara-primero.webp', ancho: 1200, alto: 800, pie: '¿quién llegará primero?', alt: 'Primer plano del laberinto «¿Quién llegará primero al podio?» del cuadernillo de actividades, que una niña recorre con un bolígrafo' },
+      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-el-nuevo-companero.webp', ancho: 1200, alto: 800, pie: 'el nuevo compañero', alt: 'El cuadernillo de actividades y personajes para colorear de Si los peces hablaran…, de pie sobre una mesa blanca, con una estrella de mar delante' },
     ],
   },
 
