@@ -18,7 +18,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-leyendo-a-su-ritmo.webp', ancho: 1200, alto: 800, pie: 'leyendo a su ritmo', alt: 'Un niño lee la 3.ª edición de Si los peces hablaran… sentado en un sillón de una terraza con cactus' },
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-el-cuento-en-familia.webp', ancho: 1200, alto: 800, pie: 'el cuento, en familia', alt: 'Un padre, su hijo y su hija sonríen en una terraza con cactus; el niño, sentado, enseña la portada de la 3.ª edición de Si los peces hablaran…' },
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-a-jugar-con-el-cuadernillo.webp', ancho: 1200, alto: 800, pie: 'a jugar con el cuadernillo', alt: 'Una niña con vestido blanco resuelve con un lápiz el laberinto del cuadernillo de actividades de Si los peces hablaran…' },
-      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-cuadernillo-y-estrella-de-mar.webp', ancho: 1200, alto: 800, pie: 'tu nuevo compañero', alt: 'El cuadernillo de actividades y personajes para colorear de Si los peces hablaran…, de pie sobre una mesa blanca, con una estrella de mar delante' },
+      { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-cuadernillo-y-estrella-de-mar-v2.webp', ancho: 1200, alto: 800, pie: 'tu nuevo compañero', alt: 'El cuadernillo de actividades y personajes para colorear de Si los peces hablaran…, de pie sobre una mesa blanca, con una estrella de mar delante' },
     ],
   },
 
