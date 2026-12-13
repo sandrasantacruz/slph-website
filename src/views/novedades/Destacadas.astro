@@ -1,6 +1,6 @@
 ---
 // Cuatro noticias destacadas, una por dimensión de SLPH (propuesta de Sandra, 12 dic 2026):
-// editorial, social, institucional y educativa. Título y texto de cada tarjeta son
+// institucional, social, educativa y editorial. Título y texto de cada tarjeta son
 // nuestros (no salen de pulpo); la foto y el enlace, de la noticia.
 import { Image } from 'astro:assets';
 import { coverBox, postPath, type Post } from '../../lib/posts';
@@ -12,20 +12,9 @@ interface Props {
 
 type Foto = { src: string; ancho: number; alto: number; alt: string };
 const DESTACADAS: { id: string; dimension: string; titulo: string; texto: string; foto?: Foto }[] = [
-  {
-    id: 'tercera-edicion-del-cuento',
-    dimension: 'Editorial',
-    titulo: 'La 3.ª edición, acompañada de un cuadernillo de actividades',
-    texto: 'Más ilustraciones en color y tapa blanda: un libro más ligero, pensado para llegar a más lugares.',
-    // Foto propia de la tarjeta (dentro, la noticia conserva su portada: la firma)
-    foto: { src: '/assets/cuento/nina-cuento-y-cuadernillo', ancho: 1500, alto: 1006, alt: 'Una alumna del Centro de Danza Sandra Santa Cruz sostiene la 3.ª edición del cuento en una mano y el cuadernillo de actividades en la otra' },
-  },
-  {
-    id: 'oxigenar-hospitales-infantiles',
-    dimension: 'Social',
-    titulo: 'Oxigenar Oncología Infantil',
-    texto: 'Nuestros personajes llevaron alegría al área de Oncología Infantil del Hospital Materno Infantil de Gran Canaria.',
-  },
+  // Orden fijado por Sandra (13 dic 2026): institucional, social, educativa y editorial.
+  // La social cuenta a quién llegó; la editorial, la obra. Ninguna nombra la dimensión de la otra:
+  // las dos noticias ya se enlazan entre sí.
   {
     id: 'rumbo-a-la-isla-bonita',
     dimension: 'Institucional',
@@ -33,10 +22,25 @@ const DESTACADAS: { id: string; dimension: string; titulo: string; texto: string
     texto: 'En La Palma, con el Ayuntamiento de Tijarafe. Y seis días después, en las Fiestas Fundacionales de Las Palmas de Gran Canaria.',
   },
   {
+    id: 'oxigenar-hospitales-infantiles',
+    dimension: 'Social',
+    titulo: 'Oxigenar Oncología Infantil',
+    texto: 'Nuestros personajes llevaron el mar al Hospital Materno Infantil de Gran Canaria: una bocanada de aire fresco para pacientes, familias y profesionales.',
+  },
+  {
     id: 'suma-festival-de-tenerife',
     dimension: 'Educativa',
     titulo: '900 escolares en Santa Úrsula',
     texto: 'Dos funciones a plena luz del día en el Suma Festival de Tenerife para el alumnado de los centros del municipio.',
+  },
+  {
+    id: 'tercera-edicion-del-cuento',
+    dimension: 'Editorial',
+    titulo: 'Una historia que sigue creciendo',
+    // HTML: el título del cuento va en cursiva
+    texto: '<em>Si los peces hablaran…</em> llega a su tercera edición, con ilustraciones nuevas, más color y un cuadernillo de actividades que amplía el universo del cuento.',
+    // Foto propia de la tarjeta (dentro, la noticia conserva su portada: la firma)
+    foto: { src: '/assets/cuento/nina-cuento-y-cuadernillo', ancho: 1500, alto: 1006, alt: 'Una alumna del Centro de Danza Sandra Santa Cruz sostiene la 3.ª edición del cuento en una mano y el cuadernillo de actividades en la otra' },
   },
 ];
 
@@ -97,7 +101,7 @@ const tarjetas = DESTACADAS.flatMap((d) => {
             </div>
             <div class="flex flex-1 flex-col gap-2 p-5">
               <h3 class="font-display text-xl leading-tight text-caparol group-hover:text-arena">{t.titulo}</h3>
-              <p class="text-sm leading-relaxed text-caparol/75">{t.texto}</p>
+              <p class="text-sm leading-relaxed text-caparol/75" set:html={t.texto} />
               <span class="mt-auto pt-3 text-sm text-arena group-hover:underline">Leer más →</span>
             </div>
           </a>
