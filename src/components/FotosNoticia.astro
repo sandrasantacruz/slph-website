@@ -9,7 +9,23 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
 
 <section class="mx-auto mt-14 max-w-3xl px-4" aria-label={galeria.titulo}>
   <p class="text-center font-hand text-3xl leading-none text-celeste sm:text-4xl">{galeria.titulo}</p>
-  {galeria.texto && galeria.fotos[0] ? (
+  {galeria.grande && galeria.fotos[0] ? (
+    <div class="mt-10">
+      <figure class="polaroid tilt-l1 relative mx-auto w-full max-w-2xl">
+        <img
+          src={galeria.fotos[0].src}
+          alt={galeria.fotos[0].alt}
+          width={galeria.fotos[0].ancho}
+          height={galeria.fotos[0].alto}
+          class="w-full object-cover"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="absolute inset-x-3 bottom-2 truncate text-center font-hand text-xl text-azul sm:text-2xl">{galeria.fotos[0].pie}</figcaption>
+      </figure>
+      {galeria.texto && <p class="mx-auto mt-10 max-w-xl text-center font-hand text-2xl leading-snug text-arena sm:text-3xl">{galeria.texto}</p>}
+    </div>
+  ) : galeria.texto && galeria.fotos[0] ? (
     <div class="mt-10 grid grid-cols-1 items-center gap-x-10 gap-y-8 sm:grid-cols-2">
       <figure class="polaroid tilt-l2 relative mx-auto w-full max-w-[20rem]">
         <img

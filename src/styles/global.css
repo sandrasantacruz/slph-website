@@ -389,7 +389,7 @@
     0 0 0 1px rgb(from var(--color-arena) r g b / 0.45),
     0 22px 48px -26px rgb(from var(--color-arena) r g b / 0.55);
 }
-.prose-slph .embed-marco { margin-block: 2.75rem 2.5rem; }
+.prose-slph .embed-marco { margin-block: 2.75rem 3.75rem; } /* más aire bajo el pie manuscrito (Sandra, 13 dic 2026) */
 /* El mismo filo dorado para la portada de cada noticia (Sandra, 1 dic 2026). */
 .marco-dorado {
   box-shadow:

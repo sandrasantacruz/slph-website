@@ -88,6 +88,31 @@ const addressLink = location && !isPast
 // Der Körper kommt fertig und serverseitig gesäubert aus pulpo.
 const { Content } = await render(post);
 
+// Bloques de fotos en medio del texto (`tras`, Sandra 13 dic 2026): se parte el HTML tras el párrafo o la cita
+// que contiene ese texto. Los que no llevan `tras`, o cuyo texto no aparece, siguen yendo al final.
+const galerias = FOTOS_NOTICIAS[post.id] ? [FOTOS_NOTICIAS[post.id]].flat() : [];
+const html = post.rendered?.html ?? '';
+const cortes = galerias
+  .map((g) => {
+    if (!g.tras) return null;
+    const i = html.indexOf(g.tras);
+    if (i < 0) return null;
+    const dentroDeCita = html.lastIndexOf('<blockquote', i) > html.lastIndexOf('</blockquote>', i);
+    const cierre = dentroDeCita ? '</blockquote>' : '</p>';
+    const fin = html.indexOf(cierre, i);
+    return fin < 0 ? null : { g, pos: fin + cierre.length };
+  })
+  .filter((c): c is { g: (typeof galerias)[number]; pos: number } => c !== null)
+  .sort((a, b) => a.pos - b.pos);
+const enMedio = new Set(cortes.map((c) => c.g));
+const trozos = cortes.length
+  ? cortes.reduce<{ html: string; g?: (typeof galerias)[number] }[]>((acc, c, k) => {
+      const desde = k === 0 ? 0 : cortes[k - 1].pos;
+      acc.push({ html: html.slice(desde, c.pos), g: c.g });
+      return acc;
+    }, []).concat([{ html: html.slice(cortes[cortes.length - 1].pos) }])
+  : [];
+
 // Vorschaubild für Social und JSON-LD. Auch das wird beim Build erzeugt und
 // mitausgeliefert, damit eine geteilte URL nicht vom CMS abhängt.
 //
@@ -222,10 +247,19 @@ const itemSchema = isEvent
       )}
     </header>
 
-    <div class="prose-slph mx-auto mt-10 max-w-3xl px-4">
-      <Content />
-    </div>
-    {FOTOS_NOTICIAS[post.id] && <FotosNoticia galeria={FOTOS_NOTICIAS[post.id]} />}
+    {trozos.length ? (
+      trozos.map((t) => (
+        <>
+          <div class="prose-slph mx-auto mt-10 max-w-3xl px-4" set:html={t.html} />
+          {t.g && <FotosNoticia galeria={t.g} />}
+        </>
+      ))
+    ) : (
+      <div class="prose-slph mx-auto mt-10 max-w-3xl px-4">
+        <Content />
+      </div>
+    )}
+    {galerias.filter((g) => !enMedio.has(g)).map((g) => <FotosNoticia galeria={g} />)}
     {ESCUCHAS[post.id] && <EscuchaEntrevista escuchas={ESCUCHAS[post.id]} />}
     <FirmaSLPH />
     {/* Línea dorada (Sandra, 5 dic 2026): aquí termina la noticia y empieza la web */}

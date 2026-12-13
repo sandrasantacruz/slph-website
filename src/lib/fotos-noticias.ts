@@ -6,10 +6,14 @@
 export type FotoNoticia = { src: string; alt: string; pie: string; ancho: number; alto: number };
 /** Tira tipo carrete de fotos, más pequeña, debajo de la galería (Sandra, 6 dic 2026: los bocetos del concurso). */
 export type TiraNoticia = { titulo: string; fotos: { src: string; alt: string }[]; enlace?: { href: string; texto: string } };
-/** `texto`: con una sola foto, se pinta la polaroid con este texto manuscrito al lado (Sandra, 6 dic 2026). */
-export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string; texto?: string };
+/** `texto`: con una sola foto, se pinta la polaroid con este texto manuscrito al lado (Sandra, 6 dic 2026).
+ *  `grande`: la polaroid a casi todo el ancho y el texto debajo, para fotos que hay que poder leer (Sandra, 13 dic 2026: el mural). */
+/** `tras`: texto del cuerpo de la noticia tras cuyo párrafo (o cita) va el bloque, en lugar de ir al final
+ *  (Sandra, 13 dic 2026: el mural justo debajo de la frase que lo nombra). Si no se encuentra, va al final. */
+export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: TiraNoticia; credito?: string; texto?: string; grande?: boolean; tras?: string };
 
-export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
+/** Una noticia puede llevar varios bloques seguidos, cada uno con su título (Sandra, 13 dic 2026: Ciudad Alta 2023). */
+export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> = {
   // Las elegidas en CELESTE (SLPH_3ª Edición+Cuadernillo, «Si los peces hablaran_…»): IMG_1793, 1801 y 1765; el bodegón 1811 (sin la caja de la luz de la 1808) es de la tarjeta (JESÚS ARENCIBIA_ 14-06-26), para no repetir a la niña (Sandra).
   // Hay permiso de la familia (Sandra, 12 dic 2026). Arriba el cuento, abajo el cuadernillo. La portada es la niña del Centro.
   'tercera-edicion-del-cuento': {
@@ -22,6 +26,28 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia> = {
     ],
   },
 
+
+  // Ciudad Alta, 1 dic 2023 (Descargas › «Si los peces hablaran_Ciudad Alta 2023_regalo colegio.jpg»), recortada a 4:3
+  // con Noa y el mural enteros. Los nombres de pila del mural se quedan (Sandra, 13 dic 2026). La portada (Noa en la barca) va en pulpo.
+  'distrito-ciudad-alta-del-ayto-de-lpgc': [{
+    // Fotos de WhatsApp de una profesora, 1 dic 2023 (Drive, subidas por Sandra el 13 dic 2026). La puerta amarilla del fondo,
+    // pasada al color de la sala. Descartada la de los logos del Cabildo y la OFGC (confunde quién organizó; caras de perfil).
+    titulo: '¡La Ballena, llena!',
+    fotos: [
+      { src: '/assets/noticias/ciudad-alta-2023/si-los-peces-hablaran-ciudad-alta-2023-la-ballena-llena.webp', ancho: 1500, alto: 1125, pie: 'un mar de butacas', alt: 'El patio de butacas del Centro Cívico La Ballena lleno de escolares, de espaldas y en penumbra azul, frente al escenario con el mar proyectado y el muro de plásticos delante' },
+      { src: '/assets/noticias/ciudad-alta-2023/si-los-peces-hablaran-ciudad-alta-2023-llegan-los-banistas.webp', ancho: 1500, alto: 1125, pie: 'todos compartimos el mar', alt: 'Dos bañistas con trajes de rayas en el escenario, bajo una luz turquesa y con un arrecife proyectado detrás, ante la sala llena de escolares' },
+      { src: '/assets/noticias/ciudad-alta-2023/si-los-peces-hablaran-ciudad-alta-2023-peces-que-brillan.webp', ancho: 1500, alto: 1125, pie: 'nadando entre plástico', alt: 'Escena con luz negra: peces fluorescentes verdes en alto sobre una gran tela de plástico que los bailarines mueven como si fuera el mar' },
+      { src: '/assets/noticias/ciudad-alta-2023/si-los-peces-hablaran-ciudad-alta-2023-el-mar-no-se-contamina.webp', ancho: 1500, alto: 1125, pie: '¡El mar no se contamina!', alt: 'El elenco, con Bella Azul, doña Paciencia y Noa, en el escenario bajo la pancarta proyectada «¡No a la basura! ¡El mar no se contamina!», ante el público escolar' },
+    ],
+  }, {
+    titulo: 'un regalo hecho entre todos',
+    tras: 'nos sorprendió con este mural',
+    grande: true,
+    texto: 'La mirada de su alumnado.',
+    fotos: [
+      { src: '/assets/noticias/ciudad-alta-2023/si-los-peces-hablaran-ciudad-alta-2023-mural-ceip-las-rehoyas.webp', ancho: 1200, alto: 900, pie: 'dando voz a los peces', alt: 'Noa, alumna del Centro de Danza Sandra Santa Cruz, sostiene el mural del CEIP Las Rehoyas, con los mensajes «No me saquen del mar», «Sáquenme de la pecera», «No me cocinen» y «Cuiden el mar», en un pasillo decorado con redes y botellas de plástico' },
+    ],
+  }],
 
   // Estreno de «¡Del musical al cuento!», Escaleritas, 14 dic 2019 (CELESTE › VIDEOS PENDIENTES › DE MUSICAL A CUENTO).
   // 1 y 2 del fotógrafo (slph.jpg, slph11111.jpg); 3 y 4 de móvil, ANIMARTE (WA0100 y WA0090), recortadas y con el rojo corregido.
