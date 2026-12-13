@@ -18,7 +18,7 @@ const { title, teaser, kind, location, startsAt, endsAt, publishedAt, category }
   item.data;
 // Grupo del filtro y etiqueta: por categoría (Entrevista / tipo de evento), no por `kind`.
 const entrevista = esEntrevista(category);
-const etiqueta = etiquetaCategoria(category);
+const etiqueta = etiquetaCategoria(category, item.id);
 const cover = portadaDe(item);
 
 const dayFmt = fechaDia;

@@ -14,9 +14,16 @@ const ETIQUETA: Record<string, string> = {
   ry6jn8zh313h5ke: 'Proyectos con alma', // Acción social, sin uso
   szvljbiiin6od79: 'Feria del libro',
   '0drnqjkmo83hyup': 'Feria del libro', // Ferias, sin uso
-  '1t529hs7f6v4gyx': 'Encuentro con el autor',
+  '1t529hs7f6v4gyx': 'Encuentro con la autora', // la autora es Sandra (13 dic 2026)
 };
 
 export const esEntrevista = (category?: string) => category === ENTREVISTAS;
-export const etiquetaCategoria = (category?: string) =>
-  (category && ETIQUETA[category]) || 'Evento';
+// Noticias editoriales (ediciones del cuento): estaban en «Encuentro con el autor» y no son
+// encuentros. Etiqueta propia, como el menú «El cuento» (Sandra, 13 dic 2026).
+const POR_NOTICIA: Record<string, string> = {
+  'segunda-edicion-del-cuento': 'El cuento',
+  'tercera-edicion-del-cuento': 'El cuento',
+};
+
+export const etiquetaCategoria = (category?: string, postId?: string) =>
+  (postId && POR_NOTICIA[postId]) || (category && ETIQUETA[category]) || 'Evento';
