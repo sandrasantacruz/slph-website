@@ -457,12 +457,39 @@
   background: transparent;
   padding: 0;
 }
+/* Citas (Sandra, 13 dic 2026): comilla grande arriba, aire, sin cursiva general (así el título
+   de la obra conserva su cursiva) y el nombre del centro debajo, en mayúsculas y blanco suave.
+   En pulpo: <blockquote><p>frase</p><p><strong>Centro</strong></p></blockquote>, sin comillas
+   ni raya. El arena (==…==) solo en citas que hablan de lo nuestro. */
 .prose-slph blockquote {
-  border-left: 3px solid var(--color-arena);
-  padding-left: 1em;
-  margin: 1.5em 0;
-  color: rgb(from var(--color-caparol) r g b / 0.8);
-  font-style: italic;
+  margin: 2.75em 0;
+  padding: 0 0 0 0.25em;
+  color: inherit;
+  font-style: normal;
+}
+.prose-slph blockquote::before {
+  content: "\201C";
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 0.6;
+  color: rgb(from var(--color-arena) r g b / 0.6);
+  margin-bottom: 0.15em;
+}
+.prose-slph blockquote p { margin: 0; }
+.prose-slph blockquote p:first-child { font-size: 1.2rem; line-height: 1.55; }
+.prose-slph blockquote p + p {
+  margin-top: 0.9em;
+  font-size: 0.95rem;
+  color: rgb(from var(--color-caparol) r g b / 0.75);
+}
+.prose-slph blockquote p + p strong {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: rgb(from var(--color-caparol) r g b / 0.75);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.95rem;
 }
 .prose-slph .video-embed {
   position: relative;

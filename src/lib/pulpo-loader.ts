@@ -341,6 +341,23 @@ function highlights(html: string): string {
     .join('');
 }
 
+/**
+ * Citas (Sandra, 13 dic 2026): el estilo pone una comilla grande arriba y el nombre debajo
+ * (global.css, .prose-slph blockquote). Para no duplicar comillas en las citas antiguas, aquí
+ * se quitan las comillas tipográficas del principio y del final de la frase y la raya «— »
+ * de la atribución. Las palabras no cambian.
+ */
+function citas(html: string): string {
+  return html.replace(/<blockquote>([\s\S]*?)<\/blockquote>/g, (_, dentro: string) => {
+    const limpio = dentro
+      .replace(/^(\s*<p>)\s*“/, '$1')
+      .replace(/”\.(\s*<\/p>)/, '.$1')
+      .replace(/”(\s*<\/p>)/, '$1')
+      .replace(/(<\/p>\s*<p>)\s*(?:—|&mdash;)\s*/, '$1');
+    return `<blockquote>${limpio}</blockquote>`;
+  });
+}
+
 /** RTVE Play (Sandra, 4 dic 2026: Somos 8 de RTVE Canarias). Reproductor oficial insertable. */
 const RTVE_RE = /^https?:\/\/(?:www\.)?rtve\.es\/play\/videos\/[^/]+\/[^/]+\/(\d+)\/?/i;
 function rtveFigure(url: string): string | null {
@@ -397,7 +414,7 @@ function videoPropioFigure(url: string): string | null {
 }
 
 function resolveEmbeds(html: string): string {
-  html = highlights(internalLinks(quitarFirma(html)));
+  html = citas(highlights(internalLinks(quitarFirma(html))));
   return html.replace(LINK_PARAGRAPH_RE, (whole, raw: string) => {
     const href = attr(raw, 'href');
     if (!href) return whole;
