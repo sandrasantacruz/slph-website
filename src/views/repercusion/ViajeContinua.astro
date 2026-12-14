@@ -1,25 +1,74 @@
 ---
 /**
  * «El viaje continúa» (Sandra, 5 dic 2026): que Repercusión no parezca terminar en lo antiguo.
- * 13 dic 2026 (Sandra): las tres tarjetas de noticias del año duplicaban las Destacadas de
- * Noticias. Repercusión no repite contenidos de Noticias: aquí queda solo el enlace a la bitácora.
+ * 13 dic 2026 (Sandra): no repetir las Destacadas de Noticias.
+ * 14 dic 2026 (Sandra): tres paradas que muestran el ALCANCE, no una cronología (esa es el
+ * «Hilo del tiempo» de Galería): de dónde nació, hasta dónde llegó y dónde está hoy.
+ * Fotos que no salen en Noticias destacadas, Galería ni Programa.
  */
 import Ola from '../../components/Ola.astro';
+
+const paradas: { anio: string; lugar: string; texto: string; img: string; alt: string; href?: string }[] = [
+  {
+    anio: '2016',
+    lugar: 'Centro de Danza Sandra Santa Cruz',
+    texto: 'Donde nació todo: preparando el primer musical, el alumnado del Centro ya estaba muy enfadado con el plástico.',
+    img: '/assets/repercusion/viaje/si-los-peces-hablaran-2016-alumnado-botellas.webp',
+    alt: 'Niñas del Centro de Danza Sandra Santa Cruz, en maillot blanco, sostienen botellas de plástico en el aula',
+    href: '/galeria#musical',
+  },
+  {
+    anio: '2021',
+    lugar: 'Santa Marta, Colombia',
+    texto: 'Al otro lado del océano: “Danzando con la naturaleza” en el V Festival Infantil Nacional e Internacional del Mar.',
+    img: '/assets/repercusion/viaje/si-los-peces-hablaran-colombia-2021.webp',
+    alt: 'Videollamada entre el estudio de la Secretaría de Cultura de Santa Marta y Sandra Santa Cruz',
+    // sin enlace hasta revisar la noticia (hoy dice «La danza como cultura»):
+    // href: '/noticias/v-festival-infantil-nacional-e-internacional-del-mar',
+  },
+  {
+    anio: '2026',
+    lugar: 'Espacio Cultural Jesús Arencibia, Tamaraceite',
+    texto: 'Y seguimos: Día Mundial de los Océanos en las Fiestas Fundacionales de Las Palmas de Gran Canaria.',
+    img: '/assets/repercusion/viaje/si-los-peces-hablaran-jesus-arencibia-2026-tortuga.webp',
+    alt: 'La tortuga entre dos bañistas ante el arrecife proyectado en la pantalla',
+    href: '/noticias/dia-mundial-de-los-oceanos-2026',
+  },
+];
 ---
 
 <section id="viaje" class="relative isolate scroll-mt-28 py-12 sm:py-16">
-  <div class="reveal mx-auto max-w-3xl px-6 text-center">
+  <div class="reveal mx-auto max-w-5xl px-6 text-center">
     <h2 class="font-display text-[clamp(1.75rem,4.5vw,3rem)] leading-[1.05] text-caparol">
       El viaje <Ola class="whitespace-nowrap text-arena">continúa</Ola>
     </h2>
     <p class="mt-4 text-base leading-relaxed text-caparol/85 sm:text-lg">
-      Lo más reciente, en nuestro cuaderno de bitácora.
+      De un aula de danza al otro lado del océano.
     </p>
+
+    <ol class="mt-10 grid gap-6 text-left sm:grid-cols-3">
+      {paradas.map((p) => {
+        const Tarjeta = p.href ? 'a' : 'div';
+        return (
+        <li>
+          <Tarjeta href={p.href} class:list={['group block h-full overflow-hidden rounded-2xl bg-caparol/5 ring-1 ring-caparol/15', p.href && 'transition hover:ring-arena/60']}>
+            <img src={p.img} alt={p.alt} width="960" height="640" loading="lazy" decoding="async" class="aspect-[3/2] w-full object-cover" />
+            <div class="p-5">
+              <p class="font-display text-2xl text-arena">{p.anio}</p>
+              <p class="mt-1 text-sm tracking-wide text-caparol/70 uppercase">{p.lugar}</p>
+              <p class="mt-3 text-base leading-relaxed text-caparol/90">{p.texto}</p>
+            </div>
+          </Tarjeta>
+        </li>
+        );
+      })}
+    </ol>
+
     <a
       href="/noticias"
-      class="group mt-6 inline-flex items-center gap-2 font-display text-sm tracking-[0.2em] text-arena uppercase hover:underline"
+      class="group mt-8 inline-flex items-center gap-2 font-display text-sm tracking-[0.2em] text-arena uppercase hover:underline"
     >
-      Ver las noticias
+      Lo más reciente, en Noticias
       <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
     </a>
   </div>
