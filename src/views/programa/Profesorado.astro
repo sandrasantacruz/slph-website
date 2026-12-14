@@ -1,19 +1,24 @@
 ---
-// “Lo que dice el profesorado”: citas literales del dossier para entidades (págs. 16-17).
+// “Lo que dice el profesorado”: citas literales de los informes de los centros.
 // No se retocan: son palabras de los centros. “Mamá, tenemos que cambiar el mundo” ya está en
 // Repercusión (Anecdota.astro): aquí no se repite.
 const citas: { texto: string; centro: string; enlace?: { href: string; texto: string } }[] = [
   {
-    texto: 'Esta maravillosa interpretación ha conseguido que nuestro alumnado tome conciencia sobre la gravedad de la contaminación y, además, adquiera estrategias encaminadas a la protección de nuestros océanos.',
+    // Literales de los informes de valoración de la función del 1 dic 2023 en La Ballena
+    // (Drive; elegidas por Sandra el 14 dic 2026). La de Pepe Dámaso es de los comentarios de las tutoras.
+    texto: 'Esta maravillosa representación ha conseguido que nuestro alumnado tome conciencia sobre la gravedad de la contaminación, y además adquiera estrategias encaminadas a la protección de nuestros océanos.',
     centro: 'CEIP Pepe Dámaso',
+    enlace: { href: '/noticias/distrito-ciudad-alta-del-ayto-de-lpgc', texto: 'Ciudad Alta 2023, en La Ballena' },
   },
   {
-    texto: 'Espectáculo muy relacionado con el ODS 14. Se ha vinculado con las áreas de Conocimiento del Medio Natural, Social y Cultural y de Educación Artística.',
-    centro: 'CEIP 7 Palmas',
+    texto: '(…) el alumnado ha podido conocer las consecuencias de la intervención humana en el entorno, identificando las acciones necesarias para promover estilos de vida sostenibles encaminados al respeto y cuidado del medio marino.',
+    centro: 'CEIP Siete Palmas',
+    enlace: { href: '/noticias/distrito-ciudad-alta-del-ayto-de-lpgc', texto: 'Ciudad Alta 2023, en La Ballena' },
   },
   {
-    texto: 'Potencia la consolidación de las competencias ambientales en los currículos y proporciona recursos y metodologías novedosas y motivadoras, ancladas en el conocimiento privilegiado de nuestro contexto más cercano.',
+    texto: 'Ha permitido que el alumnado de Primaria conozca y analice todos esos aspectos relacionados con el impacto en nuestros océanos y les ha ayudado a comprender los cambios que se están produciendo en el entorno.',
     centro: 'CEIP Las Rehoyas',
+    enlace: { href: '/noticias/distrito-ciudad-alta-del-ayto-de-lpgc', texto: 'Ciudad Alta 2023, en La Ballena' },
   },
   {
     // Literal del informe del CEIP César Manrique (26 jun 2024). Sustituye a la del CEIP Cataluña,
