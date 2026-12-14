@@ -20,11 +20,10 @@ const paradas: { anio: string; lugar: string; texto: string; img: string; alt: s
   {
     anio: '2021',
     lugar: 'Santa Marta, Colombia',
-    texto: 'Al otro lado del océano: “Danzando con la naturaleza” en el V Festival Infantil Nacional e Internacional del Mar.',
+    texto: 'Al otro lado del océano: “Danzando con la naturaleza” en el V Festival Infantil Nacional e Internacional del Mar, donde también se habló de <em>Si los peces hablaran…</em>',
     img: '/assets/repercusion/viaje/si-los-peces-hablaran-colombia-2021.webp',
     alt: 'Videollamada entre el estudio de la Secretaría de Cultura de Santa Marta y Sandra Santa Cruz',
-    // sin enlace hasta revisar la noticia (hoy dice «La danza como cultura»):
-    // href: '/noticias/v-festival-infantil-nacional-e-internacional-del-mar',
+    href: '/noticias/v-festival-infantil-nacional-e-internacional-del-mar',
   },
   {
     anio: '2026',
@@ -56,7 +55,7 @@ const paradas: { anio: string; lugar: string; texto: string; img: string; alt: s
             <div class="p-5">
               <p class="font-display text-2xl text-arena">{p.anio}</p>
               <p class="mt-1 text-sm tracking-wide text-caparol/70 uppercase">{p.lugar}</p>
-              <p class="mt-3 text-base leading-relaxed text-caparol/90">{p.texto}</p>
+              <p class="mt-3 text-base leading-relaxed text-caparol/90" set:html={p.texto} />
             </div>
           </Tarjeta>
         </li>
