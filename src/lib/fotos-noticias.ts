@@ -234,4 +234,14 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       { src: '/assets/noticias/noa-2023/1-sandra-noa-asuncion.webp', ancho: 900, alto: 1200, pie: 'Sandra, Noa y Asunción', alt: 'Sandra Santa Cruz, Noa con el cuento en las manos y Asunción Benítez ante el panel de Radio Las Palmas' },
     ],
   },
+  // Colombia, 14 oct 2021: captura de StreamYard (correo «FOTOS» a Axel, 15 oct 2021), entera salvo el logo de StreamYard.
+  // No hay más fotos ni la grabación (Sandra, 14 dic 2026). La portada (dibujo de Feinimar) se queda en pulpo.
+  'v-festival-infantil-nacional-e-internacional-del-mar': {
+    titulo: 'conectados con Santa Marta',
+    tras: 'Feinimar fomenta la cultura',
+    grande: true,
+    fotos: [
+      { src: '/assets/noticias/colombia-2021/si-los-peces-hablaran-colombia-2021-conversatorio.webp', ancho: 1180, alto: 340, pie: 'al otro lado de la pantalla, y del océano', alt: 'Videollamada del conversatorio: a la izquierda, el estudio de la Secretaría de Cultura de Santa Marta con el presentador y una niña; a la derecha, Sandra Santa Cruz sonriendo ante el cartel «El mar no se contamina»' },
+    ],
+  },
 };
