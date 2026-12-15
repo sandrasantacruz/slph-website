@@ -10,6 +10,8 @@ type Cita = {
   cargo: string;
   /** Vídeo de la persona: se abre en grande en esta misma página. */
   video?: { src: string; poster: string; etiqueta: string; pie: string };
+  /** Noticia del evento en que se dijo, debajo de la frase (como en /programa, Profesorado). */
+  enlace?: { href: string; texto: string };
 };
 /** Lectoras del cuento (vídeos “Con el cuento he aprendido”, tarjeta 100D5100;
  *  autorización de las familias). */
@@ -46,6 +48,7 @@ const citas: Cita[] = [
     texto: 'Este tipo de iniciativa es un regalo a la naturaleza y a todos, a las nuevas generaciones. Una oportunidad para ayudar, para concienciarnos. Desde el arte, además, que es tan importante: una forma tan sensible de llegar.',
     nombre: 'María del Mar Vicente',
     cargo: 'Asistente a la presentación en la Biblioteca Municipal Dolores Campos‑Herrero', // guion que no se parte
+    enlace: { href: '/noticias/biblioteca-dolores-campos-herrera', texto: 'Biblioteca Dolores Campos-Herrero, 2023' },
     video: { src: '/videos/opinion-madre-dolores-campos.mp4', poster: '/videos/opinion-madre-dolores-campos-poster.webp', etiqueta: 'Escúchala', pie: 'María del Mar Vicente · Biblioteca Municipal Dolores Campos-Herrero' },
   },
 ];
@@ -93,9 +96,14 @@ const citas: Cita[] = [
         <li>
           <figure class="flex h-full flex-col rounded-2xl border border-caparol/15 bg-azul/40 p-6 sm:p-7">
             <span aria-hidden="true" class="font-display text-5xl leading-none text-arena/60">“</span>
-            <blockquote class="-mt-3 flex-1 font-hand text-2xl leading-snug text-caparol sm:text-[1.65rem]">
-              {c.texto}
-            </blockquote>
+            <div class="-mt-3 flex-1">
+              <blockquote class="font-hand text-2xl leading-snug text-caparol sm:text-[1.65rem]">
+                {c.texto}
+              </blockquote>
+              {c.enlace && (
+                <a href={c.enlace.href} class="mt-3 inline-block text-sm text-caparol/70 underline underline-offset-4 transition hover:text-caparol">{c.enlace.texto}</a>
+              )}
+            </div>
             <figcaption class="mt-5 border-t border-caparol/10 pt-4 text-sm leading-snug">
               <span class="block font-display text-base tracking-wide text-arena">{c.nombre}</span>
               <span class="block text-caparol/70">{c.cargo}</span>
