@@ -343,7 +343,7 @@ function highlights(html: string): string {
 
 /**
  * Citas (Sandra, 13 dic 2026): el estilo pone una comilla grande arriba y el nombre debajo
- * (global.css, .prose-slph blockquote). Para no duplicar comillas en las citas antiguas, aquí
+^ * (global.css, .prose-slph blockquote: ahora “ ” pegadas a la frase, 15 dic 2026). Para no duplicar comillas en las citas antiguas, aquí
  * se quitan las comillas tipográficas del principio y del final de la frase y la raya «— »
  * de la atribución. Las palabras no cambian.
  */
