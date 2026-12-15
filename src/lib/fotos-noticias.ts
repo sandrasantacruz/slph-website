@@ -66,6 +66,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // no tienen calidad para eso (Sandra, 7 dic 2026). La sala, de espaldas.
   'rumbo-a-la-palma': {
     titulo: 'navegando hasta La Palma',
+    tras: 'termina llegando a toda la familia',
     fotos: [
       // Orden de la jornada (Sandra, 7 dic 2026): antes, durante y después. La de doña Paciencia es al acabar.
       { src: '/assets/noticias/puntallana-2025/1-decorado.webp', ancho: 1200, alto: 900, pie: 'antes de zarpar', alt: 'Sandra Santa Cruz, con peluca azul, en el escenario de la Casa de la Cultura de Puntallana entre rocas, neumáticos, libros apilados y carteles sobre el plástico en el mar' },
@@ -78,6 +79,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Elegidas por Sandra (12 dic 2026): 4 de 6; fuera los peces de luz (oscura) y el alumnado de espaldas. El mural y la barca son de dic 2023.
   'dia-mundial-de-los-oceanos-2024': {
     titulo: 'los más pequeños, grandes aliados del mar',
+    tras: 'se abrió también al público general',
     fotos: [
       { src: '/assets/noticias/oceanos-2024/si-los-peces-hablaran-oceanos-2024-banistas.webp', ancho: 1200, alto: 900, pie: 'el plástico, cada vez más cerca', alt: 'Un bañista con traje de rayas rojas, doña Paciencia la tortuga y dos bañistas de rayas azules en el escenario de La Ballena, con un arrecife proyectado detrás y un muro de envases de plástico delante' },
       { src: '/assets/noticias/oceanos-2024/si-los-peces-hablaran-oceanos-2024-dona-paciencia-y-bella-azul.webp', ancho: 1200, alto: 900, pie: '¿qué le ha sucedido a doña Paciencia?', alt: 'Doña Paciencia, la tortuga gigante, de pie en el escenario mientras Bella Azul, con peluca azul, la escucha agachada a su lado' },
@@ -88,6 +90,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
   'dia-mundial-de-los-oceanos-2026': {
     titulo: 'el océano entró en escena… y salió a saludar',
+    tras: 'aprendiendo a cuidar tu propio futuro',
     credito: 'Fotos del escenario: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria) · Photocall: Si los peces hablaran…',
     // Arriba, el escenario (fotos de LPA Cultura); abajo, el photocall (tarjeta de la cámara de Sandra). Hay autorización
     // del alumnado del Centro y de Marta, la madre de Noa (6-7 dic 2026).
@@ -111,6 +114,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // de menores: la del micrófono va recortada por abajo (6 dic 2026).
   'arucas-y-el-mar-2017': {
     titulo: 'un domingo junto al mar',
+    tras: 'pensando ya en el Día Municipal del Reciclaje',
     // La portada es de Ciencias del Mar; Sandra tiene su autorización (6 dic 2026).
     credito: 'Portada: Proyecto Microtrofic (Ciencias del Mar, ULPGC)',
     fotos: [
@@ -125,6 +129,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // la de la catedral va recortada para dejar fuera a los niños (6 dic 2026).
   'expo-recicla-2018': {
     titulo: 'una tarde de 3R+1 en Arucas',
+    tras: 'si no sembramos, no recogemos',
     credito: 'Fotos: Ethel Bartrán',
     fotos: [
       { src: '/assets/noticias/expo-recicla-2018/1-catedral.webp', ancho: 1200, alto: 800, pie: '3R+1, a los pies de la catedral', alt: 'Cartel de 3R+1 con las letras de colores del arcoíris y la bandera del Centro de Danza Sandra Santa Cruz, con la iglesia de San Juan Bautista de Arucas al fondo' },
@@ -153,6 +158,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Fotos que Sandra envió a Jaime (correo «Alisios», 14 ene 2020; tomadas el 4 ene 2020). Sin caras de menores.
   'firma-en-alisios': {
     titulo: 'una tarde de Reyes con sabor a mar',
+    tras: 'la dulce doña Teresa',
     fotos: [
       { src: '/assets/noticias/alisios-2020/1-reyes-43.webp', ancho: 1200, alto: 900, pie: 'doña Paciencia, con los Reyes Magos', alt: 'Doña Paciencia posa con los tres Reyes Magos ante un gran pez de colores en el Centro Comercial Alisios' },
       { src: '/assets/noticias/alisios-2020/2-carpa-43.webp', ancho: 1200, alto: 900, pie: 'con su madre, Teresa, la abuela del cuento', alt: 'Sandra Santa Cruz y su madre, Teresa, que inspiró a la abuela del cuento, junto al cartel de Si los peces hablaran… y doña Paciencia, en la carpa de El Libro Técnico' },
@@ -192,6 +198,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // pueden usar (6 dic 2026).
   'biblioteca-publica-municipal-de-mogan': {
     titulo: 'primera parada: Arguineguín',
+    tras: 'Seis días después, la experiencia se repetía',
     fotos: [
       // Foto de Macu (14 dic 2018), mejor que la anterior tomada de lejos (Sandra, 6 dic 2026).
       { src: '/assets/noticias/mogan-2018/0-bella-azul-escenario-macu.webp', ancho: 1200, alto: 900, pie: 'Bella Azul abre la función', alt: 'Bella Azul, con los brazos abiertos, en el escenario de la carpa de Arguineguín, ante la pantalla de Si los peces hablaran…, la tortuga, el delfín y el cartel, con los escolares sentados de espaldas' },
@@ -203,6 +210,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Fotos de Drive («Eventos_Biblioteca de Arucas…», cámara: 20 dic 2018). Escolares solo de espaldas.
   'biblioteca-municipal-de-arucas': {
     titulo: 'seis días después, Arucas',
+    tras: 'La semilla no se quedó ahí',
     fotos: [
       // Orden de Sandra (6 dic 2026): Bella Azul, los peces, la función y el público.
       // Horizontal: en las galerías no se mezclan verticales y horizontales (Sandra, 6 dic 2026).
@@ -238,6 +246,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Permiso de Marta, la madre de Noa (confirmado por Sandra, 1 dic 2026)
   'radio-las-palmas-la-pequena-betta-2023': {
     titulo: 'detrás de los micrófonos',
+    tras: 'pedir a los Reyes el cuento',
     fotos: [
       { src: '/assets/noticias/noa-2023/2-noa-asuncion.webp', ancho: 1200, alto: 900, pie: 'Noa, con Asunción', alt: 'Noa, con los cascos puestos, abrazada por Asunción Benítez en la mesa del estudio de Radio Las Palmas' },
       { src: '/assets/noticias/noa-2023/3-las-tres-libro.webp', ancho: 900, alto: 1200, pie: 'y por fin llegó Sandra', alt: 'Asunción Benítez, Noa y Sandra Santa Cruz juntas en el estudio, con el cuento abierto' },
