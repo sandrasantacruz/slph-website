@@ -217,6 +217,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // alumnado del CEIP Príncipe de Asturias (Sandra, 5 dic 2026). Originales en Drive › Prensa escrita.
   'oceanos-2025-museo-leon-y-castillo': {
     titulo: 'SLPH llena de mar la Casa-Museo',
+    tras: 'contribuyeron al desarrollo de Gran Canaria',
     fotos: [
       { src: '/assets/noticias/leon-y-castillo-2025/2-patio-logo.webp', ancho: 1200, alto: 900, pie: 'dejando huella en cada visitante', alt: 'Patio de la Casa-Museo León y Castillo con una red cargada de botellas de plástico, el cartel de Si los peces hablaran… y los retratos de los hermanos León y Castillo' },
       { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada-recorte.webp', ancho: 960, alto: 1200, pie: 'los peces espada y Bella Azul', alt: 'Dos peces espada con tutú negro y espada y Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
