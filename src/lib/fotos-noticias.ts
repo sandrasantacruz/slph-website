@@ -225,12 +225,12 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     ],
   },
   // Biblioteca Municipal Dolores Campos-Herrero, 12 dic 2023: las dos fotos de la Galería (eventos/04 y momentos/08,
-  // esta con la cara de la niña del público difuminada). Las dos en 4:3: la 04 recortada (Sandra: nada de mezclar tamaños). Van tras el párrafo de la niña (Sandra, 15 dic 2026).
+  // esta con la cara de la niña del público difuminada). Las dos en 4:3: la 04 recortada por la izquierda, para que se vea el padre con su hijo de la derecha (Sandra: nada de mezclar tamaños). Van tras el párrafo de la niña (Sandra, 15 dic 2026).
   'biblioteca-dolores-campos-herrera': {
     titulo: 'entre libros y redes',
     tras: 'se unió a nosotros',
     fotos: [
-      { src: '/assets/noticias/biblioteca-dolores-campos-2023/si-los-peces-hablaran-biblioteca-dolores-campos-charlando-con-dona-paciencia.webp', ancho: 1500, alto: 1125, pie: 'charlando con doña Paciencia', alt: 'Sandra Santa Cruz conversa con doña Paciencia, la tortuga, ante el público sentado, entre redes de pesca con botellas de plástico colgando en la Biblioteca Municipal Dolores Campos-Herrero' },
+      { src: '/assets/noticias/biblioteca-dolores-campos-2023/si-los-peces-hablaran-biblioteca-dolores-campos-charlando-con-dona-paciencia-v2.webp', ancho: 1500, alto: 1125, pie: 'charlando con doña Paciencia', alt: 'Sandra Santa Cruz conversa con doña Paciencia, la tortuga, ante el público sentado, entre redes de pesca con botellas de plástico colgando en la Biblioteca Municipal Dolores Campos-Herrero' },
       { src: '/assets/noticias/biblioteca-dolores-campos-2023/si-los-peces-hablaran-biblioteca-dolores-campos-lo-vamos-a-conseguir.webp', ancho: 1500, alto: 1125, pie: '¡lo vamos a conseguir!', alt: 'El alumnado del Centro de Danza Sandra Santa Cruz, con peces de colores en alto, bajo la pancarta “¡¡No a la basura, el mar no se contamina!!”; delante, una niña pequeña del público que se ha unido a ellos' },
     ],
   },
