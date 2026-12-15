@@ -235,6 +235,17 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   },
   // Biblioteca Municipal Dolores Campos-Herrero, 12 dic 2023: las dos fotos de la Galería (eventos/04 y momentos/08,
   // esta con la cara de la niña del público difuminada). Las dos en 4:3: la 04 recortada por la izquierda, para que se vea el padre con su hijo de la derecha (Sandra: nada de mezclar tamaños). Van tras el párrafo de la niña (Sandra, 15 dic 2026).
+  // Día Mundial de los Océanos, Facultad de Ciencias del Mar, 7 jun 2019 (CELESTE, «Día Mundial de los Océanos 20219 Ciencias del Mar»)
+  'dia-mundial-de-los-oceanos': {
+    titulo: 'por una Facultad libre de plástico',
+    tras: 'todas las botellas estaban en alto',
+    fotos: [
+      { src: '/assets/noticias/oceanos-2019/si-los-peces-hablaran-oceanos-2019-sala-llena.webp', ancho: 1200, alto: 900, pie: 'la sala de grados, llena', alt: 'La sala de grados de la Facultad de Ciencias del Mar, llena y con gente de pie al fondo, con doña Paciencia junto a la mesa' },
+      { src: '/assets/noticias/oceanos-2019/si-los-peces-hablaran-oceanos-2019-dona-paciencia.webp', ancho: 1200, alto: 900, pie: 'doña Paciencia no se lo pierde', alt: 'Doña Paciencia, la tortuga, de pie entre el público de la sala de grados, ante la pantalla' },
+      { src: '/assets/noticias/oceanos-2019/si-los-peces-hablaran-oceanos-2019-vigilia-al-oceano.webp', ancho: 1200, alto: 900, pie: '“Vigilia al Océano”', alt: 'Visitantes recorren en el hall de la Facultad la exposición fotográfica Vigilia al Océano, de Ethel Bartrán' },
+      { src: '/assets/noticias/oceanos-2019/si-los-peces-hablaran-oceanos-2019-botellas-en-alto.webp', ancho: 1200, alto: 900, pie: '¡botellas en alto!', alt: 'Foto de grupo en el hall de la Facultad: alumnado y profesorado levantan sus botellas reutilizables, con doña Paciencia a la derecha' },
+    ],
+  },
   // XXXVII aniversario de la Facultad de Ciencias del Mar, 22 nov 2019 (CELESTE, «CIENCIAS DEL MAR 22-11-19»)
   'facultad-de-ciencias-del-mar': {
     titulo: 'de musical a cuento',
