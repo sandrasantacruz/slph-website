@@ -235,6 +235,17 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   },
   // Biblioteca Municipal Dolores Campos-Herrero, 12 dic 2023: las dos fotos de la Galería (eventos/04 y momentos/08,
   // esta con la cara de la niña del público difuminada). Las dos en 4:3: la 04 recortada por la izquierda, para que se vea el padre con su hijo de la derecha (Sandra: nada de mezclar tamaños). Van tras el párrafo de la niña (Sandra, 15 dic 2026).
+  // XXXVII aniversario de la Facultad de Ciencias del Mar, 22 nov 2019 (CELESTE, «CIENCIAS DEL MAR 22-11-19»)
+  'facultad-de-ciencias-del-mar': {
+    titulo: 'de musical a cuento',
+    tras: 'costumbres de toda la familia',
+    fotos: [
+      { src: '/assets/noticias/facultad-2019/si-los-peces-hablaran-facultad-2019-como-nacio-el-cuento.webp', ancho: 1200, alto: 900, pie: '¿cómo nació el cuento?', alt: 'Sandra Santa Cruz presenta junto a la pantalla, en la sala de grados de la Facultad de Ciencias del Mar' },
+      { src: '/assets/noticias/facultad-2019/si-los-peces-hablaran-facultad-2019-primeras-paginas.webp', ancho: 1200, alto: 900, pie: 'primeras páginas', alt: 'Personas del público hojean el cuento Si los peces hablaran… en la sala de grados' },
+      { src: '/assets/noticias/facultad-2019/si-los-peces-hablaran-facultad-2019-sala-de-grados.webp', ancho: 1200, alto: 900, pie: 'en la sala de grados', alt: 'Foto de grupo en la sala de grados de la Facultad de Ciencias del Mar de la ULPGC' },
+      { src: '/assets/noticias/facultad-2019/si-los-peces-hablaran-facultad-2019-juntos-por-el-mar.webp', ancho: 1200, alto: 900, pie: 'juntos por el mar', alt: 'Roll-ups de la Universidad de Las Palmas de Gran Canaria y de Si los peces hablaran…, uno junto al otro' },
+    ],
+  },
   'biblioteca-dolores-campos-herrera': {
     titulo: 'entre libros y redes',
     tras: 'se unió a nosotros',
