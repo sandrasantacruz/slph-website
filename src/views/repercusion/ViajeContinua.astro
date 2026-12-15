@@ -13,8 +13,10 @@ const paradas: { anio: string; lugar: string; texto: string; img: string; alt: s
     anio: '2016',
     lugar: 'Centro de Danza Sandra Santa Cruz',
     texto: 'Donde nació todo: preparando el primer musical, el alumnado del Centro ya estaba muy enfadado con el plástico, al entender el daño que causaba en el mar.',
-    img: '/assets/repercusion/viaje/si-los-peces-hablaran-2016-alumnado-botellas.webp',
-    alt: 'Niñas del Centro de Danza Sandra Santa Cruz, en maillot blanco, sostienen botellas de plástico en el aula',
+    // Original de cámara en CELESTE (VIDEOS PENDIENTES › «Centro de Danza Sandra Santa Cruz 2016 SLPH_DSC_0042.JPG»):
+    // todas con cara de enfado, como dice el texto (Sandra, 15 dic 2026).
+    img: '/assets/repercusion/viaje/si-los-peces-hablaran-2016-alumnado-enfadado-con-el-plastico.webp',
+    alt: 'Niñas del Centro de Danza Sandra Santa Cruz, en maillot blanco, miran a cámara con cara de enfado mientras sostienen botellas de plástico en el aula',
     href: '/galeria#musical',
   },
   {
@@ -41,11 +43,12 @@ const paradas: { anio: string; lugar: string; texto: string; img: string; alt: s
     <h2 class="font-display text-[clamp(1.75rem,4.5vw,3rem)] leading-[1.05] text-caparol">
       El viaje <Ola class="whitespace-nowrap text-arena">continúa</Ola>
     </h2>
+    <!-- Más aire entre la frase y las tarjetas (Sandra, 15 dic 2026: «que respire») -->
     <p class="mt-4 text-base leading-relaxed text-caparol/85 sm:text-lg">
       De un aula de danza al otro lado del océano.
     </p>
 
-    <ol class="mt-10 grid gap-6 text-left sm:grid-cols-3">
+    <ol class="mt-14 grid sm:mt-16 gap-6 text-left sm:grid-cols-3">
       {paradas.map((p) => {
         const Tarjeta = p.href ? 'a' : 'div';
         return (

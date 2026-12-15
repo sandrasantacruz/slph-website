@@ -457,24 +457,16 @@
   background: transparent;
   padding: 0;
 }
-/* Citas (Sandra, 13 dic 2026): comilla grande arriba, aire, sin cursiva general (así el título
-   de la obra conserva su cursiva) y el nombre del centro debajo, en mayúsculas y blanco suave.
-   En pulpo: <blockquote><p>frase</p><p><strong>Centro</strong></p></blockquote>, sin comillas
-   ni raya. El arena (==…==) solo en citas que hablan de lo nuestro. */
+/* Citas (Sandra, 15 dic 2026): raya arena a la izquierda, como la del director en Repercusión
+   (Museos.astro), sin comilla grande. Texto en blanco; en arena (==…==) SOLO el trozo que se
+   quiera destacar, nunca la cita entera («una frase entera en arena cansa»). Nombre debajo.
+   En pulpo: <blockquote><p>frase</p><p><strong>Nombre</strong>, cargo</p></blockquote>. */
 .prose-slph blockquote {
   margin: 2.75em 0;
-  padding: 0 0 0 0.25em;
-  color: inherit;
+  padding: 0.1em 0 0.1em 1.25rem;
+  border-left: 2px solid rgb(from var(--color-arena) r g b / 0.6);
+  color: var(--color-caparol);
   font-style: normal;
-}
-.prose-slph blockquote::before {
-  content: "\201C";
-  display: block;
-  font-family: var(--font-display);
-  font-size: 3.5rem;
-  line-height: 0.6;
-  color: rgb(from var(--color-arena) r g b / 0.6);
-  margin-bottom: 0.15em;
 }
 .prose-slph blockquote p { margin: 0; }
 .prose-slph blockquote p:first-child { font-size: 1.2rem; line-height: 1.55; }
