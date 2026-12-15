@@ -214,9 +214,9 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     fotos: [
       // Orden de Sandra (6 dic 2026): Bella Azul, los peces, la función y el público.
       // Horizontal: en las galerías no se mezclan verticales y horizontales (Sandra, 6 dic 2026).
-      { src: '/assets/noticias/arucas-2018/3-bella-azul-rollup-h.webp', ancho: 1200, alto: 750, pie: 'Bella Azul, en la biblioteca', alt: 'Bella Azul junto al roll-up de Si los peces hablaran… con el lema «¡No a la basura, el mar no se contamina!» y el delfín del cuento en la Biblioteca de Arucas' },
+      { src: '/assets/noticias/arucas-2018/si-los-peces-hablaran-arucas-2018-bella-azul-rollup.webp', ancho: 1200, alto: 800, pie: 'Bella Azul, en la biblioteca', alt: 'Bella Azul junto al roll-up de Si los peces hablaran… con el lema «¡No a la basura, el mar no se contamina!» y el delfín del cuento en la Biblioteca de Arucas' },
       // Google Photos de Sandra (20 dic 2018, 11:47), sin la pantalla de arriba (6 dic 2026).
-      { src: '/assets/noticias/arucas-2018/4-red-peces-arucascultura.webp', ancho: 1200, alto: 750, pie: 'el mar les habló nada más llegar', alt: 'Decorado de redes, neumáticos y bolsas de basura con peces de colores en el suelo del auditorio, junto al photocall #ArucasCultura del Ayuntamiento de Arucas' },
+      { src: '/assets/noticias/arucas-2018/si-los-peces-hablaran-arucas-2018-red-peces.webp', ancho: 1200, alto: 800, pie: 'el mar les habló nada más llegar', alt: 'Decorado de redes, neumáticos y bolsas de basura con peces de colores en el suelo del auditorio, junto al photocall #ArucasCultura del Ayuntamiento de Arucas' },
       { src: '/assets/noticias/arucas-2018/2-bella-azul-escena.webp', ancho: 1200, alto: 798, pie: 'gran conexión con los escolares', alt: 'Doña Paciencia y Bella Azul en el escenario del auditorio de la Biblioteca de Arucas, ante escolares sentados de espaldas' },
       { src: '/assets/noticias/arucas-2018/1-equipo-biblioteca.webp', ancho: 1200, alto: 798, pie: 'SLPH también conquistó al público adulto', alt: 'Tres mujeres del público con diademas de algas posan con Bella Azul y doña Paciencia junto al cartel de Si los peces hablaran… en la Biblioteca de Arucas' },
     ],
@@ -248,10 +248,10 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     titulo: 'detrás de los micrófonos',
     tras: 'pedir a los Reyes el cuento',
     fotos: [
-      { src: '/assets/noticias/noa-2023/2-noa-asuncion.webp', ancho: 1200, alto: 900, pie: 'Noa, con Asunción', alt: 'Noa, con los cascos puestos, abrazada por Asunción Benítez en la mesa del estudio de Radio Las Palmas' },
+      { src: '/assets/noticias/noa-2023/si-los-peces-hablaran-noa-2023-sandra-y-noa.webp', ancho: 900, alto: 1200, pie: 'Noa, con Asunción', alt: 'Noa, con los cascos puestos, abrazada por Asunción Benítez en la mesa del estudio de Radio Las Palmas' },
       { src: '/assets/noticias/noa-2023/3-las-tres-libro.webp', ancho: 900, alto: 1200, pie: 'y por fin llegó Sandra', alt: 'Asunción Benítez, Noa y Sandra Santa Cruz juntas en el estudio, con el cuento abierto' },
       { src: '/assets/noticias/noa-2023/4-abrazo.webp', ancho: 900, alto: 1200, pie: 'un abrazo a tres', alt: 'Asunción Benítez, Noa y Sandra Santa Cruz abrazadas en la mesa del estudio de Radio Las Palmas' },
-      { src: '/assets/noticias/noa-2023/1-sandra-noa-asuncion.webp', ancho: 900, alto: 1200, pie: 'Sandra, Noa y Asunción', alt: 'Sandra Santa Cruz, Noa con el cuento en las manos y Asunción Benítez ante el panel de Radio Las Palmas' },
+      { src: '/assets/noticias/noa-2023/si-los-peces-hablaran-noa-2023-las-tres.webp', ancho: 900, alto: 1200, pie: 'Sandra, Noa y Asunción', alt: 'Sandra Santa Cruz, Noa con el cuento en las manos y Asunción Benítez ante el panel de Radio Las Palmas' },
     ],
   },
   // Colombia, 14 oct 2021: captura de StreamYard (correo «FOTOS» a Axel, 15 oct 2021), entera salvo el logo de StreamYard.
