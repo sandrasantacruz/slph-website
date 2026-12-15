@@ -70,7 +70,8 @@ const citas: Cita[] = [
     <ul class="reveal reveal-delay-1 mx-auto mt-5 grid max-w-4xl gap-4 md:grid-cols-2 md:gap-6">
       {lectoras.map((l) => (
         <li>
-          <figure class="flex h-full flex-col rounded-2xl border border-arena/25 bg-azul-deep/40 p-6">
+          <!-- Las niñas con raya arena, como las citas de las noticias; los adultos, en tarjeta (Sandra, 15 dic 2026) -->
+          <figure class="flex h-full flex-col border-l-2 border-arena/60 py-1 pl-5">
             <blockquote class="flex-1 font-hand text-2xl leading-snug text-caparol">“{l.texto}”</blockquote>
             <figcaption class="mt-4 text-sm leading-snug">
               <span class="font-display text-base tracking-wide text-arena">{l.nombre}</span>
