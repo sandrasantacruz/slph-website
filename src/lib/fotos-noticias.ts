@@ -172,8 +172,8 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   'concurso-slph': {
     titulo: 'pasillos llenos de Tentáculus',
     fotos: [
-      { src: '/assets/noticias/concurso-2019/1-colgando.webp', ancho: 900, alto: 1200, pie: 'el primer Tentáculus, a la pared', alt: 'Una profesora cuelga un dibujo del Sr. Tentáculus en la pared del pasillo de un colegio' },
-      { src: '/assets/noticias/concurso-2019/2-entre-dos.webp', ancho: 900, alto: 1200, pie: 'entre dos, más rápido', alt: 'Dos profesoras cuelgan dibujos de pulpos en la pared morada de un pasillo escolar' },
+      { src: '/assets/noticias/concurso-2019/si-los-peces-hablaran-concurso-colgando.webp', ancho: 900, alto: 675, pie: 'el primer Tentáculus, a la pared', alt: 'Una profesora cuelga un dibujo del Sr. Tentáculus en la pared del pasillo de un colegio' },
+      { src: '/assets/noticias/concurso-2019/si-los-peces-hablaran-concurso-entre-dos.webp', ancho: 900, alto: 675, pie: 'entre dos, más rápido', alt: 'Dos profesoras cuelgan dibujos de pulpos en la pared morada de un pasillo escolar' },
       { src: '/assets/noticias/concurso-2019/3-seleccion.webp', ancho: 1200, alto: 900, pie: 'la difícil tarea de elegir', alt: 'Dos profesoras revisan los dibujos del concurso sobre una mesa llena de láminas' },
       { src: '/assets/noticias/concurso-2019/4-pared.webp', ancho: 1200, alto: 900, pie: 'cada dibujo, un premio', alt: 'Pared de un pasillo escolar cubierta de dibujos de pulpos de colores' },
     ],
@@ -227,8 +227,8 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     titulo: 'SLPH llena de mar la Casa-Museo',
     tras: 'contribuyeron al desarrollo de Gran Canaria',
     fotos: [
-      { src: '/assets/noticias/leon-y-castillo-2025/2-patio-logo.webp', ancho: 1200, alto: 900, pie: 'dejando huella en cada visitante', alt: 'Patio de la Casa-Museo León y Castillo con una red cargada de botellas de plástico, el cartel de Si los peces hablaran… y los retratos de los hermanos León y Castillo' },
-      { src: '/assets/noticias/leon-y-castillo-2025/4-peces-espada-recorte.webp', ancho: 960, alto: 1200, pie: 'los peces espada y Bella Azul', alt: 'Dos peces espada con tutú negro y espada y Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
+      { src: '/assets/noticias/leon-y-castillo-2025/si-los-peces-hablaran-leon-y-castillo-patio-red.webp', ancho: 900, alto: 1200, pie: 'dejando huella en cada visitante', alt: 'Red de pesca cargada de botellas y envases de plástico colgada sobre el patio de la Casa-Museo León y Castillo' },
+      { src: '/assets/noticias/leon-y-castillo-2025/si-los-peces-hablaran-leon-y-castillo-peces-espada.webp', ancho: 900, alto: 1200, pie: 'los peces espada y Bella Azul', alt: 'Dos peces espada con tutú negro y espada y Bella Azul en escena, ante la pantalla y una pared de bloques de plástico' },
       { src: '/assets/noticias/leon-y-castillo-2025/5-actividad.webp', ancho: 900, alto: 1200, pie: 'Colorines pide estar atentos a la pantalla', alt: 'El alumnado sigue la representación, con la pantalla y los bloques de plástico al fondo' },
       { src: '/assets/noticias/leon-y-castillo-2025/6-retrato.webp', ancho: 900, alto: 1200, pie: 'junto a Fernando León y Castillo', alt: 'Retrato pintado de Fernando León y Castillo junto al cartel de Si los peces hablaran… y una papelera de reciclaje' },
     ],
