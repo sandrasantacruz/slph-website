@@ -16,6 +16,20 @@ export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: Tira
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> = {
   // Las elegidas en CELESTE (SLPH_3ª Edición+Cuadernillo, «Si los peces hablaran_…»): IMG_1793, 1801 y 1765; el bodegón 1811 (sin la caja de la luz de la 1808) es de la tarjeta (JESÚS ARENCIBIA_ 14-06-26), para no repetir a la niña (Sandra).
   // Hay permiso de la familia (Sandra, 12 dic 2026). Arriba el cuento, abajo el cuadernillo. La portada es la niña del Centro.
+  // Suma Festival, Santa Úrsula, 17-18 jun 2025 (CELESTE › SUMA FESTIVAL Fotos): DSC04594, SLPH_…DSC04592, DSC04607 y DSC04624.
+  // Ninguna estaba publicada (la portada y la de /galeria son otras). Elegidas y ordenadas con Sandra el 16 dic 2026;
+  // van tras el vídeo del festival (los vídeos, siempre antes que las fotos).
+  'suma-festival-de-tenerife': {
+    titulo: 'un mar al aire libre',
+    tras: 'Así lo contó el propio Suma Festival',
+    fotos: [
+      { src: '/assets/noticias/suma-festival-2025/si-los-peces-hablaran-suma-festival-2025-cuatro-colegios-llenaron-la-plaza.webp', ancho: 1200, alto: 800, pie: 'cuatro colegios llenaron la plaza', alt: 'La carpa de la Plaza de San Luis llena de escolares, de espaldas, frente al escenario con la gran pantalla de Si los peces hablaran…' },
+      { src: '/assets/noticias/suma-festival-2025/si-los-peces-hablaran-suma-festival-2025-hola-santa-ursula.webp', ancho: 1200, alto: 800, pie: '¡hola, Santa Úrsula!', alt: 'Gotita Saltarina con su marioneta azul, doña Paciencia la tortuga y Colorines en el escenario, ante una pantalla con el mar' },
+      { src: '/assets/noticias/suma-festival-2025/si-los-peces-hablaran-suma-festival-2025-todo-esto-llega-al-mar.webp', ancho: 1200, alto: 800, pie: 'todo esto llega al mar', alt: 'Bella Azul y Colorines entre bailarinas con trajes hechos de envases y bolsas de plástico, ante la pantalla con el logotipo de Si los peces hablaran…' },
+      { src: '/assets/noticias/suma-festival-2025/si-los-peces-hablaran-suma-festival-2025-una-ola-que-no-queremos.webp', ancho: 1200, alto: 800, pie: 'una ola que no queremos', alt: 'Una gran tela blanca de plástico ondea sobre el escenario como una ola, con peces amarillos en alto y doña Paciencia, ante los escolares sentados bajo la carpa' },
+    ],
+  },
+
   'tercera-edicion-del-cuento': {
     titulo: 'el cuento y su nuevo compañero',
     fotos: [
