@@ -98,19 +98,26 @@ const cortes = galerias
     const i = html.indexOf(g.tras);
     if (i < 0) return null;
     const dentroDeCita = html.lastIndexOf('<blockquote', i) > html.lastIndexOf('</blockquote>', i);
-    const cierre = dentroDeCita ? '</blockquote>' : '</p>';
+    // También tras el pie de un vídeo (Sandra, 15 dic 2026: Poema del Mar, el vídeo antes de las fotos):
+    // el pie va dentro de `.embed-marco`, así que se corta después de cerrar ese bloque.
+    const enPieDeVideo = html.lastIndexOf('<p class="embed-pie"', i) > html.lastIndexOf('</p>', i);
+    const cierre = dentroDeCita ? '</blockquote>' : enPieDeVideo ? '</p></div>' : '</p>';
     const fin = html.indexOf(cierre, i);
     return fin < 0 ? null : { g, pos: fin + cierre.length };
   })
   .filter((c): c is { g: (typeof galerias)[number]; pos: number } => c !== null)
   .sort((a, b) => a.pos - b.pos);
 const enMedio = new Set(cortes.map((c) => c.g));
-const trozos = cortes.length
+// Una raya (`<hr>`) en el texto de pulpo se pinta como la línea de agua dorada (Sandra, 16 dic 2026:
+// noticias largas, p. ej. antes de «La semilla que germinó» en Poema del Mar).
+const HR_RE = /<hr\s*\/?>/i;
+const conLineas = (h: string) => h.split(/<hr\s*\/?>/gi);
+const trozos = cortes.length || HR_RE.test(html)
   ? cortes.reduce<{ html: string; g?: (typeof galerias)[number] }[]>((acc, c, k) => {
       const desde = k === 0 ? 0 : cortes[k - 1].pos;
       acc.push({ html: html.slice(desde, c.pos), g: c.g });
       return acc;
-    }, []).concat([{ html: html.slice(cortes[cortes.length - 1].pos) }])
+    }, []).concat([{ html: html.slice(cortes.length ? cortes[cortes.length - 1].pos : 0) }])
   : [];
 
 // Vorschaubild für Social und JSON-LD. Auch das wird beim Build erzeugt und
@@ -248,9 +255,14 @@ const itemSchema = isEvent
     </header>
 
     {trozos.length ? (
-      trozos.map((t) => (
+      trozos.map((t, k) => (
         <>
-          <div class="prose-slph mx-auto mt-10 max-w-3xl px-4" set:html={t.html} />
+          {conLineas(t.html).map((h, j) => (
+            <>
+              {j > 0 && <div class="mt-14"><WaterLine separador clave={`-sep-${k}-${j}`} /></div>}
+              {h.trim() && <div class="prose-slph mx-auto mt-10 max-w-3xl px-4" set:html={h} />}
+            </>
+          ))}
           {t.g && <FotosNoticia galeria={t.g} />}
         </>
       ))

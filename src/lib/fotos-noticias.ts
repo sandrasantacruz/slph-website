@@ -77,6 +77,32 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   },
   // Fotos de WhatsApp del 7 jun 2024 (Descargas › «…Ciudad Alta…PHOTO-2024-06-08/22-*»; el «2023» del nombre es un error: Sandra confirma 2024, 12 dic 2026).
   // Elegidas por Sandra (12 dic 2026): 4 de 6; fuera los peces de luz (oscura) y el alumnado de espaldas. El mural y la barca son de dic 2023.
+  // Presentación oficial del cuento, 3 dic 2019. Fotos de Ethel Bartrán (Drive › POEMA DEL MAR_wetransfer-912d07, versiones -2 de 900×600,
+  // no hay más grandes). Elegidas entre las 222 sin repetir las de la web (15 dic 2026, pendiente de aprobar por Sandra).
+  'poema-del-mar': [{
+    titulo: 'el mar, a un cristal de distancia',
+    tras: 'gran cristal curvo de 36 metros',
+    grande: true,
+    fotos: [
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-sala-llena.webp', ancho: 900, alto: 600, pie: '36 metros de mar', alt: 'El público, sentado en penumbra frente al gran cristal curvo del Deep Sea, con un tiburón y bancos de peces al otro lado' },
+    ],
+  }, {
+    titulo: 'cada envase, una entrada',
+    tras: 'acabaron desbordadas',
+    fotos: [
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-cada-peque-su-envase.webp', ancho: 900, alto: 600, pie: 'cada peque, su envase', alt: 'Varios peques echan sus envases de plástico en una cesta a la entrada del acuario' },
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-cestas-desbordadas.webp', ancho: 900, alto: 600, pie: 'el plástico de una sola tarde', alt: 'Dos cestas desbordadas de botellas y envases de plástico, con más envases amontonados en el suelo' },
+    ],
+  }, {
+    titulo: 'una tarde en el Deep Sea',
+    tras: 'Arte y ciencia frente al gran cristal',
+    fotos: [
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-dona-paciencia-da-la-bienvenida.webp', ancho: 900, alto: 600, pie: 'doña Paciencia da la bienvenida', alt: 'Doña Paciencia, la tortuga, recibe a las familias en la entrada del acuario' },
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-cola-en-la-entrada.webp', ancho: 900, alto: 600, pie: '¡la entrada, a rebosar!', alt: 'Una multitud espera ante las puertas de cristal del acuario, de noche, bajo las luces de Navidad' },
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-el-tiburon-se-suma-al-baile.webp', ancho: 900, alto: 600, pie: '¡hasta el tiburón se sumó al baile!', alt: 'Un bañista con traje de rayas levanta en alto a una compañera con aletas mientras un tiburón pasa detrás del cristal del Deep Sea' },
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-que-susto-dona-paciencia.webp', ancho: 900, alto: 600, pie: '¡qué susto, doña Paciencia!', alt: 'Una asistente pone cara de susto junto a doña Paciencia, la tortuga, ante el cartel de Si los peces hablaran… y el cristal del acuario' },
+    ],
+  }],
   'dia-mundial-de-los-oceanos-2024': {
     titulo: 'los más pequeños, grandes aliados del mar',
     tras: 'se abrió también al público general',

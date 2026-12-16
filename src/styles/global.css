@@ -407,6 +407,10 @@
 }
 /* Frases destacadas (Sandra, 1 dic 2026): en arena pero sin negrita; la negrita queda
    para los nombres propios. En pulpo se marcan con <mark>. */
+/* Párrafos de las noticias, sin escalera (Sandra, 15 dic 2026, Poema del Mar): «text-wrap: pretty» acortaba
+   las líneas anteriores para que la última no quedara con una palabra sola, y el párrafo «hacía un dibujo».
+   Aquí las líneas se llenan hasta el final; en títulos y pies de foto se mantiene. */
+.prose-slph p, .prose-slph li, .prose-slph blockquote { text-wrap: wrap; }
 .prose-slph mark {
   background: none;
   color: var(--color-arena);
