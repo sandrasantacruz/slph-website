@@ -20,7 +20,7 @@ const D = {
   patrocina: { href: '/colabora#colaborar', antetitulo: 'colabora', texto: 'Patrocina un proyecto' },
   fragmento: { href: '/lee-un-fragmento', antetitulo: 'el cuento', texto: 'Lee un fragmento' },
   comprar: { href: '/comprar', antetitulo: 'el cuento', texto: 'Dónde comprarlo' },
-  cuento: { href: '/sobre-el-cuento', antetitulo: 'el cuento', texto: 'Sobre el cuento' },
+  cuento: { href: '/sobre-el-cuento', antetitulo: 'el cuento', texto: 'Descubre la historia de Lorena' },
   ilustrador: { href: '/ilustrador', antetitulo: 'el ilustrador', texto: 'Cómo nacieron las ilustraciones' },
   ra: { href: '/realidad-aumentada', antetitulo: 'realidad aumentada', texto: 'Cómo cobra vida el cuento' },
   puntosAzules: { href: '/colabora#puntos-azules', antetitulo: 'para bibliotecas', texto: 'Hazte Punto Azul' },
