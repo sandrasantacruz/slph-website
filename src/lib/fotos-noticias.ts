@@ -100,7 +100,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-dona-paciencia-da-la-bienvenida.webp', ancho: 900, alto: 600, pie: 'doña Paciencia da la bienvenida', alt: 'Doña Paciencia, la tortuga, recibe a las familias en la entrada del acuario' },
       { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-cola-en-la-entrada.webp', ancho: 900, alto: 600, pie: '¡la entrada, a rebosar!', alt: 'Una multitud espera ante las puertas de cristal del acuario, de noche, bajo las luces de Navidad' },
       { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-el-tiburon-se-suma-al-baile.webp', ancho: 900, alto: 600, pie: '¡hasta el tiburón se sumó al baile!', alt: 'Un bañista con traje de rayas levanta en alto a una compañera con aletas mientras un tiburón pasa detrás del cristal del Deep Sea' },
-      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-que-susto-dona-paciencia.webp', ancho: 900, alto: 600, pie: '¡qué susto, doña Paciencia!', alt: 'Una asistente pone cara de susto junto a doña Paciencia, la tortuga, ante el cartel de Si los peces hablaran… y el cristal del acuario' },
+      { src: '/assets/noticias/poema-del-mar-2019/si-los-peces-hablaran-poema-del-mar-2019-que-ilusion-dona-paciencia.webp', ancho: 900, alto: 600, pie: '¡qué ilusión, doña Paciencia!', alt: 'Una asistente sonríe junto a doña Paciencia, la tortuga, ante el cartel de Si los peces hablaran… y el cristal del acuario' },
     ],
   }],
   'dia-mundial-de-los-oceanos-2024': {
