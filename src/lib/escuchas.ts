@@ -17,12 +17,16 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   'la-otra-manana-2025-07-02': [
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2025-07-02.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 17 min' },
   ],
-  // Prensa 2019-2020: páginas guardadas de MMD (Issuu ya no existe). De Crónicas, solo la pág. 50 (la 51 tiene niños) (3 dic 2026)
+  // Prensa 2019-2020 (Issuu ya no existe). Crónicas: las dos páginas en Jable desde el 17 dic 2026. Enjoy: nuestra copia + Jable
   'entrevista-en-cronicas-g-c': [
-    { texto: 'El artículo completo', href: '/assets/prensa/cronicas-gc-2019-12-pag-50.webp', nota: 'Crónicas GC · diciembre 2019 – enero 2020 · pág. 50', medio: 'leer' },
+    // Las dos páginas, en Jable (hemeroteca de la ULPGC); enlaces de Antonio Hernández, correo del 16 dic 2026.
+    // Nuestra copia de la pág. 50 (/assets/prensa/cronicas-gc-2019-12-pag-50.webp) se queda como archivo.
+    { texto: 'Página 50', href: 'https://jable.ulpgc.es/viewer.vm?id=7096596&page=50', nota: 'Crónicas GC nº 48 · en Jable, ULPGC', medio: 'leer' },
+    { texto: 'Página 51', href: 'https://jable.ulpgc.es/viewer.vm?id=7096596&page=51', nota: 'Crónicas GC nº 48 · en Jable, ULPGC', medio: 'leer' },
   ],
   'entrevista-en-enjoy': [
-    { texto: 'El artículo completo', href: '/assets/prensa/enjoy-el-muelle-2020-01-pag-32.webp', nota: 'Enjoy El Muelle · enero – febrero 2020 · pág. 32', medio: 'leer' },
+    { texto: 'El artículo completo', href: '/assets/prensa/enjoy-el-muelle-2020-01-pag-32.webp', nota: 'Enjoy El Muelle nº 4 · enero – febrero 2020 · pág. 32', medio: 'leer' },
+    { texto: 'En la hemeroteca', href: 'https://jable.ulpgc.es/viewer.vm?id=7517337&page=32', nota: 'Enjoy El Muelle nº 4 · en Jable, ULPGC', medio: 'leer' },
   ],
   // iVoox «De la noche al día» 16 jun 2026, 10-11 h, min 35:36-40:40 (3 dic 2026)
   'la-radio-canaria-el-remate-2026': [
