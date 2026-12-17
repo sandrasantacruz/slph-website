@@ -306,6 +306,29 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     ],
   },
   // Permiso de Marta, la madre de Noa (confirmado por Sandra, 1 dic 2026)
+  // Día Mundial de los Océanos 2021, taller online con la Consejería de Educación y Juventud del Cabildo (8 jun 2021).
+  // Fotos del blog del Centro (muchomasquedanza.com/consejeria-de-educacion y /dia-mundial-de-los-oceanos-2021); Noa, alumna del Centro.
+  'consejeria-de-educacion': {
+    tras: 'esta vez con el musical', // agradecimientos después de las fotos (Sandra, 17 dic 2026)
+    titulo: 'detrás del taller',
+    fotos: [
+      { src: '/assets/noticias/oceanos-2021/si-los-peces-hablaran-oceanos-2021-noa-lista-para-grabar-img-0108.webp', ancho: 1200, alto: 800, pie: 'lista para grabar', alt: 'Noa, con tres años, sentada en el suelo del estudio del Centro de Danza Sandra Santa Cruz con una bandeja de tapones reciclados y luces' },
+      { src: '/assets/noticias/oceanos-2021/si-los-peces-hablaran-oceanos-2021-noa-y-su-corazon-azul.webp', ancho: 1200, alto: 800, pie: 'y su corazón azul', alt: 'Noa sonríe junto a una gran portada de Si los peces hablaran… con un pequeño corazón azul de material reciclado en la mano' },
+    ],
+  },
+  // Día Mundial de los Océanos 2022, Auditorio de Teror (8 jun 2022). Fotos del blog del Centro (/educacion-vs-contaminacion).
+  // Sin la de los niños con sus peces en la puerta: se lee el nombre de un colegio, y la Consejería pidió no difundir la lista (correo 2 jun 2022).
+  // Photocall: Olaia Morán en el centro (Sandra, 17 dic 2026); Sabina Estévez a la izquierda (descripción de la foto en el blog del Centro).
+  'dia-mundial-de-los-oceanos-2022': {
+    tras: 'Y lo vivido en Teror lo confirma', // agradecimientos después de las fotos (Sandra, 17 dic 2026)
+    titulo: 'así fue en Teror',
+    fotos: [
+      { src: '/assets/noticias/oceanos-2022/si-los-peces-hablaran-oceanos-2022-el-lema-en-el-hall.webp', ancho: 1200, alto: 800, pie: 'nuestro lema los recibía', alt: 'El hall del Auditorio de Teror con la pancarta “¡¡No a la basura, el mar no se contamina!!”, bidones, neumáticos y redes, y plásticos colgados del techo' },
+      { src: '/assets/noticias/oceanos-2022/si-los-peces-hablaran-oceanos-2022-sabina-estevez-olaia-moran-y-sergio-nuez.webp', ancho: 1200, alto: 800, pie: 'Sabina Estévez, Olaia Morán y Sergio Nuez', alt: 'La concejala Sabina Estévez, la consejera Olaia Morán y el alcalde Sergio Nuez en el hall, entre el cartel de Si los peces hablaran… y el del programa Granca-Educa' },
+      { src: '/assets/noticias/oceanos-2022/si-los-peces-hablaran-oceanos-2022-sus-peces-en-primera-fila.webp', ancho: 1200, alto: 800, pie: 'sus peces, en primera fila', alt: 'El patio de butacas del Auditorio de Teror lleno de escolares; en las primeras filas, varios niños sostienen sus peces hechos con brics' },
+      { src: '/assets/noticias/oceanos-2022/si-los-peces-hablaran-oceanos-2022-noa-en-escena.webp', ancho: 1200, alto: 800, pie: 'nuestra pequeña Betta, en escena', alt: 'Noa, con tutú blanco, baila de la mano de una bailarina vestida de azul ante la tortuga en el escenario del Auditorio de Teror' },
+    ],
+  },
   'radio-las-palmas-la-pequena-betta-2023': {
     titulo: 'detrás de los micrófonos',
     tras: 'pedir a los Reyes el cuento',
