@@ -310,9 +310,9 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Fotos del blog del Centro (muchomasquedanza.com/consejeria-de-educacion y /dia-mundial-de-los-oceanos-2021); Noa, alumna del Centro.
   'consejeria-de-educacion': {
     tras: 'esta vez con el musical', // agradecimientos después de las fotos (Sandra, 17 dic 2026)
-    titulo: 'detrás del taller',
+    titulo: 'la imagen del taller',
     fotos: [
-      { src: '/assets/noticias/oceanos-2021/si-los-peces-hablaran-oceanos-2021-noa-lista-para-grabar-img-0108.webp', ancho: 1200, alto: 800, pie: 'lista para grabar', alt: 'Noa, con tres años, sentada en el suelo del estudio del Centro de Danza Sandra Santa Cruz con una bandeja de tapones reciclados y luces' },
+      { src: '/assets/noticias/oceanos-2021/si-los-peces-hablaran-oceanos-2021-noa-lista-para-grabar-img-0108.webp', ancho: 1200, alto: 800, pie: 'Noa, con tres años', alt: 'Noa, con tres años, sentada en el suelo del estudio del Centro de Danza Sandra Santa Cruz con una bandeja de tapones reciclados y luces' },
       { src: '/assets/noticias/oceanos-2021/si-los-peces-hablaran-oceanos-2021-noa-y-su-corazon-azul.webp', ancho: 1200, alto: 800, pie: 'y su corazón azul', alt: 'Noa sonríe junto a una gran portada de Si los peces hablaran… con un pequeño corazón azul de material reciclado en la mano' },
     ],
   },
