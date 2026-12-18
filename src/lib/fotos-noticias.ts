@@ -20,10 +20,10 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // aprobada por Sandra), MG_6565 (Drive › CORRALEJO, recortada sin techo ni bailarina de la izquierda), DSC_0011 (CELESTE) y una
   // captura de DSC_0002 a los 18 s (Drive). Hay permiso de la familia de Amelia. La portada (Mayla con doña Paciencia) no se repite.
   // Colegio Claret de Tamaraceite, 18 mar 2024 (Descargas › COLEGIO CLARET, fotos de WhatsApp). Elegidas con Sandra el 18 dic 2026;
-  // las dos de Betta llevan la fecha en que se enviaron (dic 2023), no la de la función. Van tras el vídeo del programa.
+  // las dos de Betta llevan la fecha en que se enviaron (dic 2023), no la de la función. Van tras la cita del informe de valoración.
   'colegio-claret-tamaraceite': {
     titulo: 'una mañana en el Claret',
-    tras: 'la voz de los colegios',
+    tras: 'no te quedes de aletas cruzadas',
     fotos: [
       { src: '/assets/noticias/claret-2024/si-los-peces-hablaran-claret-2024-primero-el-maquillaje-photo-20231201-132330.webp', ancho: 1500, alto: 1000, pie: 'primero, el maquillaje', alt: 'Betta se mira en un espejo redondo junto a una cara pintada de purpurina verde y dorada, mientras la maquillan antes de salir a escena' },
       { src: '/assets/noticias/claret-2024/si-los-peces-hablaran-claret-2024-lista-para-salir-photo-20231201-132513.webp', ancho: 1500, alto: 1000, pie: 'lista para salir', alt: 'Betta, con tutú blanco y maillot azul de lentejuelas, cruza los brazos sobre el pecho junto a un montón de envases y bolsas de plástico' },
