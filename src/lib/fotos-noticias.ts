@@ -21,6 +21,18 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // captura de DSC_0002 a los 18 s (Drive). Hay permiso de la familia de Amelia. La portada (Mayla con doña Paciencia) no se repite.
   // Colegio Claret de Tamaraceite, 18 mar 2024 (Descargas › COLEGIO CLARET, fotos de WhatsApp). Elegidas con Sandra el 18 dic 2026;
   // las dos de Betta llevan la fecha en que se enviaron (dic 2023), no la de la función. Van tras la cita del informe de valoración.
+  // Biblioteca Pública del Estado, 17 may 2019 (easystore › EVENTOS SLPH › SLPH_Biblioteca Pública del Estado_28.05.19 Marquitos):
+  // DSC_0104, DSC_0154, DSC_0172 y la foto de grupo con May Gómez y Alicia Herrera. Elegidas con Sandra el 18 dic 2026.
+  'biblioteca-publica-del-estado-en-las-palmas': {
+    titulo: 'una tarde en la Biblioteca',
+    tras: 'era el mejor respaldo',
+    fotos: [
+      { src: '/assets/noticias/biblioteca-publica-del-estado-2019/si-los-peces-hablaran-biblioteca-publica-del-estado-2019-bella-azul-da-la-voz-de-alarma-dsc-0104.webp', ancho: 1500, alto: 1000, pie: 'Bella Azul da la voz de alarma', alt: 'Bella Azul señala al público junto a la pancarta «¡No a la basura, el mar no se contamina!», con una red y un neumático en la Sala de Actos de la Biblioteca' },
+      { src: '/assets/noticias/biblioteca-publica-del-estado-2019/si-los-peces-hablaran-biblioteca-publica-del-estado-2019-fuera-el-plastico-dsc-0154.webp', ancho: 1500, alto: 1000, pie: '¡fuera el plástico!', alt: 'Las niñas del Centro de Danza Sandra Santa Cruz saltan con botellas de plástico en alto ante la pantalla con el logo de Si los peces hablaran…' },
+      { src: '/assets/noticias/biblioteca-publica-del-estado-2019/si-los-peces-hablaran-biblioteca-publica-del-estado-2019-todos-a-bailar-con-dona-paciencia-dsc-0172.webp', ancho: 1500, alto: 1000, pie: '¡y todos a bailar con doña Paciencia!', alt: 'Doña Paciencia y los marineros bailan agitando peces de colores mientras el público levanta los brazos desde las sillas' },
+      { src: '/assets/noticias/biblioteca-publica-del-estado-2019/si-los-peces-hablaran-biblioteca-publica-del-estado-2019-junto-a-may-gomez-y-alicia-herrera.webp', ancho: 1500, alto: 1000, pie: 'junto a May Gómez y Alicia Herrera', alt: 'Foto de grupo al final de la performance con el elenco, el alumnado del Centro y las investigadoras marinas May Gómez y Alicia Herrera' },
+    ],
+  },
   'colegio-claret-tamaraceite': {
     titulo: 'una mañana en el Claret',
     tras: 'no te quedes de aletas cruzadas',
