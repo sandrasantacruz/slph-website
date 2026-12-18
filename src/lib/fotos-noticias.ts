@@ -16,6 +16,19 @@ export type GaleriaNoticia = { titulo: string; fotos: FotoNoticia[]; tira?: Tira
 export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> = {
   // Las elegidas en CELESTE (SLPH_3ª Edición+Cuadernillo, «Si los peces hablaran_…»): IMG_1793, 1801 y 1765; el bodegón 1811 (sin la caja de la luz de la 1808) es de la tarjeta (JESÚS ARENCIBIA_ 14-06-26), para no repetir a la niña (Sandra).
   // Hay permiso de la familia (Sandra, 12 dic 2026). Arriba el cuento, abajo el cuadernillo. La portada es la niña del Centro.
+  // Corralejo (La Oliva), 22 jun 2025. Elegidas con Sandra el 18 dic 2026: DSC_0032 (CELESTE › Corralejo; mejorada con Higgsfield,
+  // aprobada por Sandra), MG_6565 (Drive › CORRALEJO, recortada sin techo ni bailarina de la izquierda), DSC_0011 (CELESTE) y una
+  // captura de DSC_0002 a los 18 s (Drive). Hay permiso de la familia de Amelia. La portada (Mayla con doña Paciencia) no se repite.
+  'rumbo-a-fuerteventura': {
+    titulo: 'rumbo a la isla majorera',
+    tras: 'Eso es justo lo que buscamos',
+    fotos: [
+      { src: '/assets/noticias/corralejo-2025/si-los-peces-hablaran-corralejo-2025-amelia-con-gotita-saltarina-dsc-0032.webp', ancho: 1500, alto: 1000, pie: 'del Centro de Danza a Corralejo', alt: 'Amelia, alumna del Centro de Danza Sandra Santa Cruz, sonríe junto a Gotita Saltarina y su marioneta azul ante el cartel del cuento Si los peces hablaran…' },
+      { src: '/assets/noticias/corralejo-2025/si-los-peces-hablaran-corralejo-2025-la-familia-del-mar-crece-mg-6565.webp', ancho: 1500, alto: 1000, pie: 'la familia del mar crece', alt: 'Una madre y sus dos hijas posan con Gotita Saltarina, Colorines y las bailarinas con sus peces de colores ante la pancarta «¡No a la basura, el mar no se contamina!» en el vestíbulo del Auditorio de Corralejo' },
+      { src: '/assets/noticias/corralejo-2025/si-los-peces-hablaran-corralejo-2025-un-nuevo-aliado-dsc-0011.webp', ancho: 1500, alto: 1000, pie: 'un nuevo aliado', alt: 'Un niño sonríe entre las bailarinas, Colorines, Gotita Saltarina y una estrella de mar en el vestíbulo del auditorio' },
+      { src: '/assets/noticias/corralejo-2025/si-los-peces-hablaran-corralejo-2025-plastico-entre-cuerdas-dsc-0002.webp', ancho: 1500, alto: 1000, pie: 'lo que el mar no quiere', alt: 'Un rollo de cuerdas de pesca enredado con plástico en el escenario, bajo una luz azul que recuerda al fondo del mar' },
+    ],
+  },
   // Suma Festival, Santa Úrsula, 17-18 jun 2025 (CELESTE › SUMA FESTIVAL Fotos): DSC04594, SLPH_…DSC04592, DSC04607 y DSC04624.
   // Ninguna estaba publicada (la portada y la de /galeria son otras). Elegidas y ordenadas con Sandra el 16 dic 2026;
   // van tras el vídeo del festival (los vídeos, siempre antes que las fotos).
