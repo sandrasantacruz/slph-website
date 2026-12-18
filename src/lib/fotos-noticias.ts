@@ -80,13 +80,15 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // no tienen calidad para eso (Sandra, 7 dic 2026). La sala, de espaldas.
   'rumbo-a-la-palma': {
     titulo: 'navegando hasta La Palma',
-    tras: 'termina llegando a toda la familia',
+    // Tras el vídeo de doña Paciencia: vídeos antes que fotos, gracias al final (Sandra, 18 dic 2026).
+    tras: 'palabra de tortuga',
     fotos: [
-      // Orden de la jornada (Sandra, 7 dic 2026): antes, durante y después. La de doña Paciencia es al acabar.
-      { src: '/assets/noticias/puntallana-2025/1-decorado.webp', ancho: 1200, alto: 900, pie: 'antes de zarpar', alt: 'Sandra Santa Cruz, con peluca azul, en el escenario de la Casa de la Cultura de Puntallana entre rocas, neumáticos, libros apilados y carteles sobre el plástico en el mar' },
+      // Orden de la jornada (Sandra, 18 dic 2026): Bella Azul con los carteles, la sala vacía esperando
+      // (captura de Sandra de CELESTE › Puntallana › MVI_0319), la sala llena y el final con doña Paciencia.
+      { src: '/assets/noticias/puntallana-2025/1-decorado.webp', ancho: 1200, alto: 900, pie: 'antes de zarpar', alt: 'Sandra Santa Cruz, como Bella Azul, en el escenario de la Casa de la Cultura de Puntallana entre rocas, neumáticos, libros apilados y carteles sobre el plástico en el mar' },
+      { src: '/assets/noticias/puntallana-2025/si-los-peces-hablaran-puntallana-2025-sala-vacia-mvi-0319.webp', ancho: 1200, alto: 900, pie: 'ansiosos por comenzar', alt: 'La sala de la Casa de la Cultura de Puntallana vacía antes de la función, con las sillas preparadas, el escenario iluminado en azul y el logotipo de Si los peces hablaran… en la pantalla' },
       { src: '/assets/noticias/puntallana-2025/2-sala-llena.webp', ancho: 1200, alto: 900, pie: 'todos a una por el mar', alt: 'La sala de la Casa de la Cultura de Puntallana llena de escolares, vista desde atrás, con el escenario iluminado en azul, una pantalla con el fondo marino y la pancarta «¡No a la basura, el mar no se contamina!»' },
-      { src: '/assets/noticias/puntallana-2025/3-red-de-plastico.webp', ancho: 1200, alto: 900, pie: 'el plástico lo atrapa todo', alt: 'Bajo luz negra, un personaje con una gran peluca azul tira de una larga red de plástico junto a una pila de libros y garrafas en el escenario de Puntallana' },
-      { src: '/assets/noticias/puntallana-2025/4-dona-paciencia.webp', ancho: 1200, alto: 900, pie: 'misión cumplida', alt: 'Al terminar la función, Sandra Santa Cruz sonríe junto a doña Paciencia, la tortuga gigante, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
+      { src: '/assets/noticias/puntallana-2025/4-dona-paciencia.webp', ancho: 1200, alto: 900, pie: 'misión cumplida', alt: 'Al terminar la función, Sandra Santa Cruz, como Bella Azul, sonríe junto a doña Paciencia, la tortuga gigante, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
     ],
   },
   // Fotos de WhatsApp del 7 jun 2024 (Descargas › «…Ciudad Alta…PHOTO-2024-06-08/22-*»; el «2023» del nombre es un error: Sandra confirma 2024, 12 dic 2026).
