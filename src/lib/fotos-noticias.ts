@@ -320,7 +320,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Sin la de los niños con sus peces en la puerta: se lee el nombre de un colegio, y la Consejería pidió no difundir la lista (correo 2 jun 2022).
   // Photocall: Olaia Morán en el centro (Sandra, 17 dic 2026); Sabina Estévez a la izquierda (descripción de la foto en el blog del Centro).
   'rumbo-a-la-isla-bonita': {
-    tras: 'SOS 8-10: ¡ocho de cada diez son de plástico!',
+    tras: 'allí estaremos',
     titulo: 'la función empezaba desde la puerta',
     fotos: [
       { src: '/assets/noticias/tijarafe-2026/si-los-peces-hablaran-tijarafe-2026-la-entrada-img-1560.webp', ancho: 1200, alto: 800, pie: 'antes de entrar, ya en el mar', alt: 'Entrada de la Casa de la Cultura de Tijarafe con el roll-up de Si los peces hablaran…, redes de pesca y barriles amarillos' },
