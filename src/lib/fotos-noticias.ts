@@ -319,6 +319,16 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Día Mundial de los Océanos 2022, Auditorio de Teror (8 jun 2022). Fotos del blog del Centro (/educacion-vs-contaminacion).
   // Sin la de los niños con sus peces en la puerta: se lee el nombre de un colegio, y la Consejería pidió no difundir la lista (correo 2 jun 2022).
   // Photocall: Olaia Morán en el centro (Sandra, 17 dic 2026); Sabina Estévez a la izquierda (descripción de la foto en el blog del Centro).
+  'rumbo-a-la-isla-bonita': {
+    tras: 'SOS 8-10: ¡ocho de cada diez son de plástico!',
+    titulo: 'la función empezaba desde la puerta',
+    fotos: [
+      { src: '/assets/noticias/tijarafe-2026/si-los-peces-hablaran-tijarafe-2026-la-entrada-img-1560.webp', ancho: 1200, alto: 800, pie: 'antes de entrar, ya en el mar', alt: 'Entrada de la Casa de la Cultura de Tijarafe con el roll-up de Si los peces hablaran…, redes de pesca y barriles amarillos' },
+      { src: '/assets/noticias/tijarafe-2026/si-los-peces-hablaran-tijarafe-2026-la-red-de-la-escalera-img-1562.webp', ancho: 1200, alto: 800, pie: 'el plástico lo invade todo', alt: 'Escalera con una red de pesca llena de botellas y plásticos colgados como decorado' },
+      { src: '/assets/noticias/tijarafe-2026/si-los-peces-hablaran-tijarafe-2026-la-tripulacion-photo-20260608.webp', ancho: 1200, alto: 800, pie: 'la tripulación, a punto', alt: 'El elenco posa con los brazos abiertos en el escenario, delante del logo de Si los peces hablaran…' },
+      { src: '/assets/noticias/tijarafe-2026/si-los-peces-hablaran-tijarafe-2026-el-escenario-listo-img-1555.webp', ancho: 1200, alto: 800, pie: 'todo listo para zarpar', alt: 'Escenario preparado, con un arrecife de coral en la pantalla y un muro de plásticos delante' },
+    ],
+  },
   'dia-mundial-de-los-oceanos-2022': {
     tras: 'Y lo vivido en Teror lo confirma', // agradecimientos después de las fotos (Sandra, 17 dic 2026)
     titulo: 'así fue en Teror',
