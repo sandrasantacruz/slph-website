@@ -253,13 +253,16 @@ const pageDescription =
     }));
 
     function apply(raw: string) {
-      const q = normalize(raw);
+      // Jedes Wort für sich, in beliebiger Reihenfolge: „feria del libro 2020"
+      // soll auch „Feria del Libro de Las Palmas 2020" finden.
+      const words = normalize(raw).split(' ').filter(Boolean);
       let total = 0;
 
       for (const { section, entries } of items) {
         let visible = 0;
         for (const el of entries) {
-          const hit = q !== '' && (el.dataset.search ?? '').includes(q);
+          const text = el.dataset.search ?? '';
+          const hit = words.length > 0 && words.every((w) => text.includes(w));
           el.hidden = !hit;
           if (hit) visible += 1;
         }
