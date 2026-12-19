@@ -20,6 +20,9 @@
 import type { Loader, LoaderContext } from 'astro/loaders';
 
 import { pulpo } from '../config';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
 
 const PER_PAGE = 200;
 
@@ -400,6 +403,27 @@ function quitarFirma(html: string): string {
  * enlace es el pie. Portada: /videos/<nombre>-poster.webp. preload="none": no pesa hasta pulsar.
  * Si <nombre> acaba en «-vertical», va en el marco vertical (9:16).
  */
+/**
+ * Versión en la dirección (?v=…): huella corta del contenido del archivo en public/. Los
+ * navegadores guardan vídeos y portadas hasta 4 h, y sin esto quien ya había visto la noticia
+ * seguía viendo la portada antigua tras cambiarla (Sandra, 19 dic 2026). Solo cambia si cambia
+ * el archivo.
+ */
+const PUBLIC_DIR = fileURLToPath(new URL('../../public/', import.meta.url));
+const versiones = new Map<string, string>();
+function conVersion(path: string): string {
+  let v = versiones.get(path);
+  if (v === undefined) {
+    try {
+      v = createHash('md5').update(readFileSync(PUBLIC_DIR + path.replace(/^\//, ''))).digest('hex').slice(0, 8);
+    } catch {
+      v = '';
+    }
+    versiones.set(path, v);
+  }
+  return v ? `${path}?v=${v}` : path;
+}
+
 const VIDEO_PROPIO_RE = /^(?:https?:\/\/(?:www\.)?silospeceshablaran\.com)?(\/videos\/[a-z0-9-]+)\.mp4$/i;
 function videoPropioFigure(url: string): string | null {
   const m = VIDEO_PROPIO_RE.exec(url);
@@ -408,7 +432,7 @@ function videoPropioFigure(url: string): string | null {
   const vertical = m[1].endsWith('-vertical');
   return (
     `<figure class="video-embed video-propio${vertical ? ' is-vertical' : ''}">` +
-    `<video controls playsinline preload="none" poster="${m[1]}-poster.webp" src="${m[1]}.mp4"></video>` +
+    `<video controls playsinline preload="none" poster="${conVersion(`${m[1]}-poster.webp`)}" src="${conVersion(`${m[1]}.mp4`)}"></video>` +
     `</figure>`
   );
 }
