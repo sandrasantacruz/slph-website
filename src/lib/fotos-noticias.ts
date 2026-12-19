@@ -21,6 +21,18 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // captura de DSC_0002 a los 18 s (Drive). Hay permiso de la familia de Amelia. La portada (Mayla con doña Paciencia) no se repite.
   // Colegio Claret de Tamaraceite, 18 mar 2024 (Descargas › COLEGIO CLARET, fotos de WhatsApp). Elegidas con Sandra el 18 dic 2026;
   // las dos de Betta llevan la fecha en que se enviaron (dic 2023), no la de la función. Van tras la cita del informe de valoración.
+  // Biblioteca Municipal de Teror, Fiestas del Agua, 15 jul 2019 (easystore › EVENTOS SLPH › SLPH_Biblioteca de TEROR_15.06.19,
+  // carpeta mal fechada): peces_1, peces_22, peces_29 y peces_37. Portada peces_30. Elegidas el 19 dic 2026.
+  'biblioteca-municipal-de-teror': {
+    titulo: 'una tarde en Teror',
+    tras: 'la puerta de las aulas',
+    fotos: [
+      { src: '/assets/noticias/biblioteca-teror-2019/si-los-peces-hablaran-biblioteca-teror-2019-recien-salido-de-la-imprenta-peces-1.webp', ancho: 1500, alto: 1000, pie: 'recién salido de la imprenta', alt: 'Ejemplares del cuento Si los peces hablaran… sobre una mesa con una red de pesca, en la Biblioteca Municipal de Teror' },
+      { src: '/assets/noticias/biblioteca-teror-2019/si-los-peces-hablaran-biblioteca-teror-2019-y-esto-que-hace-en-el-mar-peces-22.webp', ancho: 1500, alto: 1000, pie: '¿y esto qué hace en el mar?', alt: 'Sandra Santa Cruz levanta una bolsa de plástico ante el público, bajo la pancarta «¡No a la basura, el mar no se contamina!»' },
+      { src: '/assets/noticias/biblioteca-teror-2019/si-los-peces-hablaran-biblioteca-teror-2019-dona-paciencia-de-cerca-peces-29.webp', ancho: 1500, alto: 1000, pie: 'doña Paciencia, de cerca', alt: 'Doña Paciencia, la gran tortuga, entre las estanterías de la biblioteca' },
+      { src: '/assets/noticias/biblioteca-teror-2019/si-los-peces-hablaran-biblioteca-teror-2019-y-teror-se-puso-a-bailar-peces-37.webp', ancho: 1500, alto: 1000, pie: '¡y Teror se puso a bailar!', alt: 'Niños y familias bailan con los brazos en alto entre las sillas de la biblioteca' },
+    ],
+  },
   // Biblioteca Pública del Estado, 17 may 2019 (easystore › EVENTOS SLPH › SLPH_Biblioteca Pública del Estado_28.05.19 Marquitos):
   // DSC_0104, DSC_0154, DSC_0172 y la foto de grupo con May Gómez y Alicia Herrera. Elegidas con Sandra el 18 dic 2026.
   'biblioteca-publica-del-estado-en-las-palmas': {
