@@ -50,7 +50,7 @@ const capas=[...bloques.map(b=>({f:fband,a:b.a,z:b.z})), ...ins];
 // ya no se queda en pantalla tras su primer fotograma y los subtítulos no aparecían.
 const DUR = execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',src]).toString().trim().split('\n')[0];
 const args=['-v','error','-y','-i',src]; capas.forEach(c=>args.push('-loop','1','-t',DUR,'-i',c.f));
-let chain='[0:v]'; const fc=capas.map((c,i)=>{ const o=i<capas.length-1?`[v${i}]`:'[vout]'; const s=`${chain}[${i+1}:v]overlay=x=${BX}:y=${y}:enable='between(t,${c.a.toFixed(3)},${c.z.toFixed(3)})'${o}`; chain=o; return s; });
+let chain='[0:v]'; const fc=capas.map((c,i)=>{ const o=i<capas.length-1?`[v${i}]`:'[vout]'; const s=`${chain}[${i+1}:v]overlay=x=${BX}:y=${y}:enable='gte(t,${c.a.toFixed(3)})*lt(t,${c.z.toFixed(3)})'${o}`; chain=o; return s; });
 args.push('-filter_complex',fc.join(';'),'-map','[vout]','-map','0:a?','-c:v','libx264','-preset','slow',...(process.env.SUB_BV ? ['-b:v',process.env.SUB_BV,'-maxrate','2500k','-bufsize','5000k'] : ['-crf','25']),'-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart',dst);
 execFileSync('ffmpeg',args,{stdio:'inherit'});
 console.log(path.basename(dst), `${cues.length} subtítulos, letra ${fs_}px, máx. ${MAX} caracteres`);
