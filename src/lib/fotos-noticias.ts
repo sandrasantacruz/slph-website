@@ -21,6 +21,25 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // captura de DSC_0002 a los 18 s (Drive). Hay permiso de la familia de Amelia. La portada (Mayla con doña Paciencia) no se repite.
   // Colegio Claret de Tamaraceite, 18 mar 2024 (Descargas › COLEGIO CLARET, fotos de WhatsApp). Elegidas con Sandra el 18 dic 2026;
   // las dos de Betta llevan la fecha en que se enviaron (dic 2023), no la de la función. Van tras la cita del informe de valoración.
+  // 32.ª Feria del Libro de Las Palmas, 7 nov 2020 (easystore › Feria del Libro LP_7-11-20 y WhatsApp de Sandra, 19 dic 2026).
+  // La de lengua de signos va sola y explicada (Sandra); galería de 4. En la carpa, Sandra con sus padres.
+  'feria-del-libro-de-las-palmas': [{
+    titulo: 'para que nadie se quede fuera',
+    tras: 'difundir juntos el mensaje',
+    texto: 'Dos intérpretes tradujeron la presentación a lengua de signos a la vez que Sandra leía y hablaba, para que el cuento llegara también a las personas sordas.',
+    fotos: [
+      { src: '/assets/noticias/feria-del-libro-2020/si-los-peces-hablaran-feria-del-libro-2020-lengua-de-signos.webp', ancho: 1500, alto: 1000, pie: 'el cuento, también en lengua de signos', alt: 'Sandra Santa Cruz lee el cuento en el escenario del Museo Elder mientras un intérprete de lengua de signos, con mascarilla, traduce de pie' },
+    ],
+  }, {
+    titulo: 'una mañana en el Museo Elder',
+    tras: 'te esperamos en la feria',
+    fotos: [
+      { src: '/assets/noticias/feria-del-libro-2020/si-los-peces-hablaran-feria-del-libro-2020-listos-para-despegar.webp', ancho: 1500, alto: 1000, pie: '¡listos para despegar por el mar!', alt: 'El escenario del Museo Elder con la pantalla de Si los peces hablaran…, redes y plásticos, y los cohetes del museo detrás' },
+      { src: '/assets/noticias/feria-del-libro-2020/si-los-peces-hablaran-feria-del-libro-2020-los-banistas-se-sabran-comportar.webp', ancho: 1500, alto: 1000, pie: 'los bañistas, ¿se sabrán comportar?', alt: 'Sandra Santa Cruz, doña Paciencia y dos bañistas con bañador de rayas en el escenario del Museo Elder' },
+      { src: '/assets/noticias/feria-del-libro-2020/si-los-peces-hablaran-feria-del-libro-2020-estos-si-ayudan-a-dona-paciencia.webp', ancho: 1500, alto: 1000, pie: 'estos sí, ¡ayudan a doña Paciencia!', alt: 'Dos bañistas con bañador de rayas junto a doña Paciencia, la gran tortuga, en el Museo Elder' },
+      { src: '/assets/noticias/feria-del-libro-2020/si-los-peces-hablaran-feria-del-libro-2020-a-la-carpa-a-firmar-en-familia.webp', ancho: 1500, alto: 1000, pie: 'y a la carpa, a firmar en familia', alt: 'Sandra Santa Cruz con sus padres, con mascarilla, en la carpa de firmas de la Feria del Libro, junto a la mesa con el cuento' },
+    ],
+  }],
   // Casa-Museo Pérez Galdós, 5 jun 2023 (Día Mundial de los Océanos; aplazada del 28 abr por un apagón). Solo hay una foto
   // de la función (la sala llena); las otras tres son fotogramas de nuestro vídeo. Elegidas con Sandra el 19 dic 2026.
   'dia-mundial-de-los-oceanos-2023-galdos': {
