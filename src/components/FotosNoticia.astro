@@ -4,6 +4,7 @@ interface Props { galeria: GaleriaNoticia }
 const { galeria } = Astro.props;
 // Polaroids como en Programa y Galería: marco claro, pie manuscrito y un leve giro alterno.
 // Las fotos apaisadas se muestran apaisadas (4:3), no recortadas en vertical (Sandra, 6 dic 2026: Alisios).
+// En el bloque con texto, una foto vertical (el cartel del estreno 2016) va entera, sin recortar.
 const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
 ---
 
@@ -33,7 +34,7 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
           alt={galeria.fotos[0].alt}
           width={galeria.fotos[0].ancho}
           height={galeria.fotos[0].alto}
-          class="aspect-[4/3] w-full object-cover"
+          class:list={['w-full object-cover', galeria.fotos[0].alto > galeria.fotos[0].ancho ? 'h-auto' : 'aspect-[4/3]']}
           loading="lazy"
           decoding="async"
         />
