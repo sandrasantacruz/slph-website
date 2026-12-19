@@ -23,7 +23,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // las dos de Betta llevan la fecha en que se enviaron (dic 2023), no la de la función. Van tras la cita del informe de valoración.
   // Casa-Museo Pérez Galdós, 5 jun 2023 (Día Mundial de los Océanos; aplazada del 28 abr por un apagón). Solo hay una foto
   // de la función (la sala llena); las otras tres son fotogramas de nuestro vídeo. Elegidas con Sandra el 19 dic 2026.
-  'dia-mundial-del-libro-2023': {
+  'dia-mundial-de-los-oceanos-2023-galdos': {
     titulo: 'una mañana con don Benito',
     tras: 'palabra de directora',
     fotos: [
