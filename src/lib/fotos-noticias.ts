@@ -21,6 +21,18 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // captura de DSC_0002 a los 18 s (Drive). Hay permiso de la familia de Amelia. La portada (Mayla con doña Paciencia) no se repite.
   // Colegio Claret de Tamaraceite, 18 mar 2024 (Descargas › COLEGIO CLARET, fotos de WhatsApp). Elegidas con Sandra el 18 dic 2026;
   // las dos de Betta llevan la fecha en que se enviaron (dic 2023), no la de la función. Van tras la cita del informe de valoración.
+  // Casa-Museo Pérez Galdós, 5 jun 2023 (Día Mundial de los Océanos; aplazada del 28 abr por un apagón). Solo hay una foto
+  // de la función (la sala llena); las otras tres son fotogramas de nuestro vídeo. Elegidas con Sandra el 19 dic 2026.
+  'dia-mundial-del-libro-2023': {
+    titulo: 'una mañana con don Benito',
+    tras: 'palabra de directora',
+    fotos: [
+      { src: '/assets/noticias/galdos-2023/si-los-peces-hablaran-galdos-2023-colorines-encuentra-a-don-benito.webp', ancho: 1500, alto: 1000, pie: 'Colorines encuentra a don Benito', alt: 'Colorines, con su peluca morada, junto a Benito Pérez Galdós con bastón, en la Casa-Museo Pérez Galdós' },
+      { src: '/assets/noticias/galdos-2023/si-los-peces-hablaran-galdos-2023-dona-paciencia-tortugueando.webp', ancho: 1500, alto: 1000, pie: 'doña Paciencia, tortugueando', alt: 'Doña Paciencia, la gran tortuga, entre dos marineras del Regimiento de Rescate' },
+      { src: '/assets/noticias/galdos-2023/si-los-peces-hablaran-galdos-2023-los-escolares-se-sumergieron-en-el-mar.webp', ancho: 1500, alto: 1000, pie: 'los escolares se sumergieron en el mar', alt: 'El alumnado del Colegio San José Dominicas, sentado en el suelo, mira la función ante la pantalla con el fondo del mar' },
+      { src: '/assets/noticias/galdos-2023/si-los-peces-hablaran-galdos-2023-los-peces-espada-al-rescate-del-mar.webp', ancho: 1500, alto: 1000, pie: 'los peces espada, al rescate del mar', alt: 'Dos bailarinas con trajes de rayas y faldas rojas bailan ante una pantalla con el fondo del mar' },
+    ],
+  },
   // Biblioteca Municipal de Teror, Fiestas del Agua, 15 jul 2019 (easystore › EVENTOS SLPH › SLPH_Biblioteca de TEROR_15.06.19,
   // carpeta mal fechada): peces_1, peces_22, peces_29 y peces_37. Portada peces_30. Elegidas el 19 dic 2026.
   'biblioteca-municipal-de-teror': {
