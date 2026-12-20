@@ -273,10 +273,20 @@ const pageDescription =
         }
         // Neu einreihen: ganze Wortfolge zuerst, sonst die ursprüngliche Reihenfolge
         // (entries ist die Build-Reihenfolge, daher stabil über mehrere Suchen).
-        const first = entries.filter((el) => words.length > 1 && (el.dataset.search ?? '').includes(phrase));
-        const rest = entries.filter((el) => !first.includes(el));
+        // Rang: 0 = ganze Wortfolge im Titel, 1 = irgendwo, 2 = sonst,
+        // 3 = „Descubriendo con…" (Porträts, bei einer Suche nach einem
+        // Ereignis das Unwichtigste; Sandra, 20 dic 2026).
+        const rank = (el: HTMLElement) => {
+          const title = normalize(el.querySelector('h3')?.textContent ?? '');
+          if (title.startsWith('descubriendo con')) return 3;
+          if (words.length < 2) return 2;
+          if (title.includes(phrase)) return 0;
+          return (el.dataset.search ?? '').includes(phrase) ? 1 : 2;
+        };
+        const ranked = entries.map((el, i) => ({ el, i, r: rank(el) })).sort((a, b) => a.r - b.r || a.i - b.i);
+        const first = ranked.filter((x) => x.r < 2).map((x) => x.el);
         const list = entries[0]?.parentElement;
-        if (list) for (const el of [...first, ...rest]) list.appendChild(el);
+        if (list) for (const { el } of ranked) list.appendChild(el);
         section.hidden = visible === 0;
         section.dataset.phrase = first.some((el) => !el.hidden) ? '1' : '';
         total += visible;
