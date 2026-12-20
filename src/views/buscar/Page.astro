@@ -256,6 +256,9 @@ const pageDescription =
       // Jedes Wort für sich, in beliebiger Reihenfolge: „feria del libro 2020"
       // soll auch „Feria del Libro de Las Palmas 2020" finden.
       const words = normalize(raw).split(' ').filter(Boolean);
+      // Treffer mit der ganzen Wortfolge zuerst: wer „del musical al cuento"
+      // sucht, soll genau diese Noticia oben sehen, nicht unter acht anderen.
+      const phrase = words.join(' ');
       let total = 0;
 
       for (const { section, entries } of items) {
@@ -266,6 +269,12 @@ const pageDescription =
           el.hidden = !hit;
           if (hit) visible += 1;
         }
+        // Neu einreihen: ganze Wortfolge zuerst, sonst die ursprüngliche Reihenfolge
+        // (entries ist die Build-Reihenfolge, daher stabil über mehrere Suchen).
+        const first = entries.filter((el) => words.length > 1 && (el.dataset.search ?? '').includes(phrase));
+        const rest = entries.filter((el) => !first.includes(el));
+        const list = entries[0]?.parentElement;
+        if (list) for (const el of [...first, ...rest]) list.appendChild(el);
         section.hidden = visible === 0;
         total += visible;
       }
