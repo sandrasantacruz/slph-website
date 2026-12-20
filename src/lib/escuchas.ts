@@ -13,6 +13,11 @@ export type Medio = 'escuchar' | 'ver' | 'leer';
 export type Escucha = { texto: string; href: string; nota?: string; medio?: Medio };
 
 export const ESCUCHAS: Record<string, Escucha[]> = {
+  // Canarias Radio, Roscas y Cotufas 21 feb 2020 (grabación encontrada en SSD MAC el 19 dic 2026). Fragmento min 6:58
+  'roscas-y-cotufas-2020': [
+    { texto: '“¿Y quién es Bubli?”', href: '/audio/roscas-y-cotufas-2020-02-21-fragmento.mp3', nota: 'Un fragmento de 1 min 24 s (minuto 6:58)' },
+    { texto: 'La entrevista completa', href: '/audio/roscas-y-cotufas-2020-02-21.mp3', nota: 'Roscas y Cotufas · con Kiko Barroso, Canarias Radio · 16 min' },
+  ],
   // iVoox La Otra Mañana 2025-07-02, min 11:36-28:23 (encontrada el 4 dic 2026)
   'la-otra-manana-2025-07-02': [
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2025-07-02.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 17 min' },
