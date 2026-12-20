@@ -469,7 +469,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // Fotos de Ethel Bartrán (Drive › SLPH COPIA DRIVE › CUEVA PINTADA_FOTOS ETHEL), elegidas con Sandra el 20 dic 2026.
   'museo-y-parque-arqueologico-cueva-pintada': {
     titulo: 'un recorrido por todo el museo',
-    tras: 'Cueva Pintada entre las olas',
+    tras: '<p class="embed-pie">Cueva Pintada entre las olas',
     credito: 'Fotos: Ethel Bartrán',
     fotos: [
       { src: '/assets/noticias/cueva-pintada-2021/si-los-peces-hablaran-cueva-pintada-2021-escalera-red-basura-img-5673.webp', ancho: 1200, alto: 900, pie: 'bajando entre la basura', alt: 'Familias con mascarilla bajan la escalera del Museo Cueva Pintada bajo una red llena de botellas y plásticos' },
