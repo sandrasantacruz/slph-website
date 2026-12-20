@@ -466,4 +466,16 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       { src: '/assets/noticias/colombia-2021/si-los-peces-hablaran-colombia-2021-conversatorio.webp', ancho: 1180, alto: 340, pie: 'al otro lado de la pantalla, y del océano', alt: 'Videollamada del conversatorio: a la izquierda, el estudio de la Secretaría de Cultura de Santa Marta con el presentador y una niña; a la derecha, Sandra Santa Cruz sonriendo ante el cartel «El mar no se contamina»' },
     ],
   },
+  // Fotos de Ethel Bartrán (Drive › SLPH COPIA DRIVE › CUEVA PINTADA_FOTOS ETHEL), elegidas con Sandra el 20 dic 2026.
+  'museo-y-parque-arqueologico-cueva-pintada': {
+    titulo: 'un recorrido por todo el museo',
+    tras: 'la Cueva Pintada, entre las olas',
+    credito: 'Fotos: Ethel Bartrán',
+    fotos: [
+      { src: '/assets/noticias/cueva-pintada-2021/si-los-peces-hablaran-cueva-pintada-2021-escalera-red-basura-img-5673.webp', ancho: 1200, alto: 900, pie: 'bajando entre la basura', alt: 'Familias con mascarilla bajan la escalera del Museo Cueva Pintada bajo una red llena de botellas y plásticos' },
+      { src: '/assets/noticias/cueva-pintada-2021/si-los-peces-hablaran-cueva-pintada-2021-danza-de-las-aletas-mirador-img-5865.webp', ancho: 1200, alto: 900, pie: 'la Danza de las Aletas, en el mirador', alt: 'Doña Paciencia, la tortuga, y dos bailarines con bañadores de rayas bailan de la mano en el mirador del museo, con luz azul' },
+      { src: '/assets/noticias/cueva-pintada-2021/si-los-peces-hablaran-cueva-pintada-2021-publico-pasarela-img-5841.webp', ancho: 1200, alto: 900, pie: 'rumbo a la cueva', alt: 'Familias con mascarilla recorren la pasarela del Parque Arqueológico Cueva Pintada detrás de un actor que señala hacia el yacimiento' },
+      { src: '/assets/noticias/cueva-pintada-2021/si-los-peces-hablaran-cueva-pintada-2021-pancarta-lema-casas-img-6119.webp', ancho: 1200, alto: 900, pie: 'y el lema, ante las casas', alt: 'Bailarines con peces de colores saludan ante las casas del poblado y la pancarta ¡No a la basura, el mar no se contamina!' },
+    ],
+  },
 };
