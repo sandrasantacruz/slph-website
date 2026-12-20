@@ -247,6 +247,8 @@ const pageDescription =
     const count = root.querySelector<HTMLElement>('[data-search-count]')!;
     const empty = root.querySelector<HTMLElement>('[data-search-empty]')!;
     const sections = [...root.querySelectorAll<HTMLElement>('[data-search-section]')];
+    // Fester Bezugspunkt: das Element direkt vor den Ergebnisbereichen.
+    const marker = sections[0]?.previousElementSibling ?? null;
     const items = sections.map((section) => ({
       section,
       entries: [...section.querySelectorAll<HTMLElement>('[data-search]')],
@@ -276,7 +278,17 @@ const pageDescription =
         const list = entries[0]?.parentElement;
         if (list) for (const el of [...first, ...rest]) list.appendChild(el);
         section.hidden = visible === 0;
+        section.dataset.phrase = first.some((el) => !el.hidden) ? '1' : '';
         total += visible;
+      }
+
+      // Bereich mit Treffern der ganzen Wortfolge nach oben: sonst stehen bei
+      // „del musical al cuento" drei Seiten vor der gesuchten Noticia.
+      const host = sections[0]?.parentElement;
+      if (host) {
+        const ordered = [...sections.filter((s) => s.dataset.phrase), ...sections.filter((s) => !s.dataset.phrase)];
+        let ref = marker ? marker.nextElementSibling : host.firstElementChild;
+        for (const s of ordered) { host.insertBefore(s, ref); ref = s.nextElementSibling; }
       }
 
       const term = raw.trim();
