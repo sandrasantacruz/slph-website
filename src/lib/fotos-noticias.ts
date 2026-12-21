@@ -137,6 +137,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
 
   'tercera-edicion-del-cuento': {
     titulo: 'el cuento y su nuevo compañero',
+    tras: 'la presentación queda aplazada para 2027.',
     fotos: [
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-leyendo-a-su-ritmo.webp', ancho: 1200, alto: 800, pie: 'leyendo a su ritmo', alt: 'Un niño lee la 3.ª edición de Si los peces hablaran… sentado en un sillón de una terraza con cactus' },
       { src: '/assets/noticias/tercera-edicion-del-cuento/si-los-peces-hablaran-tercera-edicion-el-cuento-en-familia.webp', ancho: 1200, alto: 800, pie: 'el cuento, en familia', alt: 'Un padre, su hijo y su hija sonríen en una terraza con cactus; el niño, sentado, enseña la portada de la 3.ª edición de Si los peces hablaran…' },
@@ -202,6 +203,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // no hay más grandes). Elegidas entre las 222 sin repetir las de la web (15 dic 2026, pendiente de aprobar por Sandra).
   'segunda-edicion-del-cuento': [{
     titulo: 'la 2.ª edición, a la orilla',
+    tras: 'sin saber leer todavía.',
     credito: 'Fotos: Ethel Bartrán',
     fotos: [
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-ninguna-especie-merece-vivir-entre-basura-img-5764.webp', ancho: 1440, alto: 1080, pie: 'una llamada a actuar, junto al mar', alt: 'El cuento abierto sobre una roca junto al mar, por la página que dice «Ninguna especie merece vivir entre basura. ¡¡Actúa para evitarlo!!»' },
@@ -211,6 +213,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     ],
   }, {
     titulo: 'donde todo empezó',
+    tras: 'sin saber leer todavía.',
     texto: 'Ni la pandemia nos paró: con mascarilla y todo, el alumnado del Centro de Danza Sandra Santa Cruz, siempre implicado en dar a conocer nuestros mensajes, posó con la segunda edición. ¡Todo un orgullo!',
     fotos: [
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-alumnado-del-centro-promo.webp', ancho: 1440, alto: 1080, pie: 'la 2.ª edición, en manos de grandes aliadas', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz, con mascarilla, sostienen la segunda edición del cuento ante el cartel «A la venta 2.ª edición»' },
