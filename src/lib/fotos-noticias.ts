@@ -211,7 +211,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     ],
   }, {
     titulo: 'donde todo empezó',
-    texto: 'Ni la pandemia nos paró: con mascarilla y todo, el alumnado del Centro de Danza Sandra Santa Cruz, siempre implicado, posó con la segunda edición para darla a conocer. ¡Gracias!',
+    texto: 'Ni la pandemia nos paró: con mascarilla y todo, el alumnado del Centro de Danza Sandra Santa Cruz, siempre implicado en dar a conocer nuestros mensajes, posó con la segunda edición. ¡Todo un orgullo!',
     fotos: [
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-alumnado-del-centro-promo.webp', ancho: 1440, alto: 1080, pie: 'la 2.ª edición, en manos de grandes aliadas', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz, con mascarilla, sostienen la segunda edición del cuento ante el cartel «A la venta 2.ª edición»' },
     ],
