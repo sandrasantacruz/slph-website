@@ -494,7 +494,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     fotos: [
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-lorena-espejos-7839.webp', ancho: 1500, alto: 1000, pie: 'Lorena, con la basura cada vez más cerca', alt: 'Lorena, con el cuento en las manos, entre espejos cargados de basura en el escenario del carnaval' },
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-nos-estamos-ahogando-7857.webp', ancho: 1500, alto: 1000, pie: 'nos estamos ahogando…', alt: 'Una pareja de la Compañía Sandra Santa Cruz baila “Arrecife” con una pelota de fitball' },
-      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-oxigeno-7905.webp', ancho: 1500, alto: 1000, pie: 'el oxígeno, en movimiento', alt: 'Las pelotas de fitball vuelan sobre el escenario mientras bailan “Arrecife”, con la pancarta detrás' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-oxigeno-7905.webp', ancho: 1500, alto: 1000, pie: 'pelotas que representan el oxígeno', alt: 'Las pelotas de fitball vuelan sobre el escenario mientras bailan “Arrecife”, con la pancarta detrás' },
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-lema-7884.webp', ancho: 1500, alto: 1000, pie: 'el mar no se contamina', alt: 'La pancarta “¡No a la basura, el mar no se contamina!” en el escenario de la Gala Infantil' },
     ],
   }, {
