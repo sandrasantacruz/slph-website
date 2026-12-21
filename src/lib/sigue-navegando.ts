@@ -44,6 +44,8 @@ const POR_NOTICIA: Record<string, [Destino, Destino]> = {
   // 2.ª edición y realidad aumentada
   'rtv-canarias': [D.medios, D.ra],
   'radio-aguimes-la-mirilla-2022': [D.medios, D.ra],
+  // 2.ª edición: el tráiler y la historia, en Lee un fragmento (Sandra, 21 dic 2026)
+  'segunda-edicion-del-cuento': [D.autora, D.fragmento],
   // presentación del cuento
   'poema-del-mar': [D.cuento, D.ilustrador],
   'si-los-peces-hablaran-de-musical-a-cuento': [D.galeriaEsp, D.ilustrador],
