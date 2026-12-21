@@ -203,7 +203,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
   // no hay más grandes). Elegidas entre las 222 sin repetir las de la web (15 dic 2026, pendiente de aprobar por Sandra).
   'segunda-edicion-del-cuento': [{
     titulo: 'la 2.ª edición, a la orilla',
-    tras: 'sin saber leer todavía.',
+    tras: 'No es una idea. Es una inquietud real',
     credito: 'Fotos: Ethel Bartrán',
     fotos: [
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-ninguna-especie-merece-vivir-entre-basura-img-5764.webp', ancho: 1440, alto: 1080, pie: 'una llamada a actuar, junto al mar', alt: 'El cuento abierto sobre una roca junto al mar, por la página que dice «Ninguna especie merece vivir entre basura. ¡¡Actúa para evitarlo!!»' },
