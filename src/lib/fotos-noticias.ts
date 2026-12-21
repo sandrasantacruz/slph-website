@@ -204,17 +204,16 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     titulo: 'la 2.ª edición, a la orilla',
     credito: 'Fotos: Ethel Bartrán',
     fotos: [
-      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-entre-caballitos-de-mar-img-5334.webp', ancho: 1440, alto: 1080, pie: 'chapoteando entre caballitos de mar', alt: 'Los pies de un bebé sobre una página del cuento con caballitos de mar' },
-      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-su-lector-mas-pequeno-img-5535.webp', ancho: 1440, alto: 1080, pie: 'su lector más pequeño', alt: 'Un bebé tumbado en la arena sonríe ante el cuento abierto' },
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-ninguna-especie-merece-vivir-entre-basura-img-5764.webp', ancho: 1440, alto: 1080, pie: 'ninguna especie merece vivir entre basura', alt: 'El cuento abierto sobre una roca junto al mar, por la página que dice «Ninguna especie merece vivir entre basura. ¡¡Actúa para evitarlo!!»' },
+      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-su-lector-mas-pequeno-img-5535.webp', ancho: 1440, alto: 1080, pie: 'Noah, su lector más pequeño', alt: 'Noah, un bebé tumbado en la arena sonríe ante el cuento abierto' },
+      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-entre-caballitos-de-mar-img-5334.webp', ancho: 1440, alto: 1080, pie: 'chapoteando entre caballitos de mar', alt: 'Los pies de un bebé sobre una página del cuento con caballitos de mar' },
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-el-cuento-junto-al-mar-img-5788.webp', ancho: 1440, alto: 1080, pie: 'el cuento, junto al mar', alt: 'La segunda edición del cuento apoyada en una roca, con la espuma de las olas al lado' },
     ],
   }, {
-    titulo: 'en casa',
-    texto: 'Y gracias al alumnado del Centro de Danza Sandra Santa Cruz, siempre implicado, que posó con la segunda edición para darla a conocer.',
-    grande: true,
+    titulo: 'donde todo empezó',
+    texto: 'Ni la pandemia nos paró: con mascarilla y todo, el alumnado del Centro de Danza Sandra Santa Cruz, siempre implicado, posó con la segunda edición para darla a conocer. ¡Gracias!',
     fotos: [
-      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-alumnado-del-centro-promo.webp', ancho: 1440, alto: 1080, pie: 'la 2.ª edición, en manos del alumnado', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz, con mascarilla, sostienen la segunda edición del cuento ante el cartel «A la venta 2.ª edición»' },
+      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-alumnado-del-centro-promo.webp', ancho: 1440, alto: 1080, pie: 'la 2.ª edición, en manos de grandes aliadas', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz, con mascarilla, sostienen la segunda edición del cuento ante el cartel «A la venta 2.ª edición»' },
     ],
   }],
   'poema-del-mar': [{
