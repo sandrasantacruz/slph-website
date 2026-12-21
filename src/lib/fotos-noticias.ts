@@ -494,7 +494,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     fotos: [
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-lorena-espejos-basura-7839.webp', ancho: 1500, alto: 1000, pie: 'Lorena, con la basura cada vez más cerca', alt: 'Lorena, con el cuento en las manos, entre espejos cargados de basura en el escenario del carnaval' },
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-nos-estamos-ahogando-7857.webp', ancho: 1500, alto: 1000, pie: 'la contaminación no nos deja respirar', alt: 'Una pareja de la Compañía Sandra Santa Cruz baila “Arrecife” con una pelota de fitball' },
-      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-alumnado-peces-lorena-entera-7835.webp', ancho: 1440, alto: 1080, pie: 'aún estamos a tiempo', alt: 'Lorena y el alumnado del Centro de Danza Sandra Santa Cruz, con sus peces de colores, en el escenario del carnaval; en la pantalla, una niña lee el cuento junto al mar' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-alumnado-peces-lorena-entera-7835.webp', ancho: 1440, alto: 1080, pie: 'el futuro del mar, en sus manos', alt: 'Lorena y el alumnado del Centro de Danza Sandra Santa Cruz, con sus peces de colores, en el escenario del carnaval; en la pantalla, una niña lee el cuento junto al mar' },
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-lema-recorte-7884.webp', ancho: 1440, alto: 1080, pie: 'el mar no se contamina', alt: 'La pancarta “¡No a la basura, el mar no se contamina!” en el escenario de la Gala Infantil' },
     ],
   }, {
