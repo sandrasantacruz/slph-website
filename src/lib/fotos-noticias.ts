@@ -478,4 +478,32 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       { src: '/assets/noticias/cueva-pintada-2021/si-los-peces-hablaran-cueva-pintada-2021-pancarta-lema-casas-img-6119.webp', ancho: 1200, alto: 900, pie: 'y el lema, ante las casas', alt: 'Bailarines con peces de colores saludan ante las casas del poblado y la pancarta ¡No a la basura, el mar no se contamina!' },
     ],
   },
+  // Gala Infantil del Carnaval de Las Palmas de Gran Canaria, 16 feb 2020. Fotos de Ethel (easystore › EVENTOS SLPH › VARIOS CARNAVAL ›
+  // Fotos CARNAVAL LP 2020_Ethel), elegidas con Sandra el 20 dic 2026; la de Melani García es de WhatsApp (IMG-20200216-WA0092, recortada).
+  'carnaval-de-las-palmas-de-g-c': [{
+    titulo: 'el escenario del carnaval',
+    tras: '<p class="embed-pie">una realidad hecha cuento',
+    texto: 'Un escenario de cuento, con nuestro logo en la pantalla gigante: así empezaba la Gala Infantil.',
+    fotos: [
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-pantalla-7803.webp', ancho: 1500, alto: 1000, pie: 'nuestro mensaje, ante unas 4.000 personas', alt: 'Escenario de la Gala Infantil del Carnaval de Las Palmas de Gran Canaria 2020 en el Parque Santa Catalina, con el logo de Si los peces hablaran en la pantalla gigante' },
+    ],
+  }, {
+    titulo: 'el mar, sobre el escenario',
+    tras: '<p class="embed-pie">una realidad hecha cuento',
+    credito: 'Fotos: Ethel Bartrán',
+    fotos: [
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-lorena-espejos-7839.webp', ancho: 1500, alto: 1000, pie: 'Lorena, con la basura cada vez más cerca', alt: 'Lorena, con el cuento en las manos, entre espejos cargados de basura en el escenario del carnaval' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-nos-estamos-ahogando-7857.webp', ancho: 1500, alto: 1000, pie: 'nos estamos ahogando…', alt: 'Una pareja de la Compañía Sandra Santa Cruz baila “Arrecife” con una pelota de fitball' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-oxigeno-7905.webp', ancho: 1500, alto: 1000, pie: 'el oxígeno, en movimiento', alt: 'Las pelotas de fitball vuelan sobre el escenario mientras bailan “Arrecife”, con la pancarta detrás' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-lema-7884.webp', ancho: 1500, alto: 1000, pie: 'el mar no se contamina', alt: 'La pancarta “¡No a la basura, el mar no se contamina!” en el escenario de la Gala Infantil' },
+    ],
+  }, {
+    titulo: 'tras el telón',
+    tras: 'Y se quedó encantada con nuestro cuento.',
+    texto: 'Entre bambalinas, todo el elenco con Melani García y Sandra.',
+    grande: true,
+    fotos: [
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-melani-garcia-img-0092.webp', ancho: 1440, alto: 1080, pie: 'Melani, entre nuestros peces', alt: 'Entre bambalinas, el alumnado del Centro con sus peces de colores, la Compañía Sandra Santa Cruz, Lorena, Sandra Santa Cruz y la cantante Melani García, de falda roja' },
+    ],
+  }],
 };

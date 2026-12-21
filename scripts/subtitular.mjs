@@ -34,7 +34,8 @@ for (let i=0;i<cues.length-1;i++) if (cues[i+1].a - cues[i].z < 1.2) cues[i].z =
 const bloques=[]; for (const c of cues) { const l=bloques[bloques.length-1]; if (l && c.a - l.z < 0.01) l.z=c.z; else bloques.push({a:c.a,z:c.z}); }
 const dir = fs.mkdtempSync(path.join(os.tmpdir(),'subs-')); const ins=[];
 for (const [i,c] of cues.entries()) {
-  const esc=c.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  // ==texto== → en color arena intenso (#e8b755; el claro no se distingue del blanco), para resaltar un trozo nuestro
+  const esc=c.text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/==(.+?)==/g,'<span foreground="#e8b755">$1</span>');
   const txt = await sharp({ text:{ text:`<span foreground="white">${esc}</span>`, font:`Varela Round ${fs_}`, fontfile:FONT, rgba:true, dpi:72 } }).png().toBuffer();
   const m = await sharp(txt).metadata();
   const bw=W-BX-BXR, band=Buffer.from(`<svg width="${bw}" height="${BH}"><rect width="${bw}" height="${BH}" fill-opacity="0"/></svg>`);
