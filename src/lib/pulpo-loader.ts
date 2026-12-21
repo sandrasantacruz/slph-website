@@ -220,7 +220,9 @@ function resolveInlineImages(
  * wegen eines angehängten Kommas als nackte URL stehen.
  */
 const LINK_PARAGRAPH_RE =
-  /<p>\s*<a\b([^>]*)>.*?<\/a>\s*[.,;:]?\s*(?:<br\s*\/?>)?\s*<\/p>/gi;
+  // Der Linktext darf weder ein weiteres <a> noch ein Absatzende enthalten: sonst reicht ein
+  // Absatz, der mit einem Link *beginnt*, bis zum nächsten Link-Absatz (3.ª edición, 21 dic 2026).
+  /<p>\s*<a\b([^>]*)>(?:(?!<\/?p\b|<a\b)[\s\S])*?<\/a>\s*[.,;:]?\s*(?:<br\s*\/?>)?\s*<\/p>/gi;
 
 /** `reel`, `p` (Foto/Video-Post) und `tv` lassen sich einbetten. */
 const IG_RE =
