@@ -207,7 +207,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-ninguna-especie-merece-vivir-entre-basura-img-5764.webp', ancho: 1440, alto: 1080, pie: 'una llamada a actuar, junto al mar', alt: 'El cuento abierto sobre una roca junto al mar, por la página que dice «Ninguna especie merece vivir entre basura. ¡¡Actúa para evitarlo!!»' },
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-su-lector-mas-pequeno-img-5535.webp', ancho: 1440, alto: 1080, pie: 'Noah, su lector más pequeño', alt: 'Noah, un bebé tumbado en la arena sonríe ante el cuento abierto' },
       { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-entre-caballitos-de-mar-img-5334.webp', ancho: 1440, alto: 1080, pie: 'Bubli, a sus pies', alt: 'Los pies de un bebé sobre la página del cuento en la que aparece Bubli, el caballito de mar' },
-      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-el-cuento-junto-al-mar-img-5788.webp', ancho: 1440, alto: 1080, pie: 'el cuento, junto al mar', alt: 'La segunda edición del cuento apoyada en una roca, con la espuma de las olas al lado' },
+      { src: '/assets/noticias/segunda-edicion-del-cuento/si-los-peces-hablaran-segunda-edicion-el-cuento-junto-al-mar-img-5788.webp', ancho: 1440, alto: 1080, pie: 'nuestro cuento, junto al mar', alt: 'La segunda edición del cuento apoyada en una roca, con la espuma de las olas al lado' },
     ],
   }, {
     titulo: 'donde todo empezó',
