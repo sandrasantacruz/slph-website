@@ -259,7 +259,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     {
       titulo: 'Jesús Arencibia, en buena compañía',
       tras: 'todos los días serían el Día de los Océanos',
-      texto: 'El espacio lleva el nombre del pintor y muralista de Tamaraceite, y su busto quiso posar con nuestro cuento.',
+      texto: 'El espacio lleva el nombre del pintor y muralista de Tamaraceite, y su busto no quiso perderse la foto con nuestro cuento.',
       fotos: [
         { src: '/assets/noticias/jesus-arencibia-2026/si-los-peces-hablaran-busto-jesus-arencibia.webp', ancho: 1200, alto: 900, pie: 'bronce de José de Armas Medina, 1982', alt: 'Busto de bronce de Jesús Arencibia, obra de José de Armas Medina (1982), junto al cuento Si los peces hablaran…' },
       ],
