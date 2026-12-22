@@ -43,15 +43,15 @@ const collectionPage = {
     "Eventos, encuentros y notas de prensa del proyecto Si los peces hablaran.",
   isPartOf: { "@id": `${SITE_URL}/#website` },
   about: { "@id": `${SITE_URL}/#organization` },
+  // Nur Verweise auf die Detailseiten: die vollständigen Event-Daten (mit Ort)
+  // stehen dort. Ein "Event" ohne "location" hier wertet Google als ungültig.
   hasPart: delAnio.slice(0, 20).map((it) => ({
-    "@type": it.data.kind === "event" ? "Event" : "NewsArticle",
+    "@type": "WebPage",
     name: it.data.title,
     url: absoluteUrl(postPath(it)),
     ...(it.data.publishedAt
       ? { datePublished: it.data.publishedAt.toISOString() }
       : {}),
-    ...(it.data.startsAt ? { startDate: it.data.startsAt.toISOString() } : {}),
-    ...(it.data.endsAt ? { endDate: it.data.endsAt.toISOString() } : {}),
     ...(it.data.teaser ? { description: it.data.teaser } : {}),
   })),
 };
