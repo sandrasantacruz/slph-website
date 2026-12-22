@@ -263,8 +263,9 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     fotos: [
       { src: '/assets/noticias/jesus-arencibia-2026/2-mar-de-plastico.webp', ancho: 1200, alto: 800, pie: 'un mar de plástico', alt: 'Una larga tela blanca de plástico ondula por el escenario junto a un personaje de peluca morada y un muñeco azul sobre una pila de libros' },
       { src: '/assets/noticias/jesus-arencibia-2026/3-liberando-a-dona-paciencia.webp', ancho: 1200, alto: 800, pie: 'liberando a doña Paciencia del plástico', alt: 'Un bañista con traje de rayas rojas le quita una bolsa de plástico a doña Paciencia, la tortuga, ante un arrecife de coral proyectado' },
-      { src: '/assets/noticias/jesus-arencibia-2026/5-alumnado-centro.webp', ancho: 1200, alto: 800, pie: 'el alumnado del Centro de Danza', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz posan en el photocall con los personajes de Si los peces hablaran…, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
-      { src: '/assets/noticias/jesus-arencibia-2026/6-noa.webp', ancho: 1200, alto: 800, pie: 'Noa, nuestra pequeña Betta', alt: 'Noa y su familia posan en el photocall con los personajes de Si los peces hablaran…, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
+      { src: '/assets/noticias/jesus-arencibia-2026/5-alumnado-centro.webp', ancho: 1200, alto: 800, pie: 'el Centro de Danza, una vez más', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz posan en el photocall con los personajes de Si los peces hablaran…, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
+      // La de Noa sale ya en muchas noticias: aquí, el abrazo de doña Paciencia (Sandra, 22 dic 2026; el niño y su madre son espectadores).
+      { src: '/assets/noticias/jesus-arencibia-2026/si-los-peces-hablaran-dona-paciencia-abrazo-img-1639.webp', ancho: 1200, alto: 800, pie: 'el abrazo de doña Paciencia', alt: 'Doña Paciencia, la tortuga, abraza a un niño en el photocall, junto a su madre, Bella Azul y Gotita Saltarina con su marioneta' },
     ],
   },
   // Foto de Drive (TOBÍAS › Doña Paciencia › para Noticias). Sandra tiene la autorización del alumnado
