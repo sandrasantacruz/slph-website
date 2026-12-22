@@ -254,20 +254,32 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     ],
   },
   // Fotos del espectáculo (Descargas › «FOTOS SLPH- DMO 2026_ JESÚS ARENCIBIA»). Solo escenario, sin público (6 dic 2026).
-  'dia-mundial-de-los-oceanos-2026': {
+  'dia-mundial-de-los-oceanos-2026': [
+    // El busto era la portada; pasa aquí, tras la introducción (Sandra, 22 dic 2026). Jesús Arencibia (1911-1993), pintor y muralista de Tamaraceite (RTVC, LPA Cultura).
+    {
+      titulo: 'Jesús Arencibia, en buena compañía',
+      tras: 'todos los días serían el Día de los Océanos',
+      texto: 'El espacio lleva el nombre del pintor y muralista de Tamaraceite, y su busto quiso posar con nuestro cuento.',
+      fotos: [
+        { src: '/assets/noticias/jesus-arencibia-2026/si-los-peces-hablaran-busto-jesus-arencibia.webp', ancho: 1200, alto: 900, pie: 'bronce de José de Armas Medina, 1982', alt: 'Busto de bronce de Jesús Arencibia, obra de José de Armas Medina (1982), junto al cuento Si los peces hablaran…' },
+      ],
+    },
+    {
     titulo: 'el océano entró en escena… y salió a saludar',
     tras: 'aprendiendo a cuidar tu propio futuro',
     credito: 'Fotos del escenario: LPA Cultura (Ayuntamiento de Las Palmas de Gran Canaria) · Photocall: Si los peces hablaran…',
     // Arriba, el escenario (fotos de LPA Cultura); abajo, el photocall (tarjeta de la cámara de Sandra). Hay autorización
     // del alumnado del Centro y de Marta, la madre de Noa (6-7 dic 2026).
     fotos: [
-      { src: '/assets/noticias/jesus-arencibia-2026/2-mar-de-plastico.webp', ancho: 1200, alto: 800, pie: 'un mar de plástico', alt: 'Una larga tela blanca de plástico ondula por el escenario junto a un personaje de peluca morada y un muñeco azul sobre una pila de libros' },
+      // La ola pasa a ser la portada de la noticia (Sandra, 22 dic 2026); en su lugar, la medusa de LPA Cultura (foto 02).
+      { src: '/assets/noticias/jesus-arencibia-2026/si-los-peces-hablaran-medusa-suelo-lpa-02.webp', ancho: 1200, alto: 800, pie: '¿medusa o bolsa de plástico?', alt: 'Una bailarina vestida de medusa, con el paraguas de flecos, se apoya en el suelo del escenario ante el mar proyectado' },
       { src: '/assets/noticias/jesus-arencibia-2026/3-liberando-a-dona-paciencia.webp', ancho: 1200, alto: 800, pie: 'liberando a doña Paciencia del plástico', alt: 'Un bañista con traje de rayas rojas le quita una bolsa de plástico a doña Paciencia, la tortuga, ante un arrecife de coral proyectado' },
       { src: '/assets/noticias/jesus-arencibia-2026/5-alumnado-centro.webp', ancho: 1200, alto: 800, pie: 'el Centro de Danza, una vez más', alt: 'Alumnas del Centro de Danza Sandra Santa Cruz posan en el photocall con los personajes de Si los peces hablaran…, ante la pancarta «¡No a la basura, el mar no se contamina!»' },
       // La de Noa sale ya en muchas noticias: aquí, el abrazo de doña Paciencia (Sandra, 22 dic 2026; el niño y su madre son espectadores).
       { src: '/assets/noticias/jesus-arencibia-2026/si-los-peces-hablaran-dona-paciencia-abrazo-img-1639.webp', ancho: 1200, alto: 800, pie: 'el abrazo de doña Paciencia', alt: 'Doña Paciencia, la tortuga, abraza a un niño en el photocall, junto a su madre, Bella Azul y Gotita Saltarina con su marioneta' },
     ],
-  },
+    },
+  ],
   // Foto de Drive (TOBÍAS › Doña Paciencia › para Noticias). Sandra tiene la autorización del alumnado
   // (6 dic 2026). Sandra buscará más fotos de 2018.
   'arucas-y-el-mar-2018': {
