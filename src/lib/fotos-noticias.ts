@@ -504,7 +504,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     tras: '<p class="embed-pie">una realidad hecha cuento',
     texto: 'Un escenario de cuento, con nuestro logo en la pantalla gigante: así empezaba la Gala Infantil.',
     fotos: [
-      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-pantalla-7803.webp', ancho: 1500, alto: 1000, pie: 'nuestro mensaje, ante unas 4.000 personas', alt: 'Escenario de la Gala Infantil del Carnaval de Las Palmas de Gran Canaria 2020 en el Parque Santa Catalina, con el logo de Si los peces hablaran en la pantalla gigante' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-pantalla-7803.webp', ancho: 1500, alto: 1000, pie: 'nuestro mensaje, a lo grande', alt: 'Escenario de la Gala Infantil del Carnaval de Las Palmas de Gran Canaria 2020 en el Parque Santa Catalina, con el logo de Si los peces hablaran en la pantalla gigante' },
     ],
   }, {
     titulo: 'el mar, sobre el escenario',
