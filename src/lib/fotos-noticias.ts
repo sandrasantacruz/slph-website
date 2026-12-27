@@ -380,10 +380,10 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     tras: 'Seis días después, la experiencia se repetía',
     fotos: [
       // Foto de Macu (14 dic 2018), mejor que la anterior tomada de lejos (Sandra, 6 dic 2026).
-      { src: '/assets/noticias/mogan-2018/0-bella-azul-escenario-macu.webp', ancho: 1200, alto: 900, pie: 'Bella Azul abre la función', alt: 'Bella Azul, con los brazos abiertos, en el escenario de la carpa de Arguineguín, ante la pantalla de Si los peces hablaran…, la tortuga, el delfín y el cartel, con los escolares sentados de espaldas' },
-      { src: '/assets/noticias/mogan-2018/1-aplausos.webp', ancho: 1024, alto: 768, pie: '150 escolares, todo aplausos', alt: 'Escolares del CEIP Playa de Arguineguín aplauden sentados en sus sillas durante la función' },
-      { src: '/assets/noticias/mogan-2018/2-bella-azul-macu-paciencia-centrada.webp', ancho: 1024, alto: 768, pie: 'Bella Azul, Macu García y doña Paciencia', alt: 'Bella Azul, Macu García Expósito, vicedirectora del CEIP Playa de Arguineguín, y doña Paciencia junto al cartel de Si los peces hablaran…' },
-      { src: '/assets/noticias/mogan-2018/3-conga.webp', ancho: 1024, alto: 768, pie: 'y al final, ¡a bailar!', alt: 'Doña Paciencia, Bella Azul y el alumnado bailan en fila, en conga, delante del escenario de Arguineguín' },
+      { src: '/assets/noticias/mogan-2018/0-bella-azul-escenario-macu.webp', ancho: 1200, alto: 800, pie: 'Bella Azul abre la función', alt: 'Bella Azul, con los brazos abiertos, en el escenario de la carpa de Arguineguín, ante la pantalla de Si los peces hablaran…, la tortuga, el delfín y el cartel, con los escolares sentados de espaldas' },
+      { src: '/assets/noticias/mogan-2018/1-aplausos.webp', ancho: 1024, alto: 683, pie: '150 escolares, todo aplausos', alt: 'Escolares del CEIP Playa de Arguineguín aplauden sentados en sus sillas durante la función' },
+      { src: '/assets/noticias/mogan-2018/2-bella-azul-macu-paciencia-centrada.webp', ancho: 1024, alto: 683, pie: 'Bella Azul, Macu García y doña Paciencia', alt: 'Bella Azul, Macu García Expósito, vicedirectora del CEIP Playa de Arguineguín, y doña Paciencia junto al cartel de Si los peces hablaran…' },
+      { src: '/assets/noticias/mogan-2018/3-conga.webp', ancho: 1024, alto: 683, pie: 'y al final, ¡a bailar!', alt: 'Doña Paciencia, Bella Azul y el alumnado bailan en fila, en conga, delante del escenario de Arguineguín' },
     ],
   },
   // Fotos de Drive («Eventos_Biblioteca de Arucas…», cámara: 20 dic 2018). Escolares solo de espaldas.
@@ -526,8 +526,8 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     fotos: [
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-lorena-espejos-basura-7839.webp', ancho: 1500, alto: 1000, pie: 'Lorena, con la basura cada vez más cerca', alt: 'Lorena, con el cuento en las manos, entre espejos cargados de basura en el escenario del carnaval' },
       { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-nos-estamos-ahogando-7857.webp', ancho: 1500, alto: 1000, pie: 'la contaminación no nos deja respirar', alt: 'Una pareja de la Compañía Sandra Santa Cruz baila “Arrecife” con una pelota de fitball' },
-      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-alumnado-peces-lorena-entera-7835.webp', ancho: 1440, alto: 1080, pie: 'el reloj corre: ¡hay que actuar!', alt: 'Lorena y el alumnado del Centro de Danza Sandra Santa Cruz, con sus peces de colores, en el escenario del carnaval; en la pantalla, una niña lee el cuento junto al mar' },
-      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-todos-a-una-cerca-img-7874.webp', ancho: 1440, alto: 1080, pie: 'todos a una, por el mar', alt: 'Final de la actuación: la pancarta “¡No a la basura, el mar no se contamina!”, las niñas con sus peces y un bailarín saltando con una pelota azul' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-alumnado-peces-lorena-entera-7835.webp', ancho: 1500, alto: 1000, pie: 'el reloj corre: ¡hay que actuar!', alt: 'Lorena y el alumnado del Centro de Danza Sandra Santa Cruz, con sus peces de colores, en el escenario del carnaval; en la pantalla, una niña lee el cuento junto al mar' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-todos-a-una-cerca-img-7874.webp', ancho: 1500, alto: 1000, pie: 'todos a una, por el mar', alt: 'Final de la actuación: la pancarta “¡No a la basura, el mar no se contamina!”, las niñas con sus peces y un bailarín saltando con una pelota azul' },
     ],
   }, {
     titulo: 'tras el telón',
@@ -535,7 +535,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
     texto: 'Entre bambalinas, todo el elenco con Melani García y Sandra.',
     grande: true,
     fotos: [
-      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-melani-garcia-img-0092.webp', ancho: 1440, alto: 1080, pie: 'Melani, entre nuestros peces', alt: 'Entre bambalinas, el alumnado del Centro con sus peces de colores, la Compañía Sandra Santa Cruz, Lorena, Sandra Santa Cruz y la cantante Melani García, de falda roja' },
+      { src: '/assets/noticias/carnaval-2020/si-los-peces-hablaran-carnaval-2020-melani-garcia-img-0092.webp', ancho: 1500, alto: 1000, pie: 'Melani, entre nuestros peces', alt: 'Entre bambalinas, el alumnado del Centro con sus peces de colores, la Compañía Sandra Santa Cruz, Lorena, Sandra Santa Cruz y la cantante Melani García, de falda roja' },
     ],
   }],
 };
