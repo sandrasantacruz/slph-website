@@ -35,7 +35,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
         { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-pequenitas.webp', ancho: 1500, alto: 900, pie: 'las más pequeñitas, en escena', alt: 'Niñas pequeñas con tutú rosa y diadema bailan en el Arrecife de Colores' },
         { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-dona-paciencia.webp', ancho: 1500, alto: 900, pie: 'doña Paciencia, por primera vez', alt: 'Doña Paciencia, la gran tortuga, junto a una de las más pequeñas' },
         { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-banistas.webp', ancho: 1500, alto: 900, pie: 'los bañistas, con aletas', alt: 'Los bañistas de la Danza de las Aletas, con bañadores de rayas, levantan a una compañera' },
-        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-lema.webp', ancho: 1500, alto: 900, pie: 'y el lema, bien alto', alt: 'Bailarinas sostienen la pancarta “¡No a la basura, el mar no se contamina!”' },
+        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-lema.webp', ancho: 1218, alto: 730, pie: 'y el lema, bien alto', alt: 'Bailarinas sostienen la pancarta “¡No a la basura, el mar no se contamina!”' },
       ],
     },
   ],
