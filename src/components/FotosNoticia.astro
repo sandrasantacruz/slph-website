@@ -3,8 +3,10 @@ import type { GaleriaNoticia } from '../lib/fotos-noticias';
 interface Props { galeria: GaleriaNoticia }
 const { galeria } = Astro.props;
 // Polaroids como en Programa y Galería: marco claro, pie manuscrito y un leve giro alterno.
-// Las fotos apaisadas se muestran apaisadas (4:3), no recortadas en vertical (Sandra, 6 dic 2026: Alisios).
-// En el bloque con texto, una foto vertical (el cartel del estreno 2016) va entera, sin recortar.
+// Cada foto se muestra EN SU PROPORCIÓN REAL (aspect-ratio = ancho/alto), nunca recortada:
+// las apaisadas 3:2 enseñan los pies de las bailarinas; las verticales (cartel estreno 2016) van
+// enteras. Antes se metían en buckets fijos (4:3 / 16:10) con object-cover y eso cortaba arriba y
+// abajo las de 3:2 (Sandra, 28 dic 2026: fotos de baile, nunca cortar los pies).
 const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
 ---
 
@@ -34,7 +36,8 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
           alt={galeria.fotos[0].alt}
           width={galeria.fotos[0].ancho}
           height={galeria.fotos[0].alto}
-          class:list={['w-full object-cover', galeria.fotos[0].alto > galeria.fotos[0].ancho ? 'h-auto' : 'aspect-[4/3]']}
+          class="w-full object-cover"
+          style={`aspect-ratio:${galeria.fotos[0].ancho}/${galeria.fotos[0].alto}`}
           loading="lazy"
           decoding="async"
         />
@@ -51,7 +54,8 @@ const giros = ['tilt-l2', 'tilt-r1', 'tilt-r2', 'tilt-l1'];
           alt={f.alt}
           width={f.ancho}
           height={f.alto}
-          class:list={['w-full object-cover', f.ancho > f.alto * 1.45 ? 'aspect-[16/10]' : f.ancho > f.alto * 1.2 ? 'aspect-[4/3]' : 'aspect-[4/5]']}
+          class="w-full object-cover"
+          style={`aspect-ratio:${f.ancho}/${f.alto}`}
           loading="lazy"
           decoding="async"
         />
