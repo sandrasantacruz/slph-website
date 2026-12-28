@@ -20,7 +20,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       titulo: 'así lo anunciamos',
       tras: 'Esa noche nació todo lo que hoy es SLPH',
       texto: 'En nuestro cartel, unos peces perplejos miraban una rueda atravesada por un tridente que flotaba entre la contaminación: así empezaba a contarse lo que pasaba en el fondo del mar, en un musical que nadie había visto antes.',
-      fotos: [{ src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-cartel.webp', ancho: 842, alto: 1191, pie: '¿qué hace una rueda en el mar?', alt: 'Cartel del musical “Si los peces hablaran…”, estrenado el 14 de julio de 2016 en el Teatro CICCA: peces de colores miran sorprendidos una rueda atravesada por un tridente que flota entre la contaminación' }],
+      fotos: [{ src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-cartel.webp', ancho: 842, alto: 1191, pie: 'nuestro primer cartel', alt: 'Cartel del musical “Si los peces hablaran…”, estrenado el 14 de julio de 2016 en el Teatro CICCA: peces de colores miran sorprendidos una rueda atravesada por un tridente que flota entre la contaminación' }],
     },
     {
       titulo: 'seis personajes, una sola voz',
@@ -32,10 +32,10 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       titulo: 'la noche del estreno',
       tras: 'el público los había escuchado',
       fotos: [
-        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-pequenitas.webp', ancho: 1500, alto: 1000, pie: 'las más pequeñitas, en escena', alt: 'Niñas pequeñas con tutú rosa y diadema bailan en el Arrecife de Colores' },
-        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-dona-paciencia.webp', ancho: 1500, alto: 1000, pie: 'doña Paciencia, por primera vez', alt: 'Doña Paciencia, la gran tortuga, junto a una de las más pequeñas' },
-        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-banistas.webp', ancho: 1500, alto: 1000, pie: 'los bañistas, con aletas', alt: 'Los bañistas de la Danza de las Aletas, con bañadores de rayas, levantan a una compañera' },
-        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-lema.webp', ancho: 1500, alto: 1000, pie: 'y el lema, bien alto', alt: 'Bailarinas sostienen la pancarta “¡No a la basura, el mar no se contamina!”' },
+        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-pequenitas.webp', ancho: 1500, alto: 900, pie: 'las más pequeñitas, en escena', alt: 'Niñas pequeñas con tutú rosa y diadema bailan en el Arrecife de Colores' },
+        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-dona-paciencia.webp', ancho: 1500, alto: 900, pie: 'doña Paciencia, por primera vez', alt: 'Doña Paciencia, la gran tortuga, junto a una de las más pequeñas' },
+        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-banistas.webp', ancho: 1500, alto: 900, pie: 'los bañistas, con aletas', alt: 'Los bañistas de la Danza de las Aletas, con bañadores de rayas, levantan a una compañera' },
+        { src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-lema.webp', ancho: 1500, alto: 900, pie: 'y el lema, bien alto', alt: 'Bailarinas sostienen la pancarta “¡No a la basura, el mar no se contamina!”' },
       ],
     },
   ],
