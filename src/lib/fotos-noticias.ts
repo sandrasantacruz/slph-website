@@ -26,7 +26,7 @@ export const FOTOS_NOTICIAS: Record<string, GaleriaNoticia | GaleriaNoticia[]> =
       titulo: 'seis personajes, una sola voz',
       tras: 'nadaron por primera vez sobre un escenario',
       texto: 'Lili Quintana, sin salir a escena, dio vida con su voz a seis personajes. Al final subió al escenario, cómo no, para celebrarlo con nosotros.',
-      fotos: [{ src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-lili-quintana-saludo.webp', ancho: 1200, alto: 800, pie: 'Lili Quintana, con parte del elenco', alt: 'Saludo final en el escenario del CICCA: parte del elenco con su vestuario y Lili Quintana con un vestido de flores, junto a Bella Azul' }],
+      fotos: [{ src: '/assets/noticias/estreno-2016/si-los-peces-hablaran-estreno-2016-lili-quintana-saludo.webp', ancho: 1500, alto: 945, pie: 'Lili Quintana, con parte del elenco', alt: 'Saludo final en el escenario del CICCA: parte del elenco con su vestuario y Lili Quintana con un vestido de flores, junto a Bella Azul' }],
     },
     {
       titulo: 'la noche del estreno',
