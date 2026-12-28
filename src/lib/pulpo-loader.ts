@@ -308,6 +308,11 @@ function youtubeFigure(url: string): string | null {
   );
 }
 
+/** Las páginas terminan en «/» (`trailingSlash` en astro.config.mjs); los archivos («/audio/x.mp3»), no. */
+function withTrailingSlashOnPagePath(url: string): string {
+  return url.replace(/^([^?#.]*[^?#./])(?=[?#]|$)/, '$1/');
+}
+
 /**
  * Enlaces a la propia web (1 dic 2026): pulpo borra los relativos («/noticias/…»), así que
  * en el CMS se escriben con la dirección completa. Aquí vuelven a ser internos: sin
@@ -320,7 +325,7 @@ function internalLinks(html: string): string {
       .replace(/\s(target|rel)="[^"]*"/gi, '')
       .replace(/\s+/g, ' ')
       .trim();
-    return `<a href="${path || '/'}"${rest ? ' ' + rest : ''}>`;
+    return `<a href="${withTrailingSlashOnPagePath(path || '/')}"${rest ? ' ' + rest : ''}>`;
   });
 }
 

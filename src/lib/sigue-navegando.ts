@@ -8,22 +8,22 @@
 export type Destino = { href: string; antetitulo: string; texto: string };
 
 const D = {
-  medios: { href: '/repercusion/en-los-medios', antetitulo: 'en los medios', texto: 'Zambúllete en nuestras entrevistas' },
-  autora: { href: '/autor', antetitulo: 'la autora', texto: 'Conoce a Sandra Santa Cruz' },
-  programadores: { href: '/programa#para-programadores', antetitulo: 'para teatros y ayuntamientos', texto: 'Lleva el espectáculo a tu escenario' },
-  galeriaEsp: { href: '/galeria#espectaculos', antetitulo: 'galería', texto: 'Los espectáculos, en imágenes' },
-  aula: { href: '/programa#para-tu-centro', antetitulo: 'para el profesorado', texto: 'Lleva el mar a tu aula' },
-  galeriaAulas: { href: '/galeria#talleres', antetitulo: 'galería', texto: 'En las aulas, en imágenes' },
-  galeria: { href: '/galeria', antetitulo: 'galería', texto: 'SLPH en imágenes' },
-  cuadernillo: { href: '/cuadernillo', antetitulo: 'el cuadernillo', texto: 'Actividades para seguir aprendiendo' },
-  club: { href: '/club', antetitulo: 'Club SLPH', texto: 'Cuéntaselo a alguien' },
-  patrocina: { href: '/colabora#colaborar', antetitulo: 'colabora', texto: 'Patrocina un proyecto' },
-  fragmento: { href: '/lee-un-fragmento', antetitulo: 'el cuento', texto: 'Lee un fragmento' },
-  comprar: { href: '/comprar', antetitulo: 'el cuento', texto: 'Dónde comprarlo' },
-  cuento: { href: '/sobre-el-cuento', antetitulo: 'el cuento', texto: 'Descubre la historia de Lorena' },
-  ilustrador: { href: '/ilustrador', antetitulo: 'el ilustrador', texto: 'Cómo nacieron las ilustraciones' },
-  ra: { href: '/realidad-aumentada', antetitulo: 'realidad aumentada', texto: 'Cómo cobra vida el cuento' },
-  puntosAzules: { href: '/colabora#puntos-azules', antetitulo: 'para bibliotecas', texto: 'Hazte Punto Azul' },
+  medios: { href: '/repercusion/en-los-medios/', antetitulo: 'en los medios', texto: 'Zambúllete en nuestras entrevistas' },
+  autora: { href: '/autor/', antetitulo: 'la autora', texto: 'Conoce a Sandra Santa Cruz' },
+  programadores: { href: '/programa/#para-programadores', antetitulo: 'para teatros y ayuntamientos', texto: 'Lleva el espectáculo a tu escenario' },
+  galeriaEsp: { href: '/galeria/#espectaculos', antetitulo: 'galería', texto: 'Los espectáculos, en imágenes' },
+  aula: { href: '/programa/#para-tu-centro', antetitulo: 'para el profesorado', texto: 'Lleva el mar a tu aula' },
+  galeriaAulas: { href: '/galeria/#talleres', antetitulo: 'galería', texto: 'En las aulas, en imágenes' },
+  galeria: { href: '/galeria/', antetitulo: 'galería', texto: 'SLPH en imágenes' },
+  cuadernillo: { href: '/cuadernillo/', antetitulo: 'el cuadernillo', texto: 'Actividades para seguir aprendiendo' },
+  club: { href: '/club/', antetitulo: 'Club SLPH', texto: 'Cuéntaselo a alguien' },
+  patrocina: { href: '/colabora/#colaborar', antetitulo: 'colabora', texto: 'Patrocina un proyecto' },
+  fragmento: { href: '/lee-un-fragmento/', antetitulo: 'el cuento', texto: 'Lee un fragmento' },
+  comprar: { href: '/comprar/', antetitulo: 'el cuento', texto: 'Dónde comprarlo' },
+  cuento: { href: '/sobre-el-cuento/', antetitulo: 'el cuento', texto: 'Descubre la historia de Lorena' },
+  ilustrador: { href: '/ilustrador/', antetitulo: 'el ilustrador', texto: 'Cómo nacieron las ilustraciones' },
+  ra: { href: '/realidad-aumentada/', antetitulo: 'realidad aumentada', texto: 'Cómo cobra vida el cuento' },
+  puntosAzules: { href: '/colabora/#puntos-azules', antetitulo: 'para bibliotecas', texto: 'Hazte Punto Azul' },
 } satisfies Record<string, Destino>;
 
 /** Por id de categoría de pulpo (post_categories). */
@@ -60,7 +60,7 @@ const POR_NOTICIA: Record<string, [Destino, Destino]> = {
   'rueda-de-prensa-en-maspalomas': [D.puntosAzules, D.galeriaEsp],
 };
 
-const POR_DEFECTO: [Destino, Destino] = [{ href: '/programa', antetitulo: 'el programa', texto: 'Qué es SLPH' }, D.galeria];
+const POR_DEFECTO: [Destino, Destino] = [{ href: '/programa/', antetitulo: 'el programa', texto: 'Qué es SLPH' }, D.galeria];
 
 export function sigueNavegando(id: string, category?: string): [Destino, Destino] {
   return POR_NOTICIA[id] ?? (category && POR_CATEGORIA[category]) ?? POR_DEFECTO;

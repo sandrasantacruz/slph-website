@@ -6,9 +6,9 @@ interface Props {
 }
 
 const items = [
-  { id: 'repercusion', href: '/repercusion', label: 'Repercusión' },
-  { id: 'galeria', href: '/galeria', label: 'Galería' },
+  { id: 'repercusion', href: '/repercusion/', label: 'Repercusión' },
+  { id: 'galeria', href: '/galeria/', label: 'Galería' },
 ] as const;
 ---
 
-<SubNav hub={{ href: '/programa', label: 'El programa' }} items={items} current={Astro.props.current} />
+<SubNav hub={{ href: '/programa/', label: 'El programa' }} items={items} current={Astro.props.current} />

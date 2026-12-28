@@ -18,7 +18,7 @@ interface Props {
   anio?: string;
 }
 const { anio } = Astro.props;
-const path = anio ? `/noticias/${anio}` : "/noticias";
+const path = anio ? `/noticias/${anio}/` : "/noticias/";
 const delAnio = anio ? items.filter((it) => String(postYear(it)) === anio) : items;
 const title = anio
   ? `Noticias de ${anio} · Si los peces hablaran…`
@@ -29,7 +29,7 @@ const description = anio
 
 const breadcrumb = breadcrumbSchema([
   { name: "Inicio", url: "/" },
-  { name: "Noticias", url: "/noticias" },
+  { name: "Noticias", url: "/noticias/" },
   ...(anio ? [{ name: anio, url: path }] : []),
 ]);
 
@@ -70,7 +70,7 @@ const collectionPage = {
     titulo="La próxima aventura"
     destacado="puede ser contigo"
     texto="¿Quieres llevar Si los peces hablaran… a tu colegio, biblioteca o municipio? Cuéntanos tu idea."
-    principal={{ href: '/colabora', texto: 'Colabora con SLPH' }}
-    secundario={{ href: '/contacto', texto: 'Escríbenos' }}
+    principal={{ href: '/colabora/', texto: 'Colabora con SLPH' }}
+    secundario={{ href: '/contacto/', texto: 'Escríbenos' }}
   />
 </MainLayout>

@@ -91,7 +91,7 @@ export function websiteSchema(): JsonLd {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: `${SITE_URL}/buscar?q={search_term_string}`,
+        urlTemplate: `${SITE_URL}/buscar/?q={search_term_string}`,
       },
       'query-input': 'required name=search_term_string',
     },
@@ -104,12 +104,12 @@ export function websiteSchema(): JsonLd {
 export function siteNavigationSchema(): JsonLd {
   const items = [
     { name: 'Inicio', url: '/' },
-    { name: 'El programa', url: '/programa' },
-    { name: 'El cuento', url: '/sobre-el-cuento' },
-    { name: 'Noticias', url: '/noticias' },
-    { name: 'Comprar libro', url: '/comprar' },
-    { name: 'Colabora', url: '/colabora' },
-    { name: 'Contacto', url: '/contacto' },
+    { name: 'El programa', url: '/programa/' },
+    { name: 'El cuento', url: '/sobre-el-cuento/' },
+    { name: 'Noticias', url: '/noticias/' },
+    { name: 'Comprar libro', url: '/comprar/' },
+    { name: 'Colabora', url: '/colabora/' },
+    { name: 'Contacto', url: '/contacto/' },
   ];
   return {
     '@context': 'https://schema.org',
@@ -131,7 +131,7 @@ export function personSandraSchema(): JsonLd {
     '@type': 'Person',
     '@id': `${SITE_URL}/autor#person`,
     name: AUTHOR_NAME,
-    url: `${SITE_URL}/autor`,
+    url: `${SITE_URL}/autor/`,
     jobTitle: 'Bailarina, coreógrafa y autora',
     nationality: { '@type': 'Country', name: 'España' },
     birthPlace: { '@type': 'Place', name: 'Gran Canaria, España' },
@@ -329,7 +329,7 @@ export function cuadernilloSchema(): JsonLd {
     image: absoluteUrl('/assets/cuento/cuadernillo.webp'),
     offers: {
       '@type': 'Offer',
-      url: `${SITE_URL}/comprar`,
+      url: `${SITE_URL}/comprar/`,
       availability: 'https://schema.org/InStock',
       price: '5.00',
       priceCurrency: 'EUR',

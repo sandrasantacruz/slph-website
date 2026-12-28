@@ -16,41 +16,41 @@ export const HOME_FAQ: FaqEntry[] = [
     answer:
       "Puedes comprarlo dedicado por su autora en el Centro de Danza Sandra Santa Cruz. También en librerías de Gran Canaria como Librería Canaima, La Librería del Cabildo o El Libro Técnico.\nY puedes adquirirlo online con envío a domicilio a través de El Libro Técnico.\nEn la página Comprar de nuestra web encontrarás el listado actualizado de todos los puntos de venta, junto con su ubicación y la información necesaria para realizar tu compra.",
     answerHtml:
-      `Puedes comprarlo dedicado por su autora en el Centro de Danza Sandra Santa Cruz. También en librerías de Gran Canaria como Librería Canaima, La Librería del Cabildo o El Libro Técnico.\nY puedes adquirirlo online con envío a domicilio a través de El Libro Técnico.\nEn la página ${link("/comprar", "Comprar")} de nuestra web encontrarás el listado actualizado de todos los puntos de venta, junto con su ubicación y la información necesaria para realizar tu compra.`,
+      `Puedes comprarlo dedicado por su autora en el Centro de Danza Sandra Santa Cruz. También en librerías de Gran Canaria como Librería Canaima, La Librería del Cabildo o El Libro Técnico.\nY puedes adquirirlo online con envío a domicilio a través de El Libro Técnico.\nEn la página ${link("/comprar/", "Comprar")} de nuestra web encontrarás el listado actualizado de todos los puntos de venta, junto con su ubicación y la información necesaria para realizar tu compra.`,
   },
   {
     question: "¿A qué edad va dirigido el cuento?",
     answer:
       "El cuento Si los peces hablaran… está dirigido a todas las edades. Puede leerse de forma autónoma a partir de los 6 años, aunque también es una excelente herramienta de sensibilización para familias, centros educativos y público adulto.\nSu lenguaje emotivo y sus ilustraciones permiten que cada lector descubra la historia desde una perspectiva diferente, adaptándose a su edad y nivel de comprensión. Puedes leer gratis el primer capítulo en Lee el capítulo I.",
     answerHtml:
-      `El cuento Si los peces hablaran… está dirigido a todas las edades. Puede leerse de forma autónoma a partir de los 6 años, aunque también es una excelente herramienta de sensibilización para familias, centros educativos y público adulto.\nSu lenguaje emotivo y sus ilustraciones permiten que cada lector descubra la historia desde una perspectiva diferente, adaptándose a su edad y nivel de comprensión. Puedes leer gratis el primer capítulo en ${link("/lee-un-fragmento", "Lee el capítulo I")}.`,
+      `El cuento Si los peces hablaran… está dirigido a todas las edades. Puede leerse de forma autónoma a partir de los 6 años, aunque también es una excelente herramienta de sensibilización para familias, centros educativos y público adulto.\nSu lenguaje emotivo y sus ilustraciones permiten que cada lector descubra la historia desde una perspectiva diferente, adaptándose a su edad y nivel de comprensión. Puedes leer gratis el primer capítulo en ${link("/lee-un-fragmento/", "Lee el capítulo I")}.`,
   },
   {
     question: "¿Qué es el cuadernillo de actividades?",
     answer:
       "Un material educativo y creativo que invita a descubrir el universo de Si los peces hablaran…, aprender sobre el océano y participar en su protección a través del juego y la imaginación.\nTambién está pensado para llegar a los niños de Oncología Infantil, acercándoles el mundo de SLPH.\nDescúbrelo en El cuadernillo.",
     answerHtml:
-      `Un material educativo y creativo que invita a descubrir el universo de Si los peces hablaran…, aprender sobre el océano y participar en su protección a través del juego y la imaginación.\nTambién está pensado para llegar a los niños de Oncología Infantil, acercándoles el mundo de SLPH.\nDescúbrelo en ${link("/cuadernillo", "El cuadernillo")}.`,
+      `Un material educativo y creativo que invita a descubrir el universo de Si los peces hablaran…, aprender sobre el océano y participar en su protección a través del juego y la imaginación.\nTambién está pensado para llegar a los niños de Oncología Infantil, acercándoles el mundo de SLPH.\nDescúbrelo en ${link("/cuadernillo/", "El cuadernillo")}.`,
   },
   {
     question: "¿Puedo llevarlo a mi colegio o biblioteca?",
     answer:
       "Sí. A los colegios llevamos Talleres SLPH de aproximadamente una hora, de la mano de la autora del cuento, y espectáculos en el propio centro o reuniendo a varios centros en un recinto mayor: lo tienes en Lleva el mar a tu aula.\nA las bibliotecas, una presentación en la que los personajes del cuento cobran vida y la posibilidad de convertirse en Punto Azul. Escríbenos y te preparamos una propuesta a medida.",
     answerHtml:
-      `Sí. A los colegios llevamos Talleres SLPH de aproximadamente una hora, de la mano de la autora del cuento, y espectáculos en el propio centro o reuniendo a varios centros en un recinto mayor: lo tienes en ${link("/programa#para-tu-centro", "Lleva el mar a tu aula")}.\nA las bibliotecas, una presentación en la que los personajes del cuento cobran vida y la posibilidad de convertirse en ${link("/colabora#puntos-azules", "Punto Azul")}. Escríbenos y te preparamos una propuesta a medida.`,
+      `Sí. A los colegios llevamos Talleres SLPH de aproximadamente una hora, de la mano de la autora del cuento, y espectáculos en el propio centro o reuniendo a varios centros en un recinto mayor: lo tienes en ${link("/programa/#para-tu-centro", "Lleva el mar a tu aula")}.\nA las bibliotecas, una presentación en la que los personajes del cuento cobran vida y la posibilidad de convertirse en ${link("/colabora/#puntos-azules", "Punto Azul")}. Escríbenos y te preparamos una propuesta a medida.`,
   },
   {
     question: "¿Cómo se puede colaborar?",
     answer:
       "Ayuntamientos, organismos, museos y empresas pueden programar nuestras actividades o patrocinar un proyecto: lo diseñamos contigo. Lo tienes todo en Colabora y puedes escribirnos desde Contacto.\nY cualquier persona puede ayudar de la forma más sencilla: contándole a alguien lo que ha aprendido sobre el mar.",
     answerHtml:
-      `Ayuntamientos, organismos, museos y empresas pueden programar nuestras actividades o patrocinar un proyecto: lo diseñamos contigo. Lo tienes todo en ${link("/colabora", "Colabora")} y puedes escribirnos desde ${link("/contacto", "Contacto")}.\nY cualquier persona puede ayudar de la forma más sencilla: contándole a alguien lo que ha aprendido sobre el mar.`,
+      `Ayuntamientos, organismos, museos y empresas pueden programar nuestras actividades o patrocinar un proyecto: lo diseñamos contigo. Lo tienes todo en ${link("/colabora/", "Colabora")} y puedes escribirnos desde ${link("/contacto/", "Contacto")}.\nY cualquier persona puede ayudar de la forma más sencilla: contándole a alguien lo que ha aprendido sobre el mar.`,
   },
   {
     question: "¿Dónde se desarrolla el proyecto?",
     answer:
       "Tiene su sede en Gran Canaria y ha llegado a Tenerife, La Palma y Fuerteventura… y hasta Colombia. Las fotos de cada lugar están en la Galería.\nTodas las actividades, eventos, colaboraciones y apariciones en los medios de comunicación se publican en Noticias.",
     answerHtml:
-      `Tiene su sede en Gran Canaria y ha llegado a Tenerife, La Palma y Fuerteventura… y hasta Colombia. Las fotos de cada lugar están en la ${link("/galeria", "Galería")}.\nTodas las actividades, eventos, colaboraciones y apariciones en los medios de comunicación se publican en ${link("/noticias", "Noticias")}.`,
+      `Tiene su sede en Gran Canaria y ha llegado a Tenerife, La Palma y Fuerteventura… y hasta Colombia. Las fotos de cada lugar están en la ${link("/galeria/", "Galería")}.\nTodas las actividades, eventos, colaboraciones y apariciones en los medios de comunicación se publican en ${link("/noticias/", "Noticias")}.`,
   },
 ];

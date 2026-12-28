@@ -12,8 +12,8 @@ import { personSandraSchema, breadcrumbSchema } from '../../lib/seo';
 
 const breadcrumb = breadcrumbSchema([
   { name: 'Inicio', url: '/' },
-  { name: 'Sobre el cuento', url: '/sobre-el-cuento' },
-  { name: 'La autora', url: '/autor' },
+  { name: 'Sobre el cuento', url: '/sobre-el-cuento/' },
+  { name: 'La autora', url: '/autor/' },
 ]);
 // Igual que en Biografia/Hitos: los años al frente del Centro se calculan desde 1989.
 const aniosCentro = new Date().getFullYear() - 1989;
@@ -43,8 +43,8 @@ const aniosCentro = new Date().getFullYear() - 1989;
     titulo="Su cuento,"
     destacado="dedicado por ella"
     texto="Pide tu ejemplar de Si los peces hablaran… en el Centro de Danza Sandra Santa Cruz y te lo dedica."
-    principal={{ href: '/comprar#escuela', texto: 'Compra el cuento' }}
-    secundario={{ href: '/lee-un-fragmento', texto: 'Lee el capítulo I' }}
+    principal={{ href: '/comprar/#escuela', texto: 'Compra el cuento' }}
+    secundario={{ href: '/lee-un-fragmento/', texto: 'Lee el capítulo I' }}
   />
 </MainLayout>
 

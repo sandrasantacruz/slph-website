@@ -42,12 +42,21 @@
 # Direcciones de la web antigua (WordPress) que siguen enlazadas desde el blog del Centro (18 dic 2026)
 /noticias-2 /noticias/ 301
 /noticias-2/ /noticias/ 301
-/colaboradores /colabora#equipo 301
-/colaboradores/ /colabora#equipo 301
-/lee-un-fragmento-del-cuento /lee-un-fragmento 301
-/lee-un-fragmento-del-cuento/ /lee-un-fragmento 301
+/colaboradores /colabora/#equipo 301
+/colaboradores/ /colabora/#equipo 301
+/lee-un-fragmento-del-cuento /lee-un-fragmento/ 301
+/lee-un-fragmento-del-cuento/ /lee-un-fragmento/ 301
 /wp-content/uploads/2020/02/TRAILER-Si-los-peces-hablaran.mp4 /videos/trailer.mp4 301
 
 # «Presentación escenificada» (7 nov 2020) se unió a la Feria del Libro de Las Palmas 2020 y se retiró (19 dic 2026).
 /noticias/presentacion-escenificada-del-cuento /noticias/feria-del-libro-de-las-palmas/ 301
 /noticias/presentacion-escenificada-del-cuento/ /noticias/feria-del-libro-de-las-palmas/ 301
+
+# Direcciones de la web antigua (WordPress) que Google aún visita y daban 404 (28 dic 2026)
+/ley-de-proteccion-de-datos /politica-de-privacidad/ 301
+/ley-de-proteccion-de-datos/ /politica-de-privacidad/ 301
+/feria-del-libro-de-las-palmas-2020 /noticias/feria-del-libro-de-las-palmas/ 301
+/feria-del-libro-de-las-palmas-2020/ /noticias/feria-del-libro-de-las-palmas/ 301
+/7-de-noviembre-por-fin /noticias/feria-del-libro-de-las-palmas/ 301
+/7-de-noviembre-por-fin/ /noticias/feria-del-libro-de-las-palmas/ 301
+/category/* /noticias/ 301

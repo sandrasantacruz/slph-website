@@ -18,8 +18,8 @@ import { breadcrumbSchema, SITE_URL } from '../../lib/seo';
 
 const breadcrumb = breadcrumbSchema([
   { name: 'Inicio', url: '/' },
-  { name: 'Sobre el cuento', url: '/sobre-el-cuento' },
-  { name: 'El ilustrador', url: '/ilustrador' },
+  { name: 'Sobre el cuento', url: '/sobre-el-cuento/' },
+  { name: 'El ilustrador', url: '/ilustrador/' },
 ]);
 
 // Google: quién es Pablo (prioridad SEO: ilustración infantil, después su nombre)
@@ -28,7 +28,7 @@ const pablo = {
   '@type': 'Person',
   '@id': `${SITE_URL}/ilustrador#person`,
   name: 'Pablo Tribiño',
-  url: `${SITE_URL}/ilustrador`,
+  url: `${SITE_URL}/ilustrador/`,
   image: `${SITE_URL}/assets/colaboradores/pablo-tribino/portrait.jpg`,
   jobTitle: 'Ilustrador de cuentos infantiles',
   description:

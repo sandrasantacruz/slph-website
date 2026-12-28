@@ -10,7 +10,7 @@ export type Post = CollectionEntry<'posts'>;
  * bleibt trotzdem verfügbar, falls später Weiterleitungen nötig werden.
  */
 export function postPath(post: Post): string {
-  return `/noticias/${post.id}`;
+  return `/noticias/${post.id}/`;
 }
 
 /** Termin bei Veranstaltungen, sonst das Veröffentlichungsdatum. */

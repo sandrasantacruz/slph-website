@@ -32,9 +32,9 @@ const visible = (it: Post, i: number) => (anio ? String(postYear(it)) === anio :
         </div>
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm" role="group" aria-label="Filtrar por año">
           <span class="font-hand text-xl text-celeste">año:</span>
-          <a href="/noticias" data-anio="all" aria-current={anio ? undefined : 'true'} class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">Todos</a>
+          <a href="/noticias/" data-anio="all" aria-current={anio ? undefined : 'true'} class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">Todos</a>
           {years.map((y) => (
-            <a href={`/noticias/${y}`} data-anio={String(y)} aria-current={anio === String(y) ? 'true' : undefined} class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">{y}</a>
+            <a href={`/noticias/${y}/`} data-anio={String(y)} aria-current={anio === String(y) ? 'true' : undefined} class="filtro-anio font-display tracking-[0.12em] text-caparol/70 uppercase transition hover:text-arena">{y}</a>
           ))}
         </div>
         <p data-sin-resultados hidden class="text-caparol/70">No hay entradas con esos filtros.</p>
@@ -55,7 +55,7 @@ const visible = (it: Post, i: number) => (anio ? String(postYear(it)) === anio :
       <div class="mt-20 flex flex-col items-center gap-3 text-center">
         <p class="font-hand text-2xl text-celeste sm:text-3xl">¿Te quedas con ganas de más?</p>
         <a
-          href="/galeria"
+          href="/galeria/"
           class="group inline-flex items-center gap-3 rounded-full bg-arena px-7 py-3 font-display text-xl text-azul shadow-lg transition hover:brightness-95 sm:text-2xl"
         >
           Bucea en nuestra Galería

@@ -1,8 +1,8 @@
 ---
 import BotonComprar from './BotonComprar.astro';
 
-const cuentoPaths = ['/sobre-el-cuento', '/lee-un-fragmento', '/cuadernillo', '/autor', '/ilustrador', '/realidad-aumentada'];
-const programaPaths = ['/programa', '/galeria', '/repercusion'];
+const cuentoPaths = ['/sobre-el-cuento/', '/lee-un-fragmento/', '/cuadernillo/', '/autor/', '/ilustrador/', '/realidad-aumentada/'];
+const programaPaths = ['/programa/', '/galeria/', '/repercusion/'];
 
 type NavLink = {
   href: string;
@@ -16,36 +16,36 @@ const links: NavLink[] = [
   { href: '/', label: 'Inicio' },
   // El programa antes que El cuento (30 nov 2026): el cuento es una pieza del programa
   {
-    href: '/programa',
+    href: '/programa/',
     label: 'El programa',
     match: programaPaths,
     // Galería und Repercusión hängen hier statt als eigene Menüpunkte: auf dem
     // Tablet passt die Leiste sonst nicht mehr in eine Zeile.
     children: [
       // Orden: qué es, qué consigue, cómo se ve (Sandra, 30 nov 2026)
-      { href: '/programa', label: '¿Qué es SLPH?' },
-      { href: '/repercusion', label: 'Repercusión' },
-      { href: '/galeria', label: 'Galería' },
+      { href: '/programa/', label: '¿Qué es SLPH?' },
+      { href: '/repercusion/', label: 'Repercusión' },
+      { href: '/galeria/', label: 'Galería' },
     ],
   },
   {
-    href: '/sobre-el-cuento',
+    href: '/sobre-el-cuento/',
     label: 'El cuento',
     match: cuentoPaths,
     // Dieselben Ziele wie die Karten auf “Sobre el cuento”, ohne “Dónde comprar”
     // (dafür gibt es den Button “Comprar” direkt daneben).
     children: [
-      { href: '/sobre-el-cuento', label: 'Sobre el cuento' },
-      { href: '/lee-un-fragmento', label: 'Lee el capítulo I' },
-      { href: '/realidad-aumentada', label: 'Realidad aumentada' },
-      { href: '/autor', label: 'La autora' },
-      { href: '/ilustrador', label: 'El ilustrador' },
-      { href: '/cuadernillo', label: 'Cuadernillo' },
+      { href: '/sobre-el-cuento/', label: 'Sobre el cuento' },
+      { href: '/lee-un-fragmento/', label: 'Lee el capítulo I' },
+      { href: '/realidad-aumentada/', label: 'Realidad aumentada' },
+      { href: '/autor/', label: 'La autora' },
+      { href: '/ilustrador/', label: 'El ilustrador' },
+      { href: '/cuadernillo/', label: 'Cuadernillo' },
     ],
   },
-  { href: '/noticias', label: 'Noticias' },
-  { href: '/colabora', label: 'Colabora' },
-  { href: '/contacto', label: 'Contacto' },
+  { href: '/noticias/', label: 'Noticias' },
+  { href: '/colabora/', label: 'Colabora' },
+  { href: '/contacto/', label: 'Contacto' },
 ];
 
 const currentPath = Astro.url.pathname;
@@ -115,12 +115,12 @@ import Bubbles from './Bubbles.astro';
         })
       }
       <a
-        href="/buscar"
+        href="/buscar/"
         aria-label="Buscar en la web"
         title="Buscar"
         class:list={[
           'rounded-full p-1.5 transition-colors hover:bg-caparol/10 hover:text-arena',
-          currentPath.startsWith('/buscar') ? 'text-arena' : 'text-caparol/90',
+          currentPath.startsWith('/buscar/') ? 'text-arena' : 'text-caparol/90',
         ]}
       >
         <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
@@ -135,12 +135,12 @@ import Bubbles from './Bubbles.astro';
       <!-- Lupa también en móvil y tableta: buscar con un toque desde cualquier página
            (antes solo al final del menú ☰ y en el pie; idea de Sandra, 26 nov 2026) -->
       <a
-        href="/buscar"
+        href="/buscar/"
         aria-label="Buscar en la web"
         title="Buscar"
         class:list={[
           'rounded-full p-1.5 transition-colors hover:text-arena sm:p-2 lg:hidden',
-          currentPath.startsWith('/buscar') ? 'text-arena' : 'text-caparol',
+          currentPath.startsWith('/buscar/') ? 'text-arena' : 'text-caparol',
         ]}
       >
         <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
@@ -203,7 +203,7 @@ import Bubbles from './Bubbles.astro';
           </div>
         ))
       }
-      <a href="/buscar" class="inline-flex items-center gap-2 font-sans text-xl text-celeste hover:text-arena">
+      <a href="/buscar/" class="inline-flex items-center gap-2 font-sans text-xl text-celeste hover:text-arena">
         <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
         Buscar
       </a>

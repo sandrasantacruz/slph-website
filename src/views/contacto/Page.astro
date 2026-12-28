@@ -8,7 +8,7 @@ import { breadcrumbSchema, SITE_URL } from '../../lib/seo';
 
 const breadcrumb = breadcrumbSchema([
   { name: 'Inicio', url: '/' },
-  { name: 'Contacto', url: '/contacto' },
+  { name: 'Contacto', url: '/contacto/' },
 ]);
 
 // Ein Kontaktpunkt reicht: WhatsApp und Telefon sind dieselbe Nummer.
@@ -31,7 +31,7 @@ const contactPoints =
 const contactPage = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',
-  url: `${SITE_URL}/contacto`,
+  url: `${SITE_URL}/contacto/`,
   name: 'Contacto · Si los peces hablaran',
   description:
     'Contacto de Si los peces hablaran: WhatsApp, teléfono y correo para familias, centros educativos, instituciones, empresas y profesionales.',

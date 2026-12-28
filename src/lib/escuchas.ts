@@ -40,7 +40,7 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   'la-otra-manana-tercera-edicion-2026': [
     // Corte de Sandra (min 63-87 del programa de iVoox), guardado en la web y en Drive (2 dic 2026)
     { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2026-10-01.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 24 min' },
-    { texto: 'Noa, con 5 años', href: '/noticias/radio-las-palmas-la-pequena-betta-2023', nota: 'La entrevista que recordó Asunción' },
+    { texto: 'Noa, con 5 años', href: '/noticias/radio-las-palmas-la-pequena-betta-2023/', nota: 'La entrevista que recordó Asunción' },
   ],
   // Audio del WhatsApp de Sandra (1 dic 2026). El vídeo «Hola, Sandra» va insertado en el texto.
   'radio-las-palmas-la-pequena-betta-2023': [

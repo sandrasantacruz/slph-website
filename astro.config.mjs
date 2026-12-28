@@ -10,6 +10,9 @@ export default defineConfig({
   // `src/lib/seo.ts` liest sie als `import.meta.env.SITE` wieder aus und baut
   // daraus canonical, og:image, JSON-LD und die Sitemap.
   site: 'https://silospeceshablaran.com',
+  // Die ausgelieferten Seiten enden auf „/“; ohne den Schrägstrich leitet der Server um.
+  // Interne Links und Sitemap müssen deshalb auch so enden, der Dev-Server meldet sonst 404.
+  trailingSlash: 'always',
   output: 'static',
   integrations: [icon()],
   image: {

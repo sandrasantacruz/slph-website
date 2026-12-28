@@ -145,7 +145,7 @@ const typLabel = isEvent ? 'Evento' : 'Noticia';
 const path = postPath(post);
 const breadcrumb = breadcrumbSchema([
   { name: 'Inicio', url: '/' },
-  { name: 'Noticias', url: '/noticias' },
+  { name: 'Noticias', url: '/noticias/' },
   { name: title || fallbackTitle, url: path },
 ]);
 
@@ -184,7 +184,7 @@ const itemSchema = isEvent
 >
   <article class="pb-24">
     <div class="mx-auto max-w-3xl px-4 pt-12 sm:pt-16">
-      <a href="/noticias" class="inline-block text-sm text-arena hover:underline">
+      <a href="/noticias/" class="inline-block text-sm text-arena hover:underline">
         ← Volver a noticias
       </a>
     </div>

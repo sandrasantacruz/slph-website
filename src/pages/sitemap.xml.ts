@@ -18,23 +18,24 @@ interface UrlEntry {
 
 const STATIC_URLS: UrlEntry[] = [
   { loc: '/', changefreq: 'weekly', priority: 1.0 },
-  { loc: '/programa', changefreq: 'monthly', priority: 0.9 },
-  { loc: '/sobre-el-cuento', changefreq: 'monthly', priority: 0.9 },
-  { loc: '/lee-un-fragmento', changefreq: 'monthly', priority: 0.8 },
-  { loc: '/cuadernillo', changefreq: 'monthly', priority: 0.7 },
-  { loc: '/autor', changefreq: 'monthly', priority: 0.8 },
-  { loc: '/ilustrador', changefreq: 'monthly', priority: 0.7 },
-  { loc: '/realidad-aumentada', changefreq: 'monthly', priority: 0.6 },
-  { loc: '/repercusion', changefreq: 'monthly', priority: 0.7 },
-  { loc: '/galeria', changefreq: 'monthly', priority: 0.7 },
-  { loc: '/club', changefreq: 'monthly', priority: 0.6 },
-  { loc: '/comprar', changefreq: 'monthly', priority: 0.9 },
-  { loc: '/noticias', changefreq: 'weekly', priority: 0.8 },
-  { loc: '/colabora', changefreq: 'monthly', priority: 0.7 },
-  { loc: '/contacto', changefreq: 'yearly', priority: 0.6 },
-  { loc: '/aviso-legal', changefreq: 'yearly', priority: 0.2 },
-  { loc: '/politica-de-privacidad', changefreq: 'yearly', priority: 0.2 },
-  { loc: '/politica-de-cookies', changefreq: 'yearly', priority: 0.2 },
+  { loc: '/programa/', changefreq: 'monthly', priority: 0.9 },
+  { loc: '/sobre-el-cuento/', changefreq: 'monthly', priority: 0.9 },
+  { loc: '/lee-un-fragmento/', changefreq: 'monthly', priority: 0.8 },
+  { loc: '/cuadernillo/', changefreq: 'monthly', priority: 0.7 },
+  { loc: '/autor/', changefreq: 'monthly', priority: 0.8 },
+  { loc: '/ilustrador/', changefreq: 'monthly', priority: 0.7 },
+  { loc: '/realidad-aumentada/', changefreq: 'monthly', priority: 0.6 },
+  { loc: '/repercusion/', changefreq: 'monthly', priority: 0.7 },
+  { loc: '/repercusion/en-los-medios/', changefreq: 'monthly', priority: 0.7 },
+  { loc: '/galeria/', changefreq: 'monthly', priority: 0.7 },
+  { loc: '/club/', changefreq: 'monthly', priority: 0.6 },
+  { loc: '/comprar/', changefreq: 'monthly', priority: 0.9 },
+  { loc: '/noticias/', changefreq: 'weekly', priority: 0.8 },
+  { loc: '/colabora/', changefreq: 'monthly', priority: 0.7 },
+  { loc: '/contacto/', changefreq: 'yearly', priority: 0.6 },
+  { loc: '/aviso-legal/', changefreq: 'yearly', priority: 0.2 },
+  { loc: '/politica-de-privacidad/', changefreq: 'yearly', priority: 0.2 },
+  { loc: '/politica-de-cookies/', changefreq: 'yearly', priority: 0.2 },
 ];
 
 function xmlEscape(s: string): string {
@@ -63,7 +64,7 @@ export const GET: APIRoute = async () => {
 
   const posts = await getCollection('posts');
   for (const anio of postYears(posts)) {
-    entries.push({ loc: `/noticias/${anio}`, changefreq: anio === new Date().getFullYear() ? 'weekly' : 'yearly', priority: 0.5 });
+    entries.push({ loc: `/noticias/${anio}/`, changefreq: anio === new Date().getFullYear() ? 'weekly' : 'yearly', priority: 0.5 });
   }
 
   for (const post of posts) {

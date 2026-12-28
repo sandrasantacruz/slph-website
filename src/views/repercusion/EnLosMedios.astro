@@ -56,8 +56,8 @@ const conAudio = items.filter((i) => i.audio || i.video).length;
 
 const breadcrumb = breadcrumbSchema([
   { name: 'Inicio', url: '/' },
-  { name: 'Repercusión', url: '/repercusion' },
-  { name: 'En los medios', url: '/repercusion/en-los-medios' },
+  { name: 'Repercusión', url: '/repercusion/' },
+  { name: 'En los medios', url: '/repercusion/en-los-medios/' },
 ]);
 ---
 
@@ -138,8 +138,8 @@ const breadcrumb = breadcrumbSchema([
     titulo="Cuéntalo"
     destacado="tú también"
     texto="Si quieres entrevistarnos o necesitas material sobre Si los peces hablaran…, escríbenos."
-    principal={{ href: '/contacto', texto: 'Escríbenos' }}
-    secundario={{ href: '/repercusion', texto: 'Volver a Repercusión' }}
+    principal={{ href: '/contacto/', texto: 'Escríbenos' }}
+    secundario={{ href: '/repercusion/', texto: 'Volver a Repercusión' }}
   />
 </MainLayout>
 
