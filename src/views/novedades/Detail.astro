@@ -7,7 +7,7 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
 import MediaEmbeds from '../../components/MediaEmbeds.astro';
 import { coverBox, isPastEvent, postPath, type Post } from '../../lib/posts';
-import { portadaDe } from '../../lib/portadas';
+import { portadaDe, portadaSinTexto } from '../../lib/portadas';
 import { ESCUCHAS, esFragmento } from '../../lib/escuchas';
 import { CABECERAS } from '../../lib/cabeceras';
 import FragmentoEntrevista from '../../components/FragmentoEntrevista.astro';
@@ -152,6 +152,7 @@ const typLabel = esEntrevista(post.data.category) ? 'Entrevista' : isEvent ? 'Ev
 
 // Entrevistas (Sandra, 2 ene 2027): frase como titular, fragmento arriba y entrevista completa al final.
 const cabecera = CABECERAS[post.id];
+const ilustracion = cabecera && portadaSinTexto(post.id);
 const ficha = (mediosEntrevistas as Record<string, { medio: string; programa?: string; con?: string }>)[post.id];
 const lineaMedio = ficha
   ? [ficha.programa, ficha.medio, ficha.con && `con ${ficha.con}`, newsDate].filter(Boolean).join(' · ')
@@ -221,6 +222,17 @@ const itemSchema = isEvent
     {cover && (
       <div class="mx-auto mt-6 max-w-3xl px-4">
         <div class="marco-dorado overflow-hidden rounded-2xl bg-azul/40">
+          {ilustracion ? (
+            <Image
+              src={ilustracion}
+              alt=""
+              widths={[480, 768, 1100, 1500]}
+              sizes="(min-width: 768px) 768px, 100vw"
+              loading="eager"
+              fetchpriority="high"
+              class="block h-auto w-full"
+            />
+          ) : (
           <Image
             src={cover.src}
             alt={cover.alt ?? title}
@@ -232,6 +244,7 @@ const itemSchema = isEvent
             fetchpriority="high"
             class="block h-auto w-full"
           />
+          )}
         </div>
       </div>
     )}
@@ -292,7 +305,7 @@ const itemSchema = isEvent
       )}
     </header>
     )}
-    {fragmentos.map((f) => <FragmentoEntrevista fragmento={f} />)}
+    {fragmentos.map((f) => <FragmentoEntrevista fragmento={f} completa={escuchasFinal[0]?.texto === 'La entrevista completa' ? escuchasFinal[0] : undefined} />)}
 
     {trozos.length ? (
       trozos.map((t, k) => (

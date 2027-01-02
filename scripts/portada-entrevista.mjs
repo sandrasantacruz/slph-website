@@ -11,6 +11,10 @@ import sharp from 'sharp';
 const [entrada, salida] = process.argv.slice(2);
 // FONDO=ruta.png: fondo de imagen (los de Oriana), con un velo oscuro a la izquierda para el texto
 const FONDO = process.env.FONDO ? `data:image/jpeg;base64,${fs.readFileSync(process.env.FONDO).toString('base64')}` : '';
+// SIN_TEXTO=1: versión para dentro de la página, apaisada (1500×750), solo el personaje en el agua (Sandra, 2 ene 2027).
+// La versión con texto sigue en los listados y al compartir.
+const SIN_TEXTO = !!process.env.SIN_TEXTO;
+const ALTO = SIN_TEXTO ? 750 : 1000;
 const lista = JSON.parse(fs.readFileSync(entrada, 'utf8'));
 fs.mkdirSync(salida, { recursive: true });
 
@@ -50,6 +54,18 @@ const recorte = async (f) => {
   return { src, w, h };
 };
 
+const htmlSinTexto = (pjSrc) => `<!doctype html><html><head><meta charset="utf-8"><style>
+  *{margin:0;box-sizing:border-box} html,body{width:1500px;height:${ALTO}px;overflow:hidden}
+  body{position:relative;background:${FONDO ? `url(${FONDO}) center/cover` : '#0b2056'}}
+  .burbuja{position:absolute;opacity:.35}
+  .pj{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);filter:drop-shadow(0 24px 40px rgba(6,15,44,.55))}
+  </style></head><body>
+  <img class="burbuja" src="${img('public/assets/burbuja.webp')}" style="left:210px;top:430px;width:120px">
+  <img class="burbuja" src="${img('public/assets/burbuja.webp')}" style="left:330px;top:190px;width:60px">
+  <img class="burbuja" src="${img('public/assets/burbuja.webp')}" style="left:1230px;top:140px;width:80px">
+  ${pjSrc ? `<img class="pj" src="${pjSrc.src}" style="width:${pjSrc.w}px;height:${pjSrc.h}px">` : ''}
+  </body></html>`;
+
 const html = (e, pjSrc) => {
   const tit = e.destacado ? e.titular.replace(e.destacado, `<span class="d">${e.destacado}</span>`) : e.titular;
   return `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -85,9 +101,10 @@ const html = (e, pjSrc) => {
 };
 
 const b = await chromium.launch({ channel: 'chrome' });
-const p = await b.newPage({ viewport: { width: 1500, height: 1000 } });
+const p = await b.newPage({ viewport: { width: 1500, height: ALTO } });
 for (const e of lista) {
-  await p.setContent(html(e, e.personaje ? await recorte(e.personaje) : ''), { waitUntil: 'load' });
+  const pjSrc = e.personaje ? await recorte(e.personaje) : '';
+  await p.setContent(SIN_TEXTO ? htmlSinTexto(pjSrc) : html(e, pjSrc), { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
   // WebP Q82: se ve bien en pantalla, pero no sirve para reutilizar el dibujo
   await sharp(await p.screenshot()).webp({ quality: 82 }).toFile(path.join(salida, `${e.id}.webp`));

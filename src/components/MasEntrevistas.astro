@@ -24,7 +24,12 @@ const yo = datos[id];
 const resto = lista
   .filter((p) => p.id !== id && p !== anterior && p !== siguiente)
   .sort((a, b) => Math.abs(t(a) - t(lista[k])) - Math.abs(t(b) - t(lista[k])));
-const relacionada = (yo.con && resto.find((p) => datos[p.id].con === yo.con))
+// Relacionadas elegidas a mano por Sandra, por el tema y no por el periodista.
+const ELEGIDAS: Record<string, string> = {
+  'la-otra-manana-tercera-edicion-2026': 'radio-las-palmas-nino-hospitalizado-2025',
+};
+const relacionada = resto.find((p) => p.id === ELEGIDAS[id])
+  || (yo.con && resto.find((p) => datos[p.id].con === yo.con))
   || resto.find((p) => datos[p.id].medio === yo.medio)
   || resto.find((p) => datos[p.id].tipo === yo.tipo);
 const tarjetas = [

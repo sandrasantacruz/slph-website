@@ -13,6 +13,13 @@ const porId = new Map(
   Object.entries(archivos).map(([ruta, mod]) => [ruta.split('/').at(-1)!.replace(/\.webp$/, ''), mod.default]),
 );
 
+const sinTexto = import.meta.glob<{ default: ImageMetadata }>('../assets/portadas-entrevistas/sin-texto/*.webp', { eager: true });
+
+/** Versión sin texto para dentro de la página (Sandra, 2 ene 2027): el titular ya va debajo.
+ *  En los listados y al compartir sigue la portada con texto. */
+export const portadaSinTexto = (id: string): ImageMetadata | undefined =>
+  sinTexto[`../assets/portadas-entrevistas/sin-texto/${id}.webp`]?.default;
+
 export type Portada = {
   src: ImageMetadata | string;
   width?: number;

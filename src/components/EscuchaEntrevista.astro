@@ -12,7 +12,7 @@ const reloj = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s) % 60)
 const esLectura = (e: Escucha) => e.medio === 'leer';
 ---
 
-<aside class="escucha mx-auto mt-12 max-w-3xl px-4" aria-label={titulo}>
+<aside id={completa(escuchas[0]) ? 'entrevista-completa' : undefined} class="escucha scroll-mt-28 mx-auto mt-12 max-w-3xl px-4" aria-label={titulo}>
   <div class="rounded-3xl border border-arena/30 bg-azul-deep/60 p-7 text-center ring-1 ring-caparol/10 sm:p-10">
     <img src="/assets/programa/caracola-separador.webp" alt="" width="247" height="160" class="mx-auto h-20 w-auto sm:h-24" loading="lazy" decoding="async" />
     <p class="mt-3 font-display text-3xl leading-tight text-caparol sm:text-4xl">{titulo}</p>
