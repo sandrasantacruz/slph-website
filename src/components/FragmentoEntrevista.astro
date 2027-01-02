@@ -1,0 +1,23 @@
+---
+// Fragmento de la entrevista, justo bajo la cabecera (Sandra, 2 ene 2027). La completa va al final, con la caracola.
+import type { Escucha } from '../lib/escuchas';
+interface Props { fragmento: Escucha }
+const { fragmento } = Astro.props;
+---
+
+<aside class="mx-auto mt-8 max-w-3xl px-4" aria-label="Escucha un fragmento">
+  <div class="rounded-3xl border border-arena/30 bg-azul-deep/60 p-5 ring-1 ring-caparol/10">
+    <p class="font-display text-lg text-arena">
+      {fragmento.texto} <span class="font-sans text-sm text-caparol/70">{fragmento.nota}</span>
+    </p>
+    <audio controls preload="metadata" src={fragmento.href} class="mt-2 w-full" aria-label={fragmento.texto}></audio>
+    {fragmento.transcripcion && (
+      <details class="mt-3 text-caparol/85">
+        <summary class="cursor-pointer text-sm text-arena hover:underline">Lee la transcripción</summary>
+        <div class="mt-3 space-y-3 text-base leading-relaxed">
+          {fragmento.transcripcion.map((p) => <p>{p}</p>)}
+        </div>
+      </details>
+    )}
+  </div>
+</aside>

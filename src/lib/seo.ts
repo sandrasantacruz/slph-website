@@ -248,6 +248,8 @@ export interface ArticleSchemaInput {
   image?: string;
   datePublished?: string;
   dateModified?: string;
+  audio?: JsonLd[];
+  video?: JsonLd[];
 }
 
 export function articleSchema(input: ArticleSchemaInput): JsonLd {
@@ -265,7 +267,38 @@ export function articleSchema(input: ArticleSchemaInput): JsonLd {
   if (input.image) schema.image = input.image;
   if (input.datePublished) schema.datePublished = input.datePublished;
   if (input.dateModified) schema.dateModified = input.dateModified;
+  if (input.audio?.length) schema.audio = input.audio;
+  if (input.video?.length) schema.video = input.video;
   return schema;
+}
+
+/** «1 min 34 s» / «30 min» → PT1M34S / PT30M. */
+const duracionISO = (nota = ''): string | undefined => {
+  const m = nota.match(/(\d+) min(?: (\d+) s)?/);
+  const s = nota.match(/(\d+) s\b/);
+  return m ? `PT${m[1]}M${m[2] ? `${m[2]}S` : ''}` : s ? `PT${s[1]}S` : undefined;
+};
+
+/** Audio de una entrevista para buscadores (2 ene 2027). */
+export function audioSchema(i: { nombre: string; href: string; nota?: string; fecha?: string; transcripcion?: string[] }): JsonLd {
+  const d = duracionISO(i.nota);
+  return {
+    '@type': 'AudioObject', name: i.nombre, contentUrl: absoluteUrl(i.href), encodingFormat: 'audio/mpeg', inLanguage: SITE_LANG,
+    ...(d && { duration: d }), ...(i.fecha && { uploadDate: i.fecha }),
+    ...(i.transcripcion && { transcript: i.transcripcion.join('\n\n') }),
+  };
+}
+
+/** Vídeos propios (/videos/X.mp4, con portada X-poster.webp) y de YouTube que lleva el texto de una noticia. */
+export function videosSchema(html: string, i: { nombre: string; descripcion?: string; fecha?: string }): JsonLd[] {
+  if (!i.fecha) return [];
+  const comun = { '@type': 'VideoObject', name: i.nombre, description: i.descripcion || i.nombre, uploadDate: i.fecha, inLanguage: SITE_LANG };
+  const propios = [...new Set([...html.matchAll(/\/videos\/([\w.-]+)\.mp4/g)].map((m) => m[1]))];
+  const yt = [...new Set([...html.matchAll(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/g)].map((m) => m[1]))];
+  return [
+    ...propios.map((v) => ({ ...comun, contentUrl: absoluteUrl(`/videos/${v}.mp4`), thumbnailUrl: absoluteUrl(`/videos/${v}-poster.webp`) })),
+    ...yt.map((v) => ({ ...comun, embedUrl: `https://www.youtube.com/embed/${v}`, thumbnailUrl: `https://i.ytimg.com/vi/${v}/hqdefault.jpg` })),
+  ];
 }
 
 export interface EventSchemaInput {

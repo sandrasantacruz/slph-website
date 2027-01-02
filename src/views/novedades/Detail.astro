@@ -8,8 +8,13 @@ import MapEmbed from '../../components/MapEmbed.astro';
 import MediaEmbeds from '../../components/MediaEmbeds.astro';
 import { coverBox, isPastEvent, postPath, type Post } from '../../lib/posts';
 import { portadaDe } from '../../lib/portadas';
-import { ESCUCHAS } from '../../lib/escuchas';
+import { ESCUCHAS, esFragmento } from '../../lib/escuchas';
+import { CABECERAS } from '../../lib/cabeceras';
+import FragmentoEntrevista from '../../components/FragmentoEntrevista.astro';
 import EscuchaEntrevista from '../../components/EscuchaEntrevista.astro';
+import CompartirWhatsApp from '../../components/CompartirWhatsApp.astro';
+import MasEntrevistas from '../../components/MasEntrevistas.astro';
+import { esEntrevista } from '../../lib/categorias';
 import SigueNavegando from '../../components/SigueNavegando.astro';
 import FirmaSLPH from '../../components/FirmaSLPH.astro';
 import WaterLine from '../../components/WaterLine.astro';
@@ -19,6 +24,8 @@ import FotosNoticia from '../../components/FotosNoticia.astro';
 import {
   absoluteUrl,
   articleSchema,
+  audioSchema,
+  videosSchema,
   eventSchema,
   breadcrumbSchema,
 } from '../../lib/seo';
@@ -140,7 +147,18 @@ const og = box
 const ogUrl = og ? absoluteUrl(og.src) : undefined;
 
 const fallbackTitle = isEvent ? 'Evento' : 'Noticia';
-const typLabel = isEvent ? 'Evento' : 'Noticia';
+// La misma etiqueta que en el listado (Sandra, 2 ene 2027).
+const typLabel = esEntrevista(post.data.category) ? 'Entrevista' : isEvent ? 'Evento' : 'Noticia';
+
+// Entrevistas (Sandra, 2 ene 2027): frase como titular, fragmento arriba y entrevista completa al final.
+const cabecera = CABECERAS[post.id];
+const ficha = (mediosEntrevistas as Record<string, { medio: string; programa?: string; con?: string }>)[post.id];
+const lineaMedio = ficha
+  ? [ficha.programa, ficha.medio, ficha.con && `con ${ficha.con}`, newsDate].filter(Boolean).join(' · ')
+  : newsDate;
+const escuchas = ESCUCHAS[post.id] ?? [];
+const fragmentos = escuchas.filter(esFragmento);
+const escuchasFinal = escuchas.filter((e) => !esFragmento(e));
 
 const path = postPath(post);
 const breadcrumb = breadcrumbSchema([
@@ -167,6 +185,10 @@ const itemSchema = isEvent
       image: ogUrl,
       datePublished: publishedAt?.toISOString(),
       dateModified: updated?.toISOString(),
+      audio: escuchas.filter((e) => /\.mp3$/.test(e.href)).map((e) => audioSchema({
+        nombre: `${e.texto} · ${title}`, href: e.href, nota: e.nota, fecha: publishedAt?.toISOString(), transcripcion: e.transcripcion,
+      })),
+      video: videosSchema(html, { nombre: title, descripcion: teaser, fecha: publishedAt?.toISOString() }),
     });
 ---
 
@@ -187,6 +209,11 @@ const itemSchema = isEvent
       <a href="/noticias/" class="inline-block text-sm text-arena hover:underline">
         ← Volver a noticias
       </a>
+      {ficha && (
+        <a href="/repercusion/en-los-medios/" class="ml-5 inline-block text-sm text-arena hover:underline">
+          En los medios
+        </a>
+      )}
     </div>
 
     {cover && (
@@ -207,6 +234,15 @@ const itemSchema = isEvent
       </div>
     )}
 
+    {cabecera ? (
+      <header class="mx-auto max-w-3xl px-4 pt-12">
+        <span class="rounded-full bg-celeste/25 px-2 py-0.5 text-xs font-medium uppercase tracking-wider text-celeste">{typLabel}</span>
+        <h1 class="mt-3 font-display text-3xl leading-tight text-caparol sm:text-5xl">“{cabecera.frase}”</h1>
+        <p class="mt-4 text-sm text-arena">{lineaMedio}</p>
+        <p class="mt-4 text-xl leading-snug text-caparol/85">{cabecera.gancho}</p>
+        <CompartirWhatsApp frase={cabecera.frase} fuente={`Sandra Santa Cruz · ${lineaMedio}`} url={absoluteUrl(path)} />
+      </header>
+    ) : (
     <header class="mx-auto max-w-3xl px-4 pt-12">
       <div class="flex items-center gap-2 text-xs uppercase tracking-wider">
         <span class:list={[
@@ -253,6 +289,8 @@ const itemSchema = isEvent
         </p>
       )}
     </header>
+    )}
+    {fragmentos.map((f) => <FragmentoEntrevista fragmento={f} />)}
 
     {trozos.length ? (
       trozos.map((t, k) => (
@@ -272,10 +310,11 @@ const itemSchema = isEvent
       </div>
     )}
     {galerias.filter((g) => !enMedio.has(g)).map((g) => <FotosNoticia galeria={g} />)}
-    {ESCUCHAS[post.id] && <EscuchaEntrevista escuchas={ESCUCHAS[post.id]} />}
+    {escuchasFinal.length > 0 && <EscuchaEntrevista escuchas={escuchasFinal} />}
     <FirmaSLPH />
     {/* Línea dorada (Sandra, 5 dic 2026): aquí termina la noticia y empieza la web */}
     <div class="mt-14"><WaterLine separador clave="-firma" /></div>
+    {ficha && <MasEntrevistas id={post.id} />}
     <SigueNavegando id={post.id} category={post.data.category} />
     <MediaEmbeds />
 

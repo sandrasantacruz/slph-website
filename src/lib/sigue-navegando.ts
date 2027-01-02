@@ -5,6 +5,8 @@
  * cuadernillo, Club, Lee un fragmento, Sobre el cuento, Realidad aumentada, Puntos Azules).
  * Las EXCEPCIONES por noticia mandan sobre la categoría.
  */
+import medios from '../assets/portadas-entrevistas/medios.json';
+
 export type Destino = { href: string; antetitulo: string; texto: string };
 
 const D = {
@@ -63,5 +65,7 @@ const POR_NOTICIA: Record<string, [Destino, Destino]> = {
 const POR_DEFECTO: [Destino, Destino] = [{ href: '/programa/', antetitulo: 'el programa', texto: 'Qué es SLPH' }, D.galeria];
 
 export function sigueNavegando(id: string, category?: string): [Destino, Destino] {
-  return POR_NOTICIA[id] ?? (category && POR_CATEGORIA[category]) ?? POR_DEFECTO;
+  const destinos = POR_NOTICIA[id] || (category && POR_CATEGORIA[category]) || POR_DEFECTO;
+  // Las entrevistas ya enlazan «En los medios» en el bloque «más entrevistas»: aquí, otro camino (Sandra, 2 ene 2027).
+  return id in medios ? (destinos.map((d) => (d === D.medios ? D.aula : d)) as [Destino, Destino]) : destinos;
 }

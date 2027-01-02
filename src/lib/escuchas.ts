@@ -10,7 +10,14 @@
  * - `medio` del primer botón decide el título: escuchar (radio), ver (tele), leer (prensa escrita).
  */
 export type Medio = 'escuchar' | 'ver' | 'leer';
-export type Escucha = { texto: string; href: string; nota?: string; medio?: Medio };
+export type Escucha = { texto: string; href: string; nota?: string; medio?: Medio;
+  /** Transcripción desplegable, por párrafos: revisada con el audio y leída por Sandra (2 ene 2027). */
+  transcripcion?: string[];
+  /** «Momentos para escuchar» (2 ene 2027): [segundo exacto, título]. De 3 a 5, comprobados en el audio de la web. */
+  momentos?: [number, string][] };
+
+/** Los fragmentos (…-fragmento.mp3) van arriba, bajo la cabecera; el resto, en el bloque final (2 ene 2027). */
+export const esFragmento = (e: Escucha) => /-fragmento[^/]*\.mp3$/.test(e.href);
 
 export const ESCUCHAS: Record<string, Escucha[]> = {
   // Canarias Radio, Roscas y Cotufas 21 feb 2020 (grabación encontrada en SSD MAC el 19 dic 2026). Fragmento min 6:58
@@ -39,7 +46,10 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   'la-otra-manana-tercera-edicion-2026': [
     // Corte de Sandra (min 63-87 del programa de iVoox), guardado en la web y en Drive (2 dic 2026)
-    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2026-10-01.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 24 min' },
+    // Min 15:52 de la entrevista completa; empieza en «A mí me pasó» (Sandra, 2 ene 2027)
+    { texto: 'El señor del paquete de tabaco', href: '/audio/la-otra-manana-2026-10-01-fragmento.mp3', nota: 'Escucha un fragmento · 26 s' },
+    { texto: 'La entrevista completa', href: '/audio/la-otra-manana-2026-10-01.mp3', nota: 'La Otra Mañana · con Asunción Benítez · 24 min',
+      momentos: [[345.74, 'La edición que se pensó para oncología infantil'], [692.35, 'Lo que una alumna descubrió al leer el cuento'], [952.52, 'El señor que tiró su paquete de tabaco'], [1232.74, 'La danza sigue sin conservatorio oficial']] },
     { texto: 'Noa, con 5 años', href: '/noticias/radio-las-palmas-la-pequena-betta-2023/', nota: 'La entrevista que recordó Asunción' },
   ],
   // Audio del WhatsApp de Sandra (1 dic 2026). El vídeo «Hola, Sandra» va insertado en el texto.
@@ -48,8 +58,14 @@ export const ESCUCHAS: Record<string, Escucha[]> = {
   ],
   // Audio que Sandra tenía en su WhatsApp (1 dic 2026), guardado en la propia web
   'entrevista-en-radio-dunas': [
-    { texto: '“¿Y en Madrid?”', href: '/audio/radio-dunas-mercy-garcia-2021-fragmento.mp3', nota: 'Escucha un fragmento · 1 min 34 s' },
-    { texto: 'La entrevista completa', href: '/audio/radio-dunas-mercy-garcia-2021.mp3', nota: 'Radio Dunas · con Mercy García, 2 de junio de 2021 · 30 min' },
+    { texto: '¿Y en Madrid?', href: '/audio/radio-dunas-mercy-garcia-2021-fragmento.mp3', nota: 'Escucha un fragmento · 1 min 34 s',
+      transcripcion: [
+        "Una vez me preguntaron: “¿Tú crees que tu proyecto tendría futuro en una zona interior, por ejemplo en Madrid?”. Y digo: bueno, vamos a ver, ¿qué pasa, que en Madrid no comen pescado? ¿Que en Madrid no les afecta? ¿En Madrid no respiran el aire que proporciona el mar? Independientemente de que así fuese, estamos hablando de vidas. Yo creo que el respeto por la vida es algo que tenemos que inculcar desde los más pequeños, y es algo que tenemos que defender nosotros mismos.",
+        "Si tuviésemos que pagar por vivir, seguro que prestaríamos muchísima más importancia al medio ambiente, al aire que respiramos gratuito, a esas playas, a esos parques, a esa naturaleza viva. Claro, como eso lo tenemos, no le damos ni pizca de importancia, y creo que ahí tenemos un grave problema. No sé dónde nos hemos perdido, realmente.",
+        "Me encantaría conocer gente y me encantaría llevar este proyecto fuera de Canarias. Mi idea era que se iniciase aquí y que Canarias fuese un referente en concienciación y educación medioambiental. Siendo Canarias, ¿cómo no nos vamos a preocupar por ese mar? Te vas a Madrid y lo primero que haces es mirar a los lados buscando dónde está el mar. Por lo menos la primera vez que vas, puedo asegurar que es muy complicado mirar a través de los rascacielos y no ver ese piquito de azul que llevamos, creo yo, en las venas.",
+      ] },
+    { texto: 'La entrevista completa', href: '/audio/radio-dunas-mercy-garcia-2021.mp3', nota: 'Radio Dunas · con Mercy García, 2 de junio de 2021 · 30 min',
+      momentos: [[310, 'Qué significa el corazón azul'], [695.3, 'Más de la mitad del oxígeno viene del mar'], [929.3, 'Cómo llega una mascarilla al mar'], [1515.4, 'La pequeña que pedía besos de verdad']] },
   ],
   // Audio del WhatsApp de Sandra (1 dic 2026); sin los 26 s iniciales de una canción comercial
   'la-otra-manana-radio-las-palmas-2020': [
