@@ -29,6 +29,8 @@ interface Props {
   jsonLd?: JsonLd[];
   publishedTime?: string;
   modifiedTime?: string;
+  compartir?: { titulo: string; texto: string };
+  tituloExacto?: boolean;
 }
 
 const {
@@ -45,6 +47,8 @@ const {
   jsonLd = [],
   publishedTime,
   modifiedTime,
+  compartir,
+  tituloExacto,
 } = Astro.props;
 
 // Organization und WebSite werden auf jeder Seite mitgeliefert. So findet
@@ -86,6 +90,8 @@ const seoTitle = title ?? SITE_NAME;
       jsonLd={allJsonLd}
       publishedTime={publishedTime}
       modifiedTime={modifiedTime}
+      compartir={compartir}
+      tituloExacto={tituloExacto}
     />
     {
       import.meta.env.PROD && (

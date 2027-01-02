@@ -193,7 +193,9 @@ const itemSchema = isEvent
 ---
 
 <MainLayout
-  title={title || fallbackTitle}
+  title={cabecera?.google ?? (title || fallbackTitle)}
+  tituloExacto={Boolean(cabecera?.google)}
+  compartir={cabecera?.compartir}
   description={teaser}
   type="article"
   image={ogUrl}

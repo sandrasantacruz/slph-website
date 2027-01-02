@@ -35,6 +35,10 @@ interface Props {
   /** Article-Metadaten — nur wenn type='article'. */
   publishedTime?: string;
   modifiedTime?: string;
+  /** Eigener Text für die Vorschaukarte (WhatsApp, Netzwerke). Ohne Angabe: title/description. */
+  compartir?: { titulo: string; texto: string };
+  /** Titel ohne angehängten Seitennamen ausgeben. */
+  tituloExacto?: boolean;
 }
 
 const {
@@ -50,11 +54,16 @@ const {
   jsonLd = [],
   publishedTime,
   modifiedTime,
+  compartir,
+  tituloExacto = false,
 } = Astro.props as Props;
 
-const fullTitle = title.includes(SITE_NAME)
+const fullTitle = tituloExacto || title.includes(SITE_NAME)
   ? title
   : `${title} · ${SITE_NAME}`;
+
+const socialTitle = compartir?.titulo ?? fullTitle;
+const socialDescription = compartir?.texto ?? description;
 
 const canonicalUrl =
   canonical ?? new URL(Astro.url.pathname, SITE_URL).toString();
@@ -78,8 +87,8 @@ const ogImageHeight = image ? imageHeight : DEFAULT_OG_IMAGE_HEIGHT;
 }
 
 <meta property="og:site_name" content={SITE_NAME} />
-<meta property="og:title" content={fullTitle} />
-{description && <meta property="og:description" content={description} />}
+<meta property="og:title" content={socialTitle} />
+{socialDescription && <meta property="og:description" content={socialDescription} />}
 <meta property="og:type" content={type} />
 <meta property="og:url" content={canonicalUrl} />
 <meta property="og:locale" content={SITE_LOCALE} />
@@ -96,8 +105,8 @@ const ogImageHeight = image ? imageHeight : DEFAULT_OG_IMAGE_HEIGHT;
 )}
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content={fullTitle} />
-{description && <meta name="twitter:description" content={description} />}
+<meta name="twitter:title" content={socialTitle} />
+{socialDescription && <meta name="twitter:description" content={socialDescription} />}
 <meta name="twitter:image" content={ogImage} />
 <meta name="twitter:image:alt" content={ogImageAlt} />
 
