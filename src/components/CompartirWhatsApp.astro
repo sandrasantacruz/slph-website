@@ -1,8 +1,8 @@
 ---
 // Compartir la frase de la entrevista por WhatsApp (Sandra, 2 ene 2027). Enlace simple, sin scripts ni rastreo.
-interface Props { frase: string; fuente: string; url: string }
-const { frase, fuente, url } = Astro.props;
-const href = `https://wa.me/?text=${encodeURIComponent(`“${frase}”\n${fuente}\n\n${url}`)}`;
+interface Props { frase: string; texto: string; url: string }
+const { frase, texto, url } = Astro.props;
+const href = `https://wa.me/?text=${encodeURIComponent(`“${frase}”\n${texto}\n${url}`)}`;
 ---
 
 <a href={href} target="_blank" rel="noopener noreferrer"

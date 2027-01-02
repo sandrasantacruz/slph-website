@@ -196,7 +196,7 @@ const itemSchema = isEvent
   title={cabecera?.google ?? (title || fallbackTitle)}
   tituloExacto={Boolean(cabecera?.google)}
   compartir={cabecera?.compartir}
-  description={teaser}
+  description={cabecera?.resumen ?? teaser}
   type="article"
   image={ogUrl}
   imageAlt={cover ? cover.alt ?? title : undefined}
@@ -242,7 +242,7 @@ const itemSchema = isEvent
         <h1 class="mt-3 font-display text-3xl leading-tight text-caparol sm:text-5xl">“{cabecera.frase}”</h1>
         <p class="mt-4 text-sm text-arena">{lineaMedio}</p>
         <p class="mt-4 text-xl leading-snug text-caparol/85">{cabecera.gancho}</p>
-        <CompartirWhatsApp frase={cabecera.frase} fuente={`Sandra Santa Cruz · ${lineaMedio}`} url={absoluteUrl(path)} />
+        <CompartirWhatsApp frase={cabecera.frase} texto={cabecera.mensaje ?? `Sandra Santa Cruz · ${lineaMedio}`} url={absoluteUrl(path)} />
       </header>
     ) : (
     <header class="mx-auto max-w-3xl px-4 pt-12">
